@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-08T13:11:48.964813+00:00",
-  "generated_at_local": "Tue 08 Dec 2026 09:11 AST",
+  "generated_at_utc": "2026-12-08T13:27:04.325553+00:00",
+  "generated_at_local": "Tue 08 Dec 2026 09:27 AST",
   "trading_day": "2026-12-08",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -127,7 +127,7 @@
    "time_utc": "2026-12-08T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "4h 48m",
+   "in": "4h 32m",
    "consensus": null,
    "prior": null
   },
@@ -138,10 +138,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-08",
-   "as_of_utc": "2026-12-08T13:11:48.964813+00:00",
+   "as_of_utc": "2026-12-08T13:27:04.325553+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7259.75,
+   "last_price": 7259.25,
    "levels": [
     {
      "tag": "pwh",
@@ -204,7 +204,7 @@
      "label": "Overnight high",
      "price": 7273.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 828 bars"
+     "note": "since 18:00 ET, 844 bars"
     },
     {
      "tag": "pdo",
@@ -230,7 +230,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7248.03,
+     "price": 7248.31,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -285,14 +285,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-08T13:01:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-08T13:17:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 1302728.9999999998,
     "prior_day": "2026-12-07",
     "prior_day_rth_range": 67.5,
     "overnight_range": 61.0,
-    "gap_vs_prior_close": 28.25,
+    "gap_vs_prior_close": 27.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 171.32,
     "atr_days": 14,
@@ -1488,20 +1488,28 @@
     {
      "t": "2026-12-08T13:00:00+00:00",
      "o": 7262.25,
+     "h": 7264.0,
+     "l": 7258.75,
+     "c": 7262.25,
+     "v": 3262.0
+    },
+    {
+     "t": "2026-12-08T13:15:00+00:00",
+     "o": 7262.5,
      "h": 7262.75,
-     "l": 7259.5,
-     "c": 7259.75,
-     "v": 434.0
+     "l": 7258.25,
+     "c": 7259.25,
+     "v": 466.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-08",
-   "as_of_utc": "2026-12-08T13:11:48.964813+00:00",
+   "as_of_utc": "2026-12-08T13:27:04.325553+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26661.0,
+   "last_price": 26659.25,
    "levels": [
     {
      "tag": "pwh",
@@ -1543,7 +1551,7 @@
      "label": "Overnight high",
      "price": 26742.5,
      "group": "overnight",
-     "note": "since 18:00 ET, 828 bars"
+     "note": "since 18:00 ET, 844 bars"
     },
     {
      "tag": "rn_major_up",
@@ -1569,7 +1577,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26604.71,
+     "price": 26605.93,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1645,14 +1653,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-08T13:01:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-08T13:17:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 518843.00000000006,
     "prior_day": "2026-12-07",
     "prior_day_rth_range": 305.5,
     "overnight_range": 330.75,
-    "gap_vs_prior_close": 170.25,
+    "gap_vs_prior_close": 168.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 973.25,
     "atr_days": 14,
@@ -2848,10 +2856,18 @@
     {
      "t": "2026-12-08T13:00:00+00:00",
      "o": 26676.0,
-     "h": 26678.5,
-     "l": 26659.75,
-     "c": 26661.0,
-     "v": 245.0
+     "h": 26693.25,
+     "l": 26652.25,
+     "c": 26683.5,
+     "v": 1968.0
+    },
+    {
+     "t": "2026-12-08T13:15:00+00:00",
+     "o": 26685.0,
+     "h": 26685.25,
+     "l": 26656.5,
+     "c": 26659.25,
+     "v": 282.0
     }
    ]
   }
@@ -2864,17 +2880,17 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T10:11:46+00:00",
-    "score": 11.0,
+    "score": 10.96,
     "duplicates": 1
    },
    {
-    "id": "fa25f003b7",
-    "title": "Chip Stocks Reverse Sharply as Fed, CPI and Broadcom Earnings Near - www.tokenpost.com",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DdVRQbG8yVnJnRDB3S2VCd0tLWWdKYjVWLXV3THE1ODQ4UnBCZDM3bFRFS2VjdFVfUktIdFBpb2dGeGU1dklxUWl1V1N1OVgyTDNvdU1xUzRBUQ?oc=5",
-    "source": "gnews_megacap",
-    "published_utc": "2026-12-08T06:08:44+00:00",
-    "score": 10.32,
-    "duplicates": 0
+    "id": "e53e0ac775",
+    "title": "US stock futures inch up after AI selloff; Nvidia gains - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTBXRE5HdGVFaDZ3ZXlZLVB6b21Ud0VtRmdaYjNwT21HNTk2UWp6NWdyeVUwdFBDdFJMMlQ4SENEMVk4MlRIVnZ6NkkyUjBxLVFxVThrN1hqNVNnbUEwWWxIbENZVzA0eEZjdm1TaEFhR1UwWXYwNnVDQ1c4V0tuZHZGZm1fZE5JRU1JNTBCYjBxUUxCY2loLUtOX1NjUWFuUU1ZbjRJS3ZfUE0?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-08T12:55:23+00:00",
+    "score": 9.91,
+    "duplicates": 1
    },
    {
     "id": "05f1f8f244",
@@ -2882,7 +2898,7 @@
     "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-08T12:35:41+00:00",
-    "score": 9.9,
+    "score": 9.86,
     "duplicates": 3
    },
    {
@@ -2891,16 +2907,7 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2Zka3NFOHZ6cEM5dmliNVVQZDhUV3JmNXJUOTdyUi1mWFJMQ0ZOLTd5X05LM0JGRDgwczZSN2kxMDIybnFEYlZ5QXBLYUJrMVRyWGdqTlBLalpIaElWbHUySzRmV1RRUHl0STFTRnBic2Y4WHJtX2dZWElVU0Zvck84R1BhdlNEaTI2QzY5bEZWWS1OTDhfdnRmOXI1SUUwV0NR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T03:59:00+00:00",
-    "score": 9.46,
-    "duplicates": 0
-   },
-   {
-    "id": "e53e0ac775",
-    "title": "US stock futures inch up after AI selloff; Nvidia gains - marketscreener.com",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTBXRE5HdGVFaDZ3ZXlZLVB6b21Ud0VtRmdaYjNwT21HNTk2UWp6NWdyeVUwdFBDdFJMMlQ4SENEMVk4MlRIVnZ6NkkyUjBxLVFxVThrN1hqNVNnbUEwWWxIbENZVzA0eEZjdm1TaEFhR1UwWXYwNnVDQ1c4V0tuZHZGZm1fZE5JRU1JNTBCYjBxUUxCY2loLUtOX1NjUWFuUU1ZbjRJS3ZfUE0?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-08T12:55:23+00:00",
-    "score": 9.45,
+    "score": 9.42,
     "duplicates": 0
    },
    {
@@ -2909,52 +2916,7 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T12:48:28+00:00",
-    "score": 9.44,
-    "duplicates": 1
-   },
-   {
-    "id": "548a1d5990",
-    "title": "US Stock Futures Rise as Chip Shares Rebound Ahead of Fed Meeting - Demokratis.co.id",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZaTRCa3dWMFBCV244NUxSWTV0NG1kWXlrX1RicGFzZmF4bVM2QjVnRVJjNVhSeDBzbEpKcnpXQ0NoS3JkWWNoV204OHRqdmQxRGt1Y3Z2RjdGUncyaE4tTTh2ZDA5UUxYa1dSWnFB?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-08T11:30:07+00:00",
-    "score": 9.22,
-    "duplicates": 1
-   },
-   {
-    "id": "428fdf6623",
-    "title": "US Stock Futures Rise as Chip Stocks Recover Ahead of Fed Decision - Limapagi",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kXy1ROGlsM0xReEliRlZnNVc4OHFUU280a01NT2ZzMXo2cVhrc3pzN1B5VTNQXzJfMFljV2l4LVlXSEsxVDBBeVVlcERpbUFzaFNBS2lBdXY4N0dKMS1zUnctYmh2S2IyMlAteGJB?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-08T11:21:33+00:00",
-    "score": 8.69,
-    "duplicates": 0
-   },
-   {
-    "id": "82c586b619",
-    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-08T05:01:00+00:00",
-    "score": 8.14,
-    "duplicates": 4
-   },
-   {
-    "id": "d9075b9c25",
-    "title": "Stock Futures Rise as Traders Await Fed Rate Decision - marketscreener.com",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjFuSVJJb1MxR3VLNWVtdkMwSFQxU0hGeFdLYnFqN1JHX0tQUU5ITFZKaFp0UmtVdnpKVkRqbmw1aWQ4NC1sZHh2UTZJVHhIS25yQ2ZwZXEyMlo1SmZnQlVaajA0bkcxZTMxVFFhdy1jMlRxTlpSd2NMZkl4MXdENTlqeHowc3czZHRQOUtnUXhQRGtzdG5RR2dFR3JNSzdBTDBieE9nYWhNUQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-08T12:57:31+00:00",
-    "score": 7.96,
-    "duplicates": 0
-   },
-   {
-    "id": "9ed1eeba76",
-    "title": "Federal Reserve is poised to hike rates again as inflation worsens - Quartz",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JMzhlb19wMHVBUmxFa194MlQtVTRjZzA5RHUzY3JmMXgtMXhaQjlGT1NzV0tYOU05Ui0tYkhCRG91YjA5dGdYUVVVdXVLcS1rREFQLXVlYW54Yi0yelU3a3BPckM4R1JSMlR6UEJrSms?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-08T12:36:15+00:00",
-    "score": 7.9,
+    "score": 9.39,
     "duplicates": 1
    },
    {
@@ -2963,17 +2925,71 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-08T12:36:36+00:00",
-    "score": 7.9,
+    "score": 8.86,
+    "duplicates": 3
+   },
+   {
+    "id": "548a1d5990",
+    "title": "US Stock Futures Rise as Chip Shares Rebound Ahead of Fed Meeting - Demokratis.co.id",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZaTRCa3dWMFBCV244NUxSWTV0NG1kWXlrX1RicGFzZmF4bVM2QjVnRVJjNVhSeDBzbEpKcnpXQ0NoS3JkWWNoV204OHRqdmQxRGt1Y3Z2RjdGUncyaE4tTTh2ZDA5UUxYa1dSWnFB?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-08T11:30:07+00:00",
+    "score": 8.68,
+    "duplicates": 0
+   },
+   {
+    "id": "fc1635c5d6",
+    "title": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble - Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3dUTndaM0x5Vm9JRzNoNUlWekJnSWdjMUROSGZfZTNEanlXazEycU5IdzFZVEFUQ0xIdURackFwdlp2ZXBGWWdNVG5BYkRTNE5JdTFySjl3MDBLY05rUk50cHZsQVR6dEJjeTN3ZVJNeS0wYy02OTVGUzJRUlg5QUJsZGNBR1luWHgxMkkwMmE1dU0?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-08T13:12:00+00:00",
+    "score": 7.96,
+    "duplicates": 0
+   },
+   {
+    "id": "d9075b9c25",
+    "title": "Stock Futures Rise as Traders Await Fed Rate Decision - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjFuSVJJb1MxR3VLNWVtdkMwSFQxU0hGeFdLYnFqN1JHX0tQUU5ITFZKaFp0UmtVdnpKVkRqbmw1aWQ4NC1sZHh2UTZJVHhIS25yQ2ZwZXEyMlo1SmZnQlVaajA0bkcxZTMxVFFhdy1jMlRxTlpSd2NMZkl4MXdENTlqeHowc3czZHRQOUtnUXhQRGtzdG5RR2dFR3JNSzdBTDBieE9nYWhNUQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-08T12:57:31+00:00",
+    "score": 7.92,
+    "duplicates": 0
+   },
+   {
+    "id": "9ed1eeba76",
+    "title": "Federal Reserve is poised to hike rates again as inflation worsens - Quartz",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JMzhlb19wMHVBUmxFa194MlQtVTRjZzA5RHUzY3JmMXgtMXhaQjlGT1NzV0tYOU05Ui0tYkhCRG91YjA5dGdYUVVVdXVLcS1rREFQLXVlYW54Yi0yelU3a3BPckM4R1JSMlR6UEJrSms?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-08T12:36:15+00:00",
+    "score": 7.86,
+    "duplicates": 1
+   },
+   {
+    "id": "817b818c47",
+    "title": "U.S. stock futures turn higher on AI, chips recovery; Fed in focus - Investing.com Australia",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHY1alhoNTBoWE15UmdNT2thUWpsdHhvUTY3Q1R4RDNLRFRkU21RT2NIa25FcGgxaldiS094VktaYU1WVlFLOEI3bW5rU1hxU2pSYlBrd0ctdjQwclRHV1RSNGc2cVlodFY2UG4tUDh2UXdDUV9mekgtcmJyMDNiaTZza3Z1WFhCU0VlS1NwSFFnaE44YmZ3S1V6ME54enAwaklmSnV2a2l0Q2FqN0tkQnpNcVd4S01Ta0VONFpR?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-08T06:20:10+00:00",
+    "score": 7.81,
+    "duplicates": 0
+   },
+   {
+    "id": "f99e547b8a",
+    "title": "Inflation Expectations Defy Fed’s Concerns - InsuranceNewsNet",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGhVQzRDUmM0ZDZmTU1paDM4cm1KR1hrQkdjSDJ3eFJlNXlzM3UwWTZnbVNEc1VhblQ5dkY1RDVNcDljN1NrYUVHcDRKUU9qbEs0dlFCNWgtQy1sVEsycEZ3ZEw4YUtTcmZTNDZad0Z1aGZlMjducEFTdFIxemdkSGxweE11UQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-08T11:47:32+00:00",
+    "score": 7.72,
     "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
     "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [a0cb835fde]",
-    "Chip Stocks Reverse Sharply as Fed, CPI and Broadcom Earnings Near - www.tokenpost.com [fa25f003b7]",
+    "US stock futures inch up after AI selloff; Nvidia gains - marketscreener.com [e53e0ac775]",
     "Fed survey: After a December hike, inflation worries point to another one by spring [05f1f8f244]",
     "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - Yahoo Finance [bbbfd36542]",
-    "US stock futures inch up after AI selloff; Nvidia gains - marketscreener.com [e53e0ac775]"
+    "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms - Yahoo Finance [473f38a641]"
    ],
    "backend": "none",
    "model": null,
