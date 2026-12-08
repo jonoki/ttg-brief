@@ -1,17 +1,35 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-08T17:00:57.044893+00:00",
-  "generated_at_local": "Tue 08 Dec 2026 13:00 AST",
+  "generated_at_utc": "2026-12-08T21:05:01.639434+00:00",
+  "generated_at_local": "Tue 08 Dec 2026 17:05 AST",
   "trading_day": "2026-12-08",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "intraday",
+  "run": "post-close",
   "variant": "public"
  },
  "calendar": {
   "start": "2026-12-08",
   "days": 2,
   "events": [
+   {
+    "name": "Treasury Sec Bessent Speaks",
+    "date": "2026-12-08",
+    "time_utc": "2026-12-08T14:30:00+00:00",
+    "kind": "release",
+    "impact": "medium",
+    "explain": {
+     "what": "A scheduled speech or remarks by a Fed official.",
+     "why": "Usually minor, but voters signalling a change of view can move rate expectations mid-session."
+    },
+    "actual": null,
+    "note": null,
+    "consensus": null,
+    "prior": null,
+    "source": "",
+    "sources_agreeing": [],
+    "source_url": null
+   },
    {
     "name": "10-Year note auction (reopening)",
     "date": "2026-12-08",
@@ -122,14 +140,14 @@
    }
   ],
   "next_event": {
-   "name": "10-Year note auction (reopening)",
+   "name": "Federal Funds Rate",
    "impact": "high",
-   "time_utc": "2026-12-08T18:00:00+00:00",
-   "local": "14:00 AST",
-   "et": "13:00 ET",
-   "in": "59 min",
-   "consensus": null,
-   "prior": null
+   "time_utc": "2026-12-09T19:00:00+00:00",
+   "local": "15:00 AST",
+   "et": "14:00 ET",
+   "in": "21h 54m",
+   "consensus": "4.25%",
+   "prior": "4.00%"
   },
   "sources": [],
   "warnings": []
@@ -138,15 +156,15 @@
   {
    "root": "ES",
    "trading_day": "2026-12-08",
-   "as_of_utc": "2026-12-08T17:00:57.044893+00:00",
+   "as_of_utc": "2026-12-08T21:05:01.639434+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7230.0,
+   "last_price": 7270.0,
    "levels": [
     {
      "tag": "pwh",
      "label": "Prior-week high",
-     "price": 7437.25,
+     "price": 7432.25,
      "group": "week",
      "note": "3 session(s) of data — PARTIAL"
     },
@@ -172,6 +190,13 @@
      "note": "since 2026-12-07"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 50 above",
+     "price": 7300.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "pwl",
      "label": "Prior-week low",
      "price": 7278.25,
@@ -183,7 +208,7 @@
      "label": "Today's RTH high",
      "price": 7277.5,
      "group": "today",
-     "note": "so far"
+     "note": "session complete"
     },
     {
      "tag": "pdh",
@@ -193,11 +218,25 @@
      "note": "2026-12-07"
     },
     {
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
+     "price": 7275.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 7273.25,
      "group": "overnight",
      "note": "since 18:00 ET, 916 bars"
+    },
+    {
+     "tag": "tdc",
+     "label": "Today's RTH close (16:00 bar)",
+     "price": 7270.0,
+     "group": "today",
+     "note": "becomes next session's prior-day close"
     },
     {
      "tag": "pdo",
@@ -207,8 +246,8 @@
      "note": "2026-12-07"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 50 above",
+     "tag": "rn_major_dn",
+     "label": "Round 50 below",
      "price": 7250.0,
      "group": "round",
      "note": ""
@@ -249,13 +288,6 @@
      "note": "2026-12-07 RTH, bin 0.25"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
-     "price": 7225.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "tdl",
      "label": "Today's RTH low",
      "price": 7212.75,
@@ -291,13 +323,6 @@
      "note": ""
     },
     {
-     "tag": "rn_major_dn",
-     "label": "Round 50 below",
-     "price": 7200.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "exp_lo",
      "label": "Expected-range low (close − ATR)",
      "price": 7060.18,
@@ -306,8 +331,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-08T16:50:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-08T20:55:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 1302728.9999999998,
     "prior_day": "2026-12-07",
@@ -1629,20 +1654,148 @@
     {
      "t": "2026-12-08T16:45:00+00:00",
      "o": 7227.75,
-     "h": 7231.25,
+     "h": 7240.5,
      "l": 7220.75,
-     "c": 7230.0,
-     "v": 11579.0
+     "c": 7237.25,
+     "v": 38370.0
+    },
+    {
+     "t": "2026-12-08T17:00:00+00:00",
+     "o": 7237.25,
+     "h": 7247.5,
+     "l": 7236.75,
+     "c": 7242.75,
+     "v": 34780.0
+    },
+    {
+     "t": "2026-12-08T17:15:00+00:00",
+     "o": 7243.0,
+     "h": 7244.25,
+     "l": 7236.75,
+     "c": 7238.25,
+     "v": 22166.0
+    },
+    {
+     "t": "2026-12-08T17:30:00+00:00",
+     "o": 7238.75,
+     "h": 7247.5,
+     "l": 7234.5,
+     "c": 7246.25,
+     "v": 27746.0
+    },
+    {
+     "t": "2026-12-08T17:45:00+00:00",
+     "o": 7246.25,
+     "h": 7257.25,
+     "l": 7246.0,
+     "c": 7255.0,
+     "v": 29915.0
+    },
+    {
+     "t": "2026-12-08T18:00:00+00:00",
+     "o": 7254.75,
+     "h": 7260.0,
+     "l": 7251.75,
+     "c": 7256.25,
+     "v": 28831.0
+    },
+    {
+     "t": "2026-12-08T18:15:00+00:00",
+     "o": 7256.5,
+     "h": 7257.5,
+     "l": 7250.5,
+     "c": 7253.0,
+     "v": 19795.0
+    },
+    {
+     "t": "2026-12-08T18:30:00+00:00",
+     "o": 7253.25,
+     "h": 7256.75,
+     "l": 7251.25,
+     "c": 7255.75,
+     "v": 21536.0
+    },
+    {
+     "t": "2026-12-08T18:45:00+00:00",
+     "o": 7256.0,
+     "h": 7257.75,
+     "l": 7252.75,
+     "c": 7256.0,
+     "v": 17250.0
+    },
+    {
+     "t": "2026-12-08T19:00:00+00:00",
+     "o": 7256.0,
+     "h": 7265.0,
+     "l": 7255.75,
+     "c": 7263.5,
+     "v": 25735.0
+    },
+    {
+     "t": "2026-12-08T19:15:00+00:00",
+     "o": 7263.5,
+     "h": 7269.5,
+     "l": 7261.75,
+     "c": 7262.75,
+     "v": 24064.0
+    },
+    {
+     "t": "2026-12-08T19:30:00+00:00",
+     "o": 7262.75,
+     "h": 7263.25,
+     "l": 7251.0,
+     "c": 7260.5,
+     "v": 49455.0
+    },
+    {
+     "t": "2026-12-08T19:45:00+00:00",
+     "o": 7260.5,
+     "h": 7267.75,
+     "l": 7258.5,
+     "c": 7265.25,
+     "v": 23490.0
+    },
+    {
+     "t": "2026-12-08T20:00:00+00:00",
+     "o": 7265.0,
+     "h": 7272.25,
+     "l": 7264.5,
+     "c": 7269.0,
+     "v": 28012.0
+    },
+    {
+     "t": "2026-12-08T20:15:00+00:00",
+     "o": 7269.0,
+     "h": 7271.25,
+     "l": 7265.5,
+     "c": 7267.75,
+     "v": 22265.0
+    },
+    {
+     "t": "2026-12-08T20:30:00+00:00",
+     "o": 7268.0,
+     "h": 7270.75,
+     "l": 7265.75,
+     "c": 7268.5,
+     "v": 24983.0
+    },
+    {
+     "t": "2026-12-08T20:45:00+00:00",
+     "o": 7268.5,
+     "h": 7272.0,
+     "l": 7263.75,
+     "c": 7270.0,
+     "v": 28570.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-08",
-   "as_of_utc": "2026-12-08T17:00:57.044893+00:00",
+   "as_of_utc": "2026-12-08T21:05:01.639434+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26558.25,
+   "last_price": 26752.25,
    "levels": [
     {
      "tag": "pwh",
@@ -1677,7 +1830,7 @@
      "label": "Today's RTH high",
      "price": 26821.5,
      "group": "today",
-     "note": "so far"
+     "note": "session complete"
     },
     {
      "tag": "pwl",
@@ -1687,11 +1840,39 @@
      "note": "3 session(s) of data — PARTIAL"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 26800.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "tdc",
+     "label": "Today's RTH close (16:00 bar)",
+     "price": 26752.25,
+     "group": "today",
+     "note": "becomes next session's prior-day close"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 26750.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 26742.5,
      "group": "overnight",
      "note": "since 18:00 ET, 916 bars"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 26700.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pdh",
@@ -1706,13 +1887,6 @@
      "price": 26605.85,
      "group": "overnight",
      "note": "typical-price VWAP"
-    },
-    {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 26600.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "pdo",
@@ -1734,20 +1908,6 @@
      "price": 26561.0,
      "group": "profile",
      "note": "70 % value area"
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 26550.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 26500.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "poc",
@@ -1807,8 +1967,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-08T16:50:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-08T20:55:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 518843.00000000006,
     "prior_day": "2026-12-07",
@@ -3130,10 +3290,138 @@
     {
      "t": "2026-12-08T16:45:00+00:00",
      "o": 26561.75,
-     "h": 26564.25,
+     "h": 26619.75,
      "l": 26513.75,
-     "c": 26558.25,
-     "v": 4351.0
+     "c": 26584.5,
+     "v": 14063.0
+    },
+    {
+     "t": "2026-12-08T17:00:00+00:00",
+     "o": 26585.0,
+     "h": 26636.75,
+     "l": 26581.5,
+     "c": 26602.75,
+     "v": 12001.0
+    },
+    {
+     "t": "2026-12-08T17:15:00+00:00",
+     "o": 26603.75,
+     "h": 26624.25,
+     "l": 26575.25,
+     "c": 26607.0,
+     "v": 8240.0
+    },
+    {
+     "t": "2026-12-08T17:30:00+00:00",
+     "o": 26607.75,
+     "h": 26678.5,
+     "l": 26587.75,
+     "c": 26666.5,
+     "v": 10741.0
+    },
+    {
+     "t": "2026-12-08T17:45:00+00:00",
+     "o": 26666.75,
+     "h": 26723.0,
+     "l": 26665.0,
+     "c": 26707.25,
+     "v": 11448.0
+    },
+    {
+     "t": "2026-12-08T18:00:00+00:00",
+     "o": 26706.0,
+     "h": 26730.25,
+     "l": 26681.75,
+     "c": 26705.5,
+     "v": 10266.0
+    },
+    {
+     "t": "2026-12-08T18:15:00+00:00",
+     "o": 26706.75,
+     "h": 26711.25,
+     "l": 26654.25,
+     "c": 26663.75,
+     "v": 7866.0
+    },
+    {
+     "t": "2026-12-08T18:30:00+00:00",
+     "o": 26664.25,
+     "h": 26694.25,
+     "l": 26644.25,
+     "c": 26692.5,
+     "v": 9026.0
+    },
+    {
+     "t": "2026-12-08T18:45:00+00:00",
+     "o": 26690.75,
+     "h": 26703.0,
+     "l": 26665.5,
+     "c": 26673.5,
+     "v": 7367.0
+    },
+    {
+     "t": "2026-12-08T19:00:00+00:00",
+     "o": 26672.5,
+     "h": 26723.0,
+     "l": 26668.5,
+     "c": 26715.25,
+     "v": 7699.0
+    },
+    {
+     "t": "2026-12-08T19:15:00+00:00",
+     "o": 26713.5,
+     "h": 26749.25,
+     "l": 26699.5,
+     "c": 26701.75,
+     "v": 8932.0
+    },
+    {
+     "t": "2026-12-08T19:30:00+00:00",
+     "o": 26703.25,
+     "h": 26710.0,
+     "l": 26634.25,
+     "c": 26693.5,
+     "v": 18410.0
+    },
+    {
+     "t": "2026-12-08T19:45:00+00:00",
+     "o": 26695.75,
+     "h": 26725.0,
+     "l": 26679.5,
+     "c": 26702.5,
+     "v": 7540.0
+    },
+    {
+     "t": "2026-12-08T20:00:00+00:00",
+     "o": 26701.5,
+     "h": 26749.25,
+     "l": 26698.5,
+     "c": 26740.25,
+     "v": 8495.0
+    },
+    {
+     "t": "2026-12-08T20:15:00+00:00",
+     "o": 26739.25,
+     "h": 26756.75,
+     "l": 26724.75,
+     "c": 26730.0,
+     "v": 7693.0
+    },
+    {
+     "t": "2026-12-08T20:30:00+00:00",
+     "o": 26730.75,
+     "h": 26747.25,
+     "l": 26723.0,
+     "c": 26734.75,
+     "v": 7069.0
+    },
+    {
+     "t": "2026-12-08T20:45:00+00:00",
+     "o": 26733.75,
+     "h": 26758.25,
+     "l": 26712.25,
+     "c": 26752.25,
+     "v": 9733.0
     }
    ]
   }
@@ -3145,8 +3433,8 @@
     "title": "S&P 500 Gains Ahead of Fed Meeting as Hyperscalers Rally Amid Nvidia Turmoil - Forth.News",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sU3JfUVcxc2hHVUxVNVpnV3ZSbmtrQkxHc0RLT1ZyUDdSZ2VZRU1Hdl84dFF4cnZ6UVUtRGxuVmJVX09RdVlGQUY0Z01USng2Z0JXUnNTSzRnMVljRlJLQ2JB?oc=5",
     "source": "gnews_fed",
-    "published_utc": "2026-12-08T16:53:19+00:00",
-    "score": 10.48,
+    "published_utc": "2026-12-08T16:53:37+00:00",
+    "score": 9.8,
     "duplicates": 0
    },
    {
@@ -3155,8 +3443,17 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T10:11:46+00:00",
-    "score": 10.36,
+    "score": 9.69,
     "duplicates": 1
+   },
+   {
+    "id": "14c590484b",
+    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+    "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-08T18:44:00+00:00",
+    "score": 9.61,
+    "duplicates": 0
    },
    {
     "id": "05f1f8f244",
@@ -3164,35 +3461,53 @@
     "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-08T14:32:57+00:00",
-    "score": 10.09,
-    "duplicates": 4
+    "score": 8.91,
+    "duplicates": 3
    },
    {
-    "id": "80d78ac431",
-    "title": "Fed Expected to Hike Again This Week; Wall Street Fears Repeat of 2018 Selloff, but Barclays, HSBC and UBS Say AI Has Its Back This Time - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rTjA0WllaVGlDQ05UNWZqNm56WVVrSWc1NmlGbmxMUEYtZTMxOGdiRFRyWW5wbkNtd29iWDExWnFkYWZkVFhEX2F4bllsSzB6bnUtVlBUb0QzT1pUMmFVcUlpcGpFZXhOZHlUZDRIYjVPNXFWVmc?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-08T16:35:00+00:00",
-    "score": 9.43,
+    "id": "a719c6f826",
+    "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+    "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-08T19:56:00+00:00",
+    "score": 8.81,
     "duplicates": 0
    },
    {
-    "id": "bbbfd36542",
-    "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2Zka3NFOHZ6cEM5dmliNVVQZDhUV3JmNXJUOTdyUi1mWFJMQ0ZOLTd5X05LM0JGRDgwczZSN2kxMDIybnFEYlZ5QXBLYUJrMVRyWGdqTlBLalpIaElWbHUySzRmV1RRUHl0STFTRnBic2Y4WHJtX2dZWElVU0Zvck84R1BhdlNEaTI2QzY5bEZWWS1OTDhfdnRmOXI1SUUwV0NR?oc=5",
+    "id": "82c586b619",
+    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-08T17:44:00+00:00",
+    "score": 8.44,
+    "duplicates": 3
+   },
+   {
+    "id": "7affb4fbe8",
+    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+    "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-08T16:27:27+00:00",
+    "score": 8.23,
+    "duplicates": 1
+   },
+   {
+    "id": "57bd74a9ba",
+    "title": "Silver forecast ahead of FOMC and CPI: XAG/USD tests key resistance - FOREX.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR280RzFCbHJGOGlITEdWUWE5cmpQYUstcWVOQkJDRHFoVktOalhIVjF1d25UbVNkSWpYVEdiTlpOSnV2VXlWdVJJUDdWY2NaQ1ZQei1XRGdlNTNtTzlybjNtd0xGS0ZrMFBocTAtcGxzRDBHYV9MR1VYMDRZLWtlZmJVZmkzVTZvdFU2alNWZ1JWZVE1T3VBaDJlSDRkVUMwVlk0Qy1oWnhfUUVqOUlZNGo0VQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-08T18:20:41+00:00",
+    "score": 8.04,
+    "duplicates": 0
+   },
+   {
+    "id": "473f38a641",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-08T03:59:00+00:00",
-    "score": 9.0,
+    "published_utc": "2026-12-08T21:02:12+00:00",
+    "score": 7.99,
     "duplicates": 0
-   },
-   {
-    "id": "626e91ecfe",
-    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Mercury",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZTnFhRHdzOG0xdmFQT1pqblgxQTBCNUUxSWlENVUzSVBON0ZLdzNPcU9MTzNydC02T1JuVGd5TWIwcU5LNUxrT2lhalFNcXRxYl9zaUVMU0l0Z2h1RmZJWDRQRm9kOGM?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-08T13:37:24+00:00",
-    "score": 8.93,
-    "duplicates": 4
    },
    {
     "id": "9f6a6783da",
@@ -3200,62 +3515,35 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeV9NOUMtLWhJMWduaUtEakYwRkZyV2dkVWF4WEUyVHNBMW5IR0IyY0REM3l2X2NFc1dUVlM5UlFXVHVVV3ZvSkh2QVpQOFpQWHN2WnlPc0tsc1FxNEdzVFJEa3hhQzN4X0NtMmM0dExQT0ZrTGFOTmNtVE9qUjFOa0xGbksxRklNTmNYRUlxWkY0c1M3bTVDcTFxVQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T15:02:20+00:00",
-    "score": 8.67,
+    "score": 7.99,
     "duplicates": 0
    },
    {
-    "id": "d7a2468a33",
-    "title": "US stock futures inch up after AI selloff; Nvidia gains - Tri-City Herald",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rXzQyLTF6a3VmYWVzdG5LMDlkcWEtbXpwN1F0MDRxSnU1WWFmZG1tc2dxdk9jYlN3VV9CUE9KbWhLNjg4aUhKQjZ1MFNGM3JIdjBXZERyUVc5eW92WWxQbEk5ZW9IdnVaRWNWX09maUZRR3dt?oc=5",
+    "id": "3769e490ab",
+    "title": "US Stock Futures Rise as Chip Shares Rebound Ahead of Fed Decision - Peradaban.id",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vcWgzZ3NSLTNpR1R4ekZjZ3FsTEMtdy1SeE51U1daLThiWGlpRXR3cFprWWhwME1RLUtmQ3RCaUFzMFZQSU9JWUtIT1RacDg4YU9jNHBDbDUtemRnN0JZTVdBbw?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-08T11:05:00+00:00",
-    "score": 8.51,
-    "duplicates": 0
-   },
-   {
-    "id": "548a1d5990",
-    "title": "US Stock Futures Rise as Chip Shares Rebound Ahead of Fed Meeting - Demokratis.co.id",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZaTRCa3dWMFBCV244NUxSWTV0NG1kWXlrX1RicGFzZmF4bVM2QjVnRVJjNVhSeDBzbEpKcnpXQ0NoS3JkWWNoV204OHRqdmQxRGt1Y3Z2RjdGUncyaE4tTTh2ZDA5UUxYa1dSWnFB?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-08T11:30:07+00:00",
-    "score": 8.08,
-    "duplicates": 0
-   },
-   {
-    "id": "b2cfc66013",
-    "title": "Will Broadcom earnings report help Nasdaq to rebound? 🔼 AI sector in focus - XTB.com",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkJYeXM2QkV4WE5jUXlfZHdCS1hiam5kN3FIbXd6VjhWbjlRNjl5VFFTaWZkOHNhdnFsMDRycV9kNUhLa3VwLU1zMG9ETXBoZ21BelhiZ284S1NyNjNkVElKYzZ1OW5kd242UHJLV2pySEFpNlJRWXduV1U3YThmdVB2LTBnVnRRR1QwQjRTdWZkLTZsOFpVMVhoYjFmeFNSa1k3QUF4VUFDUnhXZVNNemhGWXBkTVloV0N4Y01CSGh1bHdONjFDZg?oc=5",
-    "source": "gnews_megacap",
-    "published_utc": "2026-12-08T16:36:09+00:00",
-    "score": 7.93,
-    "duplicates": 0
-   },
-   {
-    "id": "d137b22574",
-    "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-08T16:24:22+00:00",
+    "published_utc": "2026-12-08T11:28:11+00:00",
     "score": 7.9,
-    "duplicates": 2
+    "duplicates": 1
    },
    {
-    "id": "1170e1bec4",
-    "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb01IcDVwRzkyakMzVXdaRVVpUkMwbldKdzJvei1KdGIzRmt0QU1tWVlyTXpvNEtKbXFBZnNaWWZKTGhkdExIMTVjOUswSkxodG93N3VGUm5jRXpUNlhNNWRIM1ktSGZOaXhNZF9LUlpNLURVc1diTGRDNHI1ZjZhb1hnUk93Q3o3WndCRXh2ZUpfcXVnUm9HUDlQUkdrd1JHV0pzV2hRQ2lJRXpiWW0wQWRQb0FYa3BSR1ZjaTdERQ?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-08T12:35:03+00:00",
-    "score": 7.76,
-    "duplicates": 2
+    "id": "466149d64f",
+    "title": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM1FLVXc4RUtabjU5RGJZeWpSSVB6ZU9RR0xJclZ6UmhHNXFUdy11NTNHZUttMndpNDlycnRnb3g3SWVPRDBfQVhrdlE5bFg0VkRBaG9VY1gxbXNKUFY5YWxsRnZhRkE4QllsYUhWclBOUUNJVUtqeVVJVjZxRU45RFY0dTVVcDRsV1E?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-08T20:19:00+00:00",
+    "score": 7.87,
+    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
     "S&P 500 Gains Ahead of Fed Meeting as Hyperscalers Rally Amid Nvidia Turmoil - Forth.News [0fb7fe67c1]",
     "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [a0cb835fde]",
+    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street [14c590484b]",
     "Fed survey: After a December hike, inflation worries point to another one by spring [05f1f8f244]",
-    "Fed Expected to Hike Again This Week; Wall Street Fears Repeat of 2018 Selloff, but Barclays, HSBC and UBS Say AI Has Its Back This Time - BigGo Finance [80d78ac431]",
-    "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - Yahoo Finance [bbbfd36542]"
+    "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company. [a719c6f826]"
    ],
    "backend": "none",
    "model": null,
