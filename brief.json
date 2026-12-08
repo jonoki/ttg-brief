@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-08T11:25:02.308985+00:00",
-  "generated_at_local": "Tue 08 Dec 2026 07:25 AST",
+  "generated_at_utc": "2026-12-08T11:40:19.076544+00:00",
+  "generated_at_local": "Tue 08 Dec 2026 07:40 AST",
   "trading_day": "2026-12-08",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -127,7 +127,7 @@
    "time_utc": "2026-12-08T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "6h 34m",
+   "in": "6h 19m",
    "consensus": null,
    "prior": null
   },
@@ -138,10 +138,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-08",
-   "as_of_utc": "2026-12-08T11:25:02.308985+00:00",
+   "as_of_utc": "2026-12-08T11:40:19.076544+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7254.25,
+   "last_price": 7257.5,
    "levels": [
     {
      "tag": "pwh",
@@ -204,7 +204,7 @@
      "label": "Overnight high",
      "price": 7273.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 721 bars"
+     "note": "since 18:00 ET, 737 bars"
     },
     {
      "tag": "pdo",
@@ -230,7 +230,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7245.53,
+     "price": 7245.7,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -285,14 +285,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-08T11:14:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-08T11:30:00+00:00",
+    "last_bar_age_min": 10.3,
     "market_state": "open",
     "profile_volume": 1302728.9999999998,
     "prior_day": "2026-12-07",
     "prior_day_rth_range": 67.5,
     "overnight_range": 61.0,
-    "gap_vs_prior_close": 22.75,
+    "gap_vs_prior_close": 26.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 171.32,
     "atr_days": 14,
@@ -1427,17 +1427,33 @@
      "h": 7255.5,
      "l": 7247.0,
      "c": 7254.25,
-     "v": 3078.0
+     "v": 3175.0
+    },
+    {
+     "t": "2026-12-08T11:15:00+00:00",
+     "o": 7254.25,
+     "h": 7258.5,
+     "l": 7252.25,
+     "c": 7257.5,
+     "v": 2213.0
+    },
+    {
+     "t": "2026-12-08T11:30:00+00:00",
+     "o": 7257.5,
+     "h": 7258.25,
+     "l": 7257.0,
+     "c": 7257.5,
+     "v": 0.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-08",
-   "as_of_utc": "2026-12-08T11:25:02.308985+00:00",
+   "as_of_utc": "2026-12-08T11:40:19.076544+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26637.25,
+   "last_price": 26658.5,
    "levels": [
     {
      "tag": "pwh",
@@ -1479,7 +1495,7 @@
      "label": "Overnight high",
      "price": 26742.5,
      "group": "overnight",
-     "note": "since 18:00 ET, 721 bars"
+     "note": "since 18:00 ET, 737 bars"
     },
     {
      "tag": "rn_major_up",
@@ -1496,8 +1512,8 @@
      "note": "2026-12-07"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
      "price": 26650.0,
      "group": "round",
      "note": ""
@@ -1519,7 +1535,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26595.53,
+     "price": 26596.32,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1581,14 +1597,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-08T11:14:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-08T11:30:00+00:00",
+    "last_bar_age_min": 10.3,
     "market_state": "open",
     "profile_volume": 518843.00000000006,
     "prior_day": "2026-12-07",
     "prior_day_rth_range": 305.5,
     "overnight_range": 330.75,
-    "gap_vs_prior_close": 146.5,
+    "gap_vs_prior_close": 167.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 973.25,
     "atr_days": 14,
@@ -2723,7 +2739,23 @@
      "h": 26644.75,
      "l": 26599.5,
      "c": 26637.25,
-     "v": 1738.0
+     "v": 1782.0
+    },
+    {
+     "t": "2026-12-08T11:15:00+00:00",
+     "o": 26635.25,
+     "h": 26666.0,
+     "l": 26626.0,
+     "c": 26657.75,
+     "v": 1456.0
+    },
+    {
+     "t": "2026-12-08T11:30:00+00:00",
+     "o": 26658.0,
+     "h": 26664.25,
+     "l": 26650.25,
+     "c": 26658.5,
+     "v": 0.0
     }
    ]
   }
@@ -2736,7 +2768,7 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T10:11:46+00:00",
-    "score": 11.3,
+    "score": 11.25,
     "duplicates": 1
    },
    {
@@ -2745,8 +2777,17 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2Zka3NFOHZ6cEM5dmliNVVQZDhUV3JmNXJUOTdyUi1mWFJMQ0ZOLTd5X05LM0JGRDgwczZSN2kxMDIybnFEYlZ5QXBLYUJrMVRyWGdqTlBLalpIaElWbHUySzRmV1RRUHl0STFTRnBic2Y4WHJtX2dZWElVU0Zvck84R1BhdlNEaTI2QzY5bEZWWS1OTDhfdnRmOXI1SUUwV0NR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T03:59:00+00:00",
-    "score": 10.26,
+    "score": 10.22,
     "duplicates": 1
+   },
+   {
+    "id": "3769e490ab",
+    "title": "US Stock Futures Rise as Chip Shares Rebound Ahead of Fed Decision - Peradaban.id",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vcWgzZ3NSLTNpR1R4ekZjZ3FsTEMtdy1SeE51U1daLThiWGlpRXR3cFprWWhwME1RLUtmQ3RCaUFzMFZQSU9JWUtIT1RacDg4YU9jNHBDbDUtemRnN0JZTVdBbw?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-08T11:28:11+00:00",
+    "score": 9.97,
+    "duplicates": 2
    },
    {
     "id": "473f38a641",
@@ -2754,7 +2795,7 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T09:14:31+00:00",
-    "score": 8.64,
+    "score": 8.59,
     "duplicates": 0
    },
    {
@@ -2763,8 +2804,8 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-08T05:01:00+00:00",
-    "score": 8.43,
-    "duplicates": 4
+    "score": 7.89,
+    "duplicates": 3
    },
    {
     "id": "46d617c73b",
@@ -2772,7 +2813,7 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-08T10:29:21+00:00",
-    "score": 7.85,
+    "score": 7.8,
     "duplicates": 1
    },
    {
@@ -2781,7 +2822,7 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDM0bGNEYk13MEVXcURXb1lyc0ZTSGc5WjV6dUZzX09nSHVCbjlIQU5VT3BGU3Fsb1ljc2lBOHpBZVllYTNiel9Gd2t6ZkpMckhYY0dRdUViYlF3SkxrZFc0UDA2d0pHUFhkQUs1RlgyT3ZyM3pLYnBpWVA4eF94aTBqYkROeXduWjg3VXI3bXJtU3ZEc3FVaTZlMWcycUc0N01BLTl6d1N0bHNFcjdrX0NqSU54OG9HTnlyeVhZOA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-08T04:15:53+00:00",
-    "score": 7.81,
+    "score": 7.77,
     "duplicates": 0
    },
    {
@@ -2790,17 +2831,17 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2NsdTRVR0FOMFZJLVRZeGpaNmZ3SmwyQVdKVEp4a1FEbHc3TjhZaGZjUVRCU3g4Um9xUTNfMUswLWhBa3VYQzNSeGVMNEszS0NyMDdFczUxQkxEQjFLR2hpQ1JCdm9yQ284WGtUYmREQ3dWa2ItRXEzSUJ1aGhlWWdtR2NWeXhvR2pBbkZZWkZVdGJWUHJtWm9qZ2U3TUowM2xqOHUwTVB4bDloMVljNlJRU0FCNFBxOEZHWEZ3?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-08T10:14:21+00:00",
-    "score": 7.8,
+    "score": 7.76,
     "duplicates": 1
    },
    {
-    "id": "98c7cabdb6",
-    "title": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy - kare11.com",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWGVkUklhQTRJTUtkWFdVVUt5b3RsTnZHVk9PbjJLdlR4YXk3a213VTFNQUUwZjB5UFVudnZzWGpHbTNXWk1SVVBoZlVOYTZIRENFNXhCZElpcDlNVjhaeVFWZ2NvQVkzVUhGWkxpeVZoNzRzWE9xaXl4RHZWalNPbzNMSzl0d3I3VVBMR28zXzN0Q0ZrQjBEenNXSDZ3N0l3dFpRUTB6TWFSaEd1VmpKLVNORWU0T0FFVnV5WlZxazhCZTRXUmZvQlJ2V0ZWdHk4THptOFh5RVh6U04tWnBWVW84RDFkMk5DdjJoYl9VREx0ekxrOUFwVnlha290eWx6MVNvczNJLXZhYWdsVlJDQXJn?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-08T11:04:10+00:00",
-    "score": 7.44,
-    "duplicates": 4
+    "id": "b428247a60",
+    "title": "Wall Street pressured by AI concerns, Tesla shares plunge 10.2% - IDNFinancials",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzdEWExKMHp5VWdkOU5VbTlxUlpOTUpiZmhqSlpHQnM3OTQ1ZHRHM3lud0dFZm9sVTRLSEQ5bEZKSUdsRFlOMWZMdEQ4YWU5YWFOZ0FHQUJlOHRVMUtINzRVbnNvXzFqVlhicmJNNGpQdkExRFA0cnpVdWI2QzBiZFhNS3FQVUhDV2pDVHBvcHZsQWgwUlJSbDFzUl9GaE9wajNPcg?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-08T07:00:00+00:00",
+    "score": 7.72,
+    "duplicates": 0
    },
    {
     "id": "8b4b39742c",
@@ -2808,7 +2849,7 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1BMTHJwemRLOEVmY2F2bjlkOVpiTFhqQ3JYbEFGUGNrSGdKLVFOMHZOS1ZFVDEwUlN4Q1V1dXdoTm1qZEk3b0pmVHV6OEhKZ1lsOWpPN1l0WUxoTnM1S3N2eFBYQThHSDZMLVc0cWRpRVdwOE5UTklOMGtqMWZkOU1EaFdULU5VNWl1TjNJOXc4SmJTQlZkNDZQMUtZeWIxWlNTUXpYRUY1NVpmUFFzX1VsYmZIQ2xLcnpfbw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-08T11:00:00+00:00",
-    "score": 7.43,
+    "score": 7.39,
     "duplicates": 0
    },
    {
@@ -2817,7 +2858,7 @@
     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRGpwUUNEVmNjMTZuSnAxN1RUQlFqT0hlSWF0OVBzZDgyNXdCb1FfVlU2a1RLblBHM2pzVU42d3pVVzJkN2g5ZjNIM3B2ZF85TENjV0dvQ1Q1ZnhTMHA2T1JpNmg1SnBfb01NVmVwVWVtNFNnbzFabGpOc1V6RE0zdDIxbFhQekd2MEhJODZjaUEwU0FHTzZSNDRwSjFERTByMDEyZVQ3T1lCWXdmNHhXZkIwSUNFd1AwNzh6Mjg5ZGl1eFdBSjdiNnVHV0xkdjA5SjlzcEJreUc5RTRGZUlwV1RLeER2RWxuUXYzaW5sUTZRMkVmOG1JalVrQ3BkMVhEZzY0QTd3?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-08T10:19:27+00:00",
-    "score": 7.32,
+    "score": 7.28,
     "duplicates": 0
    },
    {
@@ -2826,16 +2867,7 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUUpUSE8tdXRyVS1zMWdfOV9JTFBIRTZ1NTJxT0J4ekZzZkJFTnpnS2dRY0FrNW5jMVZhZDA5QWZnbUtmVmFzY3VFUnJaNFVvdW8wWW94anJBN1lIaGJuWFpYOU5EUy01czlINDJXMWh6WWhWQ0d3YndsOV8xWXIyT3Fydmx4RFY5a2Exb2dOamp1SEZVTi1VWVZRbktBcktKU1VlQ3h2Rnpmb3ZsQWR3WDhXVmhaQ2cyRG1UNW00dkhsM291TkxZ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-08T10:14:06+00:00",
-    "score": 7.3,
-    "duplicates": 0
-   },
-   {
-    "id": "546d153747",
-    "title": "Inflation Expectations Defy Fed’s Concerns - Real Investment Advice",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnRsTGI0Z3RvZE85eGI1M0V1RFBRNzlPLWotS1A4Y1huQ2VCTUd5OFkyQXZtaU4zMDNmdllLamw2aTdncmJNRGR4UXVYYkxEcVg4MDRnSUFndmUwdVBIQ2lHMXNUUkduMS12a0VydHM3WXBQT2dtMWhxX0xkLXRmQ3lSTlhRMlcwb0d6OXpVbFdoSlBV?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-08T09:54:39+00:00",
-    "score": 7.25,
+    "score": 7.26,
     "duplicates": 0
    }
   ],
@@ -2843,9 +2875,9 @@
    "lines": [
     "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [a0cb835fde]",
     "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - Yahoo Finance [bbbfd36542]",
+    "US Stock Futures Rise as Chip Shares Rebound Ahead of Fed Decision - Peradaban.id [3769e490ab]",
     "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms - Yahoo Finance [473f38a641]",
-    "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News [82c586b619]",
-    "Gold steady ahead of Fed rate call, US inflation data - Reuters [46d617c73b]"
+    "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News [82c586b619]"
    ],
    "backend": "none",
    "model": null,
