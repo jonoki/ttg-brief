@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-09T12:41:26.948725+00:00",
-  "generated_at_local": "Wed 09 Dec 2026 08:41 AST",
+  "generated_at_utc": "2026-12-09T12:56:40.422897+00:00",
+  "generated_at_local": "Wed 09 Dec 2026 08:56 AST",
   "trading_day": "2026-12-09",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -217,7 +217,7 @@
    "time_utc": "2026-12-09T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "6h 18m",
+   "in": "6h 03m",
    "consensus": "4.25%",
    "prior": "4.00%"
   },
@@ -228,10 +228,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T12:41:26.948725+00:00",
+   "as_of_utc": "2026-12-09T12:56:40.422897+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7221.25,
+   "last_price": 7238.25,
    "levels": [
     {
      "tag": "pwh",
@@ -294,7 +294,7 @@
      "label": "Overnight high",
      "price": 7253.5,
      "group": "overnight",
-     "note": "since 18:00 ET, 802 bars"
+     "note": "since 18:00 ET, 817 bars"
     },
     {
      "tag": "rn_major_up",
@@ -320,13 +320,13 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7226.66,
+     "price": 7227.26,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 25 above",
+     "tag": "rn_minor_dn",
+     "label": "Round 25 below",
      "price": 7225.0,
      "group": "round",
      "note": ""
@@ -375,14 +375,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T12:31:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-09T12:46:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 1091503.0,
     "prior_day": "2026-12-08",
     "prior_day_rth_range": 64.75,
     "overnight_range": 41.5,
-    "gap_vs_prior_close": -41.25,
+    "gap_vs_prior_close": -24.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 165.36,
     "atr_days": 14,
@@ -1562,20 +1562,28 @@
     {
      "t": "2026-12-09T12:30:00+00:00",
      "o": 7219.5,
-     "h": 7221.75,
+     "h": 7243.25,
      "l": 7219.25,
-     "c": 7221.25,
-     "v": 83.0
+     "c": 7240.25,
+     "v": 9653.0
+    },
+    {
+     "t": "2026-12-09T12:45:00+00:00",
+     "o": 7240.25,
+     "h": 7240.75,
+     "l": 7236.5,
+     "c": 7238.25,
+     "v": 569.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T12:41:26.948725+00:00",
+   "as_of_utc": "2026-12-09T12:56:40.422897+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26457.5,
+   "last_price": 26561.5,
    "levels": [
     {
      "tag": "pwh",
@@ -1638,7 +1646,14 @@
      "label": "Overnight high",
      "price": 26692.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 802 bars"
+     "note": "since 18:00 ET, 817 bars"
+    },
+    {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 26600.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "val",
@@ -1655,15 +1670,22 @@
      "note": "2026-12-08"
     },
     {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 26550.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26511.78,
+     "price": 26514.09,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
      "price": 26500.0,
      "group": "round",
      "note": ""
@@ -1676,25 +1698,11 @@
      "note": "2026-12-08"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 26450.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "pgl",
      "label": "Prior Globex-session low",
      "price": 26411.75,
      "group": "prior_day",
      "note": "full 18:00→17:00 session"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 26400.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onl",
@@ -1719,14 +1727,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T12:31:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-09T12:46:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 425152.0,
     "prior_day": "2026-12-08",
     "prior_day_rth_range": 339.5,
     "overnight_range": 307.0,
-    "gap_vs_prior_close": -258.25,
+    "gap_vs_prior_close": -154.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 942.55,
     "atr_days": 14,
@@ -2906,10 +2914,18 @@
     {
      "t": "2026-12-09T12:30:00+00:00",
      "o": 26443.5,
-     "h": 26461.25,
+     "h": 26609.75,
      "l": 26443.5,
-     "c": 26457.5,
-     "v": 59.0
+     "c": 26579.5,
+     "v": 6407.0
+    },
+    {
+     "t": "2026-12-09T12:45:00+00:00",
+     "o": 26579.5,
+     "h": 26579.5,
+     "l": 26549.25,
+     "c": 26561.5,
+     "v": 478.0
     }
    ]
   }
@@ -2922,7 +2938,7 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTZYUmwtYU84TWxXZkgzZHFrUFdjc3VrQnAtbXZuTmd6UkE2aVhXekRlWHJLaWpob0JkQk0zY1I4Ylk0N0QxOU1pczdidUdYbFlkMkhKV3lYWU5qQ181NG5FWWFfZkFZZi1HcVJLMm9SUWRveFNMa0FNQkppX1U3NXdqd3ctOFd3aEJCNUNmeko4Ml8xdk93X0VoaFdodEQ2TG4yTzVJSVhXZFdoTU5pWg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:33:30+00:00",
-    "score": 10.31,
+    "score": 10.27,
     "duplicates": 1
    },
    {
@@ -2931,7 +2947,7 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T09:56:00+00:00",
-    "score": 9.54,
+    "score": 9.5,
     "duplicates": 0
    },
    {
@@ -2940,17 +2956,35 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmhLbGE0aWhTQU1YR1RRUFpjay1rT2Fsek16dHdDWHNaRnNVQldlczBOM3pSb0FHaGpfN2RIRWpmb2ZtTk83T0JiWi1iczJWMnktV0pmTEsxSkFIYW94cDJLNWNEVWtPRFRLd0lMMG9SSGZSZUdlUm5XZ1ZETlJPejJZcHNUWmgtN2lKOU1YcW9jRG1Bc3NKdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T12:12:08+00:00",
-    "score": 8.92,
+    "score": 8.88,
     "duplicates": 2
    },
    {
-    "id": "0cdab8ef5e",
-    "title": "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmp1U2g4bmxPdHlRR1NBempORFFBRGFSczUzWGtNUndmbmxxbWt5NXdMTUVuemFzejFFY2E5UW1iZ3gyaUhDVkptZnVpeVp1OEpDNS00VFdpMWtEYW9iMnNQUUVOdEhqV2hRMmZRYzhXTmpYZEQySVNRY2NKZkxLN1pZZ2ZkdXk3dHJpVlM1YXRjUEh6TGQ2dVk5NHdfZFBHR0M1UUkxZzBXT3FOb1VCUG50QUpVelZ2WDFz?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-09T02:41:40+00:00",
-    "score": 8.33,
+    "id": "1dd24687c4",
+    "title": "Gold Edges Higher As Yields Dip Ahead Of Fed Decision - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVM5ckUxYnhmZUFHUnJJLXZlbEw4RjlkUXVzakYwMzdJMGI4ZnB6cVlYQTZ3M1c0S0NNNUdXdmQ0Zk15TjBmbWg4aGc3RkpoTWhqV2ZzN0x5MEJad0tTQzBfRFBuRnEzMVRpblphNkU1cGN5ZmpYdTdpWnpHWmQyME9sSW9mUQ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-09T10:16:00+00:00",
+    "score": 8.55,
     "duplicates": 0
+   },
+   {
+    "id": "d8305bc015",
+    "title": "Gold consolidates as markets assess inflation and Fed rate outlook - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXYwUjRKcHZLZDlqWHZoVERoQ3FZcDZlaEZfT2hMVEdmNXd1STZxWWhPT05SQXRPbkhOUlpnOGkzX1dlOXRIVkt0UnkxQk9JXzR5czdXcnJfWDdjemI0N1lPLUswWC02OFdLTDhCVzlTX2plS3h0RkVEMEVXSzZ4eEVQMjZfNk5BaTJPZWo0d2hscHJzbGhqUk1GNEU0ODVKU1M3OEIxWDhTQkhUTlh2ejBMRQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-09T12:24:43+00:00",
+    "score": 8.41,
+    "duplicates": 0
+   },
+   {
+    "id": "e0dad6e9de",
+    "title": "Kospi dips over 1% ahead of Fed decision, Nvidia earnings - Korea JoongAng Daily",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT19zZ2ZVUU9pZFVpaFQ2Q2xVOVJZWE1oUEFUWGIwU3FNUUhmZ3VfTWJmS0NjXy1DRnhuUEZxeHlxWkc0ZHd5Z0pHR0NPelRUU2tIOXhXeXhxc1hzMUpOc3RjTF9PQ3dXdTd3SV9yMFd3cUlySDZndG9Jb3B6RzkxdDFmc09IS19NdkhRdk9zNWdCenpJa2RtMEJidEgxMWRXeTVYWWVPTlhBdElD?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-09T08:02:27+00:00",
+    "score": 8.18,
+    "duplicates": 2
    },
    {
     "id": "c98d32992c",
@@ -2958,7 +2992,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc1I3VnZESHJwYVdFdHA4VjZuVmNScEZpNXMyaFJDdWdNTG9xbXRUMTZ0cTJZdUNvdnpYRXBPRzQ0TW96MS1zZXlzTjBReVlWc0pMM0ZuR0ZjU0g3STlBWkc4YUNPVnBNNE1SWHJQOWR1N2F6TnhFMVF6RUdYYjBUQVhXVVR2MVRRZ3l0ZGFDNGVxbkpfZFFqRU1UR2xsQVQyZzhNN3BnbHZEN3c?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T10:52:27+00:00",
-    "score": 8.2,
+    "score": 8.15,
     "duplicates": 1
    },
    {
@@ -2967,25 +3001,7 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmdGd0ItcnRzajhUc1JZSVFRdFVJVHdUVTJ5NjdwRXZJTDRLcXlOWlJZUm11NUthMVZIZWtYWkNEMm1ZY2wxdTluNXVmQUlnTjYxNzJjbW9HanB4X2RpTzB2NEVCMkl4M0NOZi1wWUJUeFFFUkFKOUt6X3AwZllpSTg2dWZqVFQ4alV1ckZZTnJYN3lTXzZ6TDdZeUJfRTYtVUhBTGEzS1QxMHk1TGh5X1M1TQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T06:22:46+00:00",
-    "score": 7.95,
-    "duplicates": 0
-   },
-   {
-    "id": "e16aeb1bdb",
-    "title": "US stock futures fall as Dow, S&P 500 and Nasdaq-100 drop ahead of Fed's final 2026 rate decision | Hindustan Times - Hindustan Times",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbzE2ZHNfZnJwWjdCVnUydnR4Y1VhMnZFTUc5WVQ0QWNGc3hVdjFQZGN3dGpxbVU3SUFxbjBoNno2WjZ3aEpsWHYwMENKTU44MkNxTU1TQ2RDSXQtODFZQVBWWW91SWdQMnZsQ0JJMGpqV3VjUG5MVG1EYUVLMHBiNnBqOW9ReVpEZkdhU01PSEhuUTBZcVZLSlotR3NFQTJ6VlIxUXhTWW1YODI3cEl5YkcwV0FyYzFKeGo4dVpVTTN1U1psWU1QUVZrUWFFY1FqazFSWHViX2tWRkhZams5Mmk3VXJHbFRuSHlFcjF0VGJmcmFPUW1qZzZR0gH_AUFVX3lxTE11MkxaMDdjUG5aRUl6TEt1S3BNdkdjV3NQekxVTXBvZUw2Wm5WU1BETHM0NURtN0RROEh3SkdXSDlmR0ZzbVpwRFJRb2h0ZXFUMDkwa2M2SklqN2QzZF9CZ2RjbEoxSUUtcDhGT2tMNzhQQ19CWDdvQVpGRUlVZGVYU2JjYi1GczVVVXZYV2I5TmU1WlhjaVhrUVcxbHkxdjNaR0RLcUJSRU1Zem91dklJajRCOTh3VE9hZ2phZUF5XzAzWHQ4cXJhaENXRTIwbW0wbmFqa1ZTMVBJMEl0d2g0ZGlmZ1drQmZreVk2S0FzUDBPWU1lX1hfR2JaX1ozSQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-09T11:25:34+00:00",
-    "score": 7.79,
-    "duplicates": 0
-   },
-   {
-    "id": "32eb34bf6d",
-    "title": "US Stock Futures Fall Ahead of Fed Rate Decision - Demokratis.co.id",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVMzVGLXRuUWJBNVhtdmlCeFd2U3ZNU3V4M1FBTnZDa3E2U2djcUhFVTBDQjltY3FmRlpKd19zY25YZ1BZajVQT0ZWM3E0dFNkSTNadEFqZURYSHB2Umh2aVJJMVpydkpO?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-09T10:35:26+00:00",
-    "score": 7.65,
+    "score": 7.91,
     "duplicates": 0
    },
    {
@@ -2994,8 +3010,17 @@
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT0VNYktYREVLV0cwVlpFcmhyM2w2RnA0Z093M2x2ZERDcnZ1TEEtUDB6U1VQZ3BMTnhyOGduS3pRbW5LdmxGMUdNV0ZaSmpodUJidlhUV09vY0Q3TXpMYkRPdHZLZEpwRXFiXzdGWmU5a0NyUmlYc1FWaFpHNmp2WWd2ekVMcGtBbjRERVJhQ09TQklXel90SUtPOXptVTQwUWhKWG1ORTNmZnB3SWFieXJ1R09PdWhXWjNGSHJiTnQxWmZYbXAycDIyX0Q2d0VWT196MzlqZ0pkM0htM2NsQnZYTDNaenROTTBz?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T10:23:20+00:00",
-    "score": 7.62,
+    "score": 7.57,
     "duplicates": 0
+   },
+   {
+    "id": "b5d5f258a1",
+    "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight - ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTg?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-09T10:18:49+00:00",
+    "score": 7.56,
+    "duplicates": 1
    },
    {
     "id": "8a8622b1c2",
@@ -3003,7 +3028,7 @@
     "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-09T12:28:00+00:00",
-    "score": 7.46,
+    "score": 7.42,
     "duplicates": 0
    },
    {
@@ -3012,16 +3037,7 @@
     "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-09T12:27:00+00:00",
-    "score": 7.46,
-    "duplicates": 0
-   },
-   {
-    "id": "4a1b7d780b",
-    "title": "Fed rate hikes could crush stocks: Barclays warns inflation fight may get much uglier - Yahoo Finance Singapore",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeEh3aVctOERub0FIOVYtSDdJNVpsbjcyWjhmVk5IYjRycnh3ajJRc3pKYmpnckw1XzJDT25CZFFOYzgzQzUyTUpCMWlucnZ0azVSU0lYTGRlWThjZ01yOTcwNHNGSXpURmtPc0JtYzNwVjRaR3RIMXEteUhjdi1iWkpHZVFYUUptR3BncWpGbHhITmY4UzNKSnhTTWVjem04TTV0Tm9vSEJxajZLbHV0Rmg5Qnc5Z0V6bkdfZlpMTHppcl9YY0R0U2NTRUpXdw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-09T12:15:47+00:00",
-    "score": 7.43,
+    "score": 7.42,
     "duplicates": 0
    }
   ],
@@ -3030,8 +3046,8 @@
     "U.S. Stock Futures Slip With Focus on Nvidia Filing and Fed Decision - Barchart.com [a3e2258d02]",
     "Stock Futures Slide With Nvidia Filing, Fed in Focus - WSJ [152afc9782]",
     "US Stock Futures Slip as Wall Street Awaits Fed’s Interest Rate Decision - CoinGape [bd14ef3db7]",
-    "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus - Investing.com [0cdab8ef5e]",
-    "US stock futures edge down after recovery; Fed in focus - marketscreener.com [c98d32992c]"
+    "Gold Edges Higher As Yields Dip Ahead Of Fed Decision - Nasdaq [1dd24687c4]",
+    "Gold consolidates as markets assess inflation and Fed rate outlook - FXStreet [d8305bc015]"
    ],
    "backend": "none",
    "model": null,
