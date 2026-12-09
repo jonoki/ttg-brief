@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-09T14:28:19.163482+00:00",
-  "generated_at_local": "Wed 09 Dec 2026 10:28 AST",
+  "generated_at_utc": "2026-12-09T14:43:35.044828+00:00",
+  "generated_at_local": "Wed 09 Dec 2026 10:43 AST",
   "trading_day": "2026-12-09",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "post-data",
+  "run": "intraday",
   "variant": "public"
  },
  "calendar": {
@@ -217,7 +217,7 @@
    "time_utc": "2026-12-09T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "4h 31m",
+   "in": "4h 16m",
    "consensus": "4.25%",
    "prior": "4.00%"
   },
@@ -228,10 +228,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T14:28:19.163482+00:00",
+   "as_of_utc": "2026-12-09T14:43:35.044828+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7256.25,
+   "last_price": 7256.0,
    "levels": [
     {
      "tag": "pwh",
@@ -304,11 +304,18 @@
      "note": "2026-12-08"
     },
     {
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 7259.75,
+     "group": "today",
+     "note": "so far"
+    },
+    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 7258.5,
      "group": "overnight",
-     "note": "since 18:00 ET, 909 bars"
+     "note": "since 18:00 ET, 920 bars"
     },
     {
      "tag": "rn_major_dn",
@@ -325,6 +332,13 @@
      "note": "2026-12-08"
     },
     {
+     "tag": "rtho",
+     "label": "Today's RTH open",
+     "price": 7240.5,
+     "group": "today",
+     "note": "09:30 bar open"
+    },
+    {
      "tag": "val",
      "label": "Prior-day VAL",
      "price": 7239.5,
@@ -332,9 +346,16 @@
      "note": "70 % value area"
     },
     {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 7237.5,
+     "group": "today",
+     "note": ""
+    },
+    {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7232.0,
+     "price": 7233.0,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -375,15 +396,15 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T14:18:00+00:00",
-    "last_bar_age_min": 10.3,
+    "last_bar_utc": "2026-12-09T14:33:00+00:00",
+    "last_bar_age_min": 10.6,
     "market_state": "open",
     "profile_volume": 1091503.0,
     "prior_day": "2026-12-08",
     "prior_day_rth_range": 64.75,
     "overnight_range": 46.5,
-    "gap_vs_prior_close": -6.25,
-    "gap_basis": "last price (pre-market)",
+    "gap_vs_prior_close": -22.0,
+    "gap_basis": "RTH open",
     "atr14": 165.36,
     "atr_days": 14,
     "avg_daily_range": 160.38,
@@ -1619,19 +1640,27 @@
      "t": "2026-12-09T14:15:00+00:00",
      "o": 7256.75,
      "h": 7257.75,
-     "l": 7253.5,
-     "c": 7256.25,
-     "v": 3624.0
+     "l": 7240.0,
+     "c": 7240.5,
+     "v": 17305.0
+    },
+    {
+     "t": "2026-12-09T14:30:00+00:00",
+     "o": 7240.5,
+     "h": 7259.75,
+     "l": 7237.5,
+     "c": 7256.0,
+     "v": 31916.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T14:28:19.163482+00:00",
+   "as_of_utc": "2026-12-09T14:43:35.044828+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26661.25,
+   "last_price": 26711.75,
    "levels": [
     {
      "tag": "pwh",
@@ -1669,6 +1698,27 @@
      "note": "2 session(s) of data — PARTIAL"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 26800.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 26757.0,
+     "group": "today",
+     "note": "so far"
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 26750.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "vah",
      "label": "Prior-day VAH",
      "price": 26746.0,
@@ -1690,8 +1740,8 @@
      "note": "2026-12-08"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
      "price": 26700.0,
      "group": "round",
      "note": ""
@@ -1701,21 +1751,7 @@
      "label": "Overnight high",
      "price": 26692.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 909 bars"
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 26650.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 26600.0,
-     "group": "round",
-     "note": ""
+     "note": "since 18:00 ET, 920 bars"
     },
     {
      "tag": "val",
@@ -1723,6 +1759,20 @@
      "price": 26589.0,
      "group": "profile",
      "note": "70 % value area"
+    },
+    {
+     "tag": "rtho",
+     "label": "Today's RTH open",
+     "price": 26587.75,
+     "group": "today",
+     "note": "09:30 bar open"
+    },
+    {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 26580.5,
+     "group": "today",
+     "note": ""
     },
     {
      "tag": "pdo",
@@ -1734,7 +1784,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26527.89,
+     "price": 26531.72,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1775,15 +1825,15 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T14:18:00+00:00",
-    "last_bar_age_min": 10.3,
+    "last_bar_utc": "2026-12-09T14:33:00+00:00",
+    "last_bar_age_min": 10.6,
     "market_state": "open",
     "profile_volume": 425152.0,
     "prior_day": "2026-12-08",
     "prior_day_rth_range": 339.5,
     "overnight_range": 307.0,
-    "gap_vs_prior_close": -54.5,
-    "gap_basis": "last price (pre-market)",
+    "gap_vs_prior_close": -128.0,
+    "gap_basis": "RTH open",
     "atr14": 942.55,
     "atr_days": 14,
     "avg_daily_range": 914.77,
@@ -3018,10 +3068,18 @@
     {
      "t": "2026-12-09T14:15:00+00:00",
      "o": 26652.5,
-     "h": 26664.0,
-     "l": 26632.25,
-     "c": 26661.25,
-     "v": 1384.0
+     "h": 26665.25,
+     "l": 26583.25,
+     "c": 26588.75,
+     "v": 7610.0
+    },
+    {
+     "t": "2026-12-09T14:30:00+00:00",
+     "o": 26587.75,
+     "h": 26757.0,
+     "l": 26580.5,
+     "c": 26711.75,
+     "v": 15114.0
     }
    ]
   }
@@ -3034,7 +3092,7 @@
     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNZVhsUDMySHRUeTdMdWpFUzIxV2tXeGs3WXB1YVlTSmY0dkh6ZlRiS2dMR2tfTnJOTGtLMGRKaHVfLVJmQ1lHMVl2Y1ZTOGRORHhmS2g1MkJvSGMyVDN6TS1NY2s3NmFIVjJHeUxBX2JYb1ZXNkxnM3pKaHRrYzlwSTZyNnAwZXcxSlVHUjZiejRmb2RreHE0S1hLcjBVMlNRb1otZDBzM3BZaDNjWVhRcVpXSld4QzB0cXNIU0dPd3VwU3VCYm83aEdkYlpTNUlGcVlPRGt6UEtyMVY3VGdZWC16TkxpX0lqX3VmUVFLa1VESGJmVTdDY2h4U0V1RnY5RlFwMi1mRk5Ba1Z1NG5mWThNeUpFc2NudjFXbThLc0JyMWhjMWJJMjVKSnhfZXdROU8wUXJNSEg0QQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T13:40:53+00:00",
-    "score": 10.87,
+    "score": 10.83,
     "duplicates": 0
    },
    {
@@ -3043,7 +3101,7 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTZYUmwtYU84TWxXZkgzZHFrUFdjc3VrQnAtbXZuTmd6UkE2aVhXekRlWHJLaWpob0JkQk0zY1I4Ylk0N0QxOU1pczdidUdYbFlkMkhKV3lYWU5qQ181NG5FWWFfZkFZZi1HcVJLMm9SUWRveFNMa0FNQkppX1U3NXdqd3ctOFd3aEJCNUNmeko4Ml8xdk93X0VoaFdodEQ2TG4yTzVJSVhXZFdoTU5pWg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:33:30+00:00",
-    "score": 10.51,
+    "score": 10.47,
     "duplicates": 2
    },
    {
@@ -3052,7 +3110,7 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T13:09:00+00:00",
-    "score": 10.28,
+    "score": 10.24,
     "duplicates": 1
    },
    {
@@ -3061,7 +3119,7 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1REYkgzbVczbXB4bmQwaUxpUUlPYV9iRGllQXNPd3oxR2ZTZHNUZGxCS3htY2RyZWRMU05pNE5GeGRRSG11cURMQlVTUzY0TVQtejNsS2RqMDh3djc4SHloUk9zOXZZSXdJYm1pQmotLTJITkFiM0IyOXNzVTVtZExLR3J4bW14VE1nWWx3ODBHM2FtWHAweWtFTVdGREZ1OUs4Y1VqVzhfVzNNbml5V3VZcjJDYl9Fcmp2dW9sdjNjcWgxN3hONkJB0gHWAUFVX3lxTFBNVEZ4ODJjSFVWdlpHblFxSDhnVkFmYlRLc3NjNUM5cVQza0FxRW8zMjdqSFhrZzVweXVkVUZ3bkhrNzdfZVR0bkdGaUdIT2xEaHEta3dvYUp0MzF4cnV6dDY4Vk5lNnlXM0NHT1l6RXJxQzNxZDdXTlBwak03TDRyQlZmcXVuRkRUeEdZbEcyUVJNYUs4Uk44RURkX211czg3N0EzRTk4akdmbndjb0tpWk84RlZURlg4V0JCa0JjNElDT3lNZ3l5U2hIWFhwODRsR1FwRmc?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-09T14:01:09+00:00",
-    "score": 9.92,
+    "score": 9.88,
     "duplicates": 0
    },
    {
@@ -3070,7 +3128,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3QUNMT3hSZk9ILXlkeW1Oc0xmamgzeE9TMkNIYnhodmMwZFowY0RoY1d5Q0d5MzFKX3pNWGZVVmd5WUdhMV9DN04wSmgzZXhIMXRnbFJoVDZwOVBRQURkd3FYVzNvc193V3pmaU5GNGxxd2IzTkE?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-09T12:55:00+00:00",
-    "score": 8.74,
+    "score": 8.7,
     "duplicates": 0
    },
    {
@@ -3079,8 +3137,17 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmhLbGE0aWhTQU1YR1RRUFpjay1rT2Fsek16dHdDWHNaRnNVQldlczBOM3pSb0FHaGpfN2RIRWpmb2ZtTk83T0JiWi1iczJWMnktV0pmTEsxSkFIYW94cDJLNWNEVWtPRFRLd0lMMG9SSGZSZUdlUm5XZ1ZETlJPejJZcHNUWmgtN2lKOU1YcW9jRG1Bc3NKdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T12:12:08+00:00",
-    "score": 8.62,
+    "score": 8.58,
     "duplicates": 2
+   },
+   {
+    "id": "fc856eda19",
+    "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting - The Frederick News-Post",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOZ3FtY2tfV3UxZnVmN0FjdTNnLUtjWGIxT0J1RHhOcXBnb29UM3JGa2NROWRNdm12aVd4ME1NZGl6M0hfRUh5d21CTGdSbnlhUUJLTTQ0cVRDZzgwX0hrMDJZMVY1VTdTTXlnb1VzWkhHTnRnMHNIdWxYaFNkS0d6Z0NUc2JmWmdsb3AtbXVjWFZCVkRWUFhPa2ozVHJsUjJGZmUtU3VNVFVwbEEtY2tCUEUtUTJMNGVKU1Zxc3ozUDBCTFZqenRSTzZjaHBtdmoyc0JTb29HYjdaeVRpVDRmYlYyU3B6VGd2Qk9hQk0wOGkyTGwxTWpUeUE0bGYzLTI3ODNaX0RPVDNlcm15Xy1PZ2hsa1dZS1JXaGc?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-09T14:30:00+00:00",
+    "score": 8.46,
+    "duplicates": 7
    },
    {
     "id": "3ea182f203",
@@ -3088,7 +3155,7 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalNNbHQ1cnFXaU1YQ2t3ajVyOHUyY3ZTVGs4OEs1STEtdUhhWkdPSnRHbW5VMWo3djY3MzVLd3NBdjdxczhRVnY1R0M1VDlmWFVlcU1keGR0NjRjc1NST055am9vQ21ITW5PVElDbExLRFFXS0tTYkNVTkFnT1BvcVJFcHo3RUt1MHNwMzQ3MXhPZUU1SDRtbDl2RUQ1eGwxa3c?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T13:08:44+00:00",
-    "score": 8.28,
+    "score": 8.24,
     "duplicates": 1
    },
    {
@@ -3097,7 +3164,7 @@
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcE5PYy1BbWhzQThOUWdtYWRGMXB4bUsyZEFLUTYwc0RoeGVSWmdoNUJqbnZtSmk0R2xvR0hUYXo2Nk1hSDlKQ1lfbE05cnd0ckJlWnpYVUVGQU9aZ3NyQTJHdXVGOThyV3hidm1sNGtZNnVqOXNWNjREOXczSHNxdDBRWFlSQnVIS3NaMzM4Qk9PQlp3REhOTFRnUktDWEc0UHVlRzBERDVXOW02VFZOcG5MMVFXMEl3ZGVxbTdOMXkzWEFvU1Y1bTJuR0xmVDU5SHV2WnZxdll4RkFDMTJ2eElqSGM4Wm5UcF84WGNjcDY0ajlwS1JVUjY1MA?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-09T13:07:30+00:00",
-    "score": 8.28,
+    "score": 8.23,
     "duplicates": 2
    },
    {
@@ -3106,7 +3173,7 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXYwUjRKcHZLZDlqWHZoVERoQ3FZcDZlaEZfT2hMVEdmNXd1STZxWWhPT05SQXRPbkhOUlpnOGkzX1dlOXRIVkt0UnkxQk9JXzR5czdXcnJfWDdjemI0N1lPLUswWC02OFdLTDhCVzlTX2plS3h0RkVEMEVXSzZ4eEVQMjZfNk5BaTJPZWo0d2hscHJzbGhqUk1GNEU0ODVKU1M3OEIxWDhTQkhUTlh2ejBMRQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T12:24:43+00:00",
-    "score": 8.16,
+    "score": 8.11,
     "duplicates": 0
    },
    {
@@ -3115,7 +3182,7 @@
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUm9Tc0dSbUVSb05sZ2RSQm53SE5qbjJYNmZrSm5rX1pmOUc2UHNzazVrQzJmekc2N0Rmc1lCTEl4VHY2WE84cVhLbEszNER2Q3k5Wk8wU1F5ekJtY2xtOXUyTm43TmRhSWlkQVotTWprcXZ5bElLSUhMcVVtanEzb2F6QUJnN2VGV1Q0?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:30:54+00:00",
-    "score": 8.01,
+    "score": 7.96,
     "duplicates": 1
    },
    {
@@ -3124,17 +3191,8 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT19zZ2ZVUU9pZFVpaFQ2Q2xVOVJZWE1oUEFUWGIwU3FNUUhmZ3VfTWJmS0NjXy1DRnhuUEZxeHlxWkc0ZHd5Z0pHR0NPelRUU2tIOXhXeXhxc1hzMUpOc3RjTF9PQ3dXdTd3SV9yMFd3cUlySDZndG9Jb3B6RzkxdDFmc09IS19NdkhRdk9zNWdCenpJa2RtMEJidEgxMWRXeTVYWWVPTlhBdElD?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-09T08:02:27+00:00",
-    "score": 7.93,
+    "score": 7.89,
     "duplicates": 2
-   },
-   {
-    "id": "56c6ee45b0",
-    "title": "Stock Futures Under Pressure as Investors Await Fed’s Interest Rate Decision - TipRanks",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFpWUkZycFpmdmRIODl3SXliSnVDR0VkSzhYNjJvcjlneTc0aGRta3FKTHdpdXA1SDZmOTNfcjRxR1dSWUdyRGwxWXc3QlRaaHRaNHJIWGVsSk42eVg1MGpCQmNER1NsZ3FzRHZpODVBelRZeXBPZ0tGLWtmOUVfOFBoWm5TS2FjMGtaV1V3dkZhV3lhNEhLQk5kMzl1MFQ4OWtfemJkTFo?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-09T13:35:20+00:00",
-    "score": 7.85,
-    "duplicates": 0
    }
   ],
   "summary": {
