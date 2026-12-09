@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-09T11:55:37.009716+00:00",
-  "generated_at_local": "Wed 09 Dec 2026 07:55 AST",
+  "generated_at_utc": "2026-12-09T12:10:53.064712+00:00",
+  "generated_at_local": "Wed 09 Dec 2026 08:10 AST",
   "trading_day": "2026-12-09",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -217,7 +217,7 @@
    "time_utc": "2026-12-09T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "7h 04m",
+   "in": "6h 49m",
    "consensus": "4.25%",
    "prior": "4.00%"
   },
@@ -228,10 +228,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T11:55:37.009716+00:00",
+   "as_of_utc": "2026-12-09T12:10:53.064712+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7222.25,
+   "last_price": 7220.25,
    "levels": [
     {
      "tag": "pwh",
@@ -294,7 +294,7 @@
      "label": "Overnight high",
      "price": 7253.5,
      "group": "overnight",
-     "note": "since 18:00 ET, 756 bars"
+     "note": "since 18:00 ET, 771 bars"
     },
     {
      "tag": "rn_major_up",
@@ -320,7 +320,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7227.05,
+     "price": 7226.93,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -375,14 +375,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T11:45:00+00:00",
-    "last_bar_age_min": 10.6,
+    "last_bar_utc": "2026-12-09T12:00:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 1091503.0,
     "prior_day": "2026-12-08",
     "prior_day_rth_range": 64.75,
     "overnight_range": 41.5,
-    "gap_vs_prior_close": -40.25,
+    "gap_vs_prior_close": -42.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 165.36,
     "atr_days": 14,
@@ -1538,9 +1538,17 @@
     {
      "t": "2026-12-09T11:45:00+00:00",
      "o": 7223.75,
-     "h": 7223.75,
-     "l": 7221.75,
-     "c": 7222.25,
+     "h": 7224.5,
+     "l": 7219.75,
+     "c": 7221.75,
+     "v": 3037.0
+    },
+    {
+     "t": "2026-12-09T12:00:00+00:00",
+     "o": 7221.5,
+     "h": 7223.0,
+     "l": 7219.25,
+     "c": 7220.25,
      "v": 0.0
     }
    ]
@@ -1548,10 +1556,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T11:55:37.009716+00:00",
+   "as_of_utc": "2026-12-09T12:10:53.064712+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26452.0,
+   "last_price": 26435.25,
    "levels": [
     {
      "tag": "pwh",
@@ -1614,7 +1622,7 @@
      "label": "Overnight high",
      "price": 26692.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 756 bars"
+     "note": "since 18:00 ET, 771 bars"
     },
     {
      "tag": "val",
@@ -1633,7 +1641,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26514.35,
+     "price": 26513.64,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1652,8 +1660,8 @@
      "note": "2026-12-08"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
      "price": 26450.0,
      "group": "round",
      "note": ""
@@ -1695,14 +1703,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T11:45:00+00:00",
-    "last_bar_age_min": 10.6,
+    "last_bar_utc": "2026-12-09T12:00:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 425152.0,
     "prior_day": "2026-12-08",
     "prior_day_rth_range": 339.5,
     "overnight_range": 307.0,
-    "gap_vs_prior_close": -263.75,
+    "gap_vs_prior_close": -280.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 942.55,
     "atr_days": 14,
@@ -2858,9 +2866,17 @@
     {
      "t": "2026-12-09T11:45:00+00:00",
      "o": 26457.0,
-     "h": 26460.75,
-     "l": 26448.75,
-     "c": 26452.0,
+     "h": 26469.0,
+     "l": 26432.5,
+     "c": 26439.5,
+     "v": 1200.0
+    },
+    {
+     "t": "2026-12-09T12:00:00+00:00",
+     "o": 26442.0,
+     "h": 26447.5,
+     "l": 26426.5,
+     "c": 26435.25,
      "v": 0.0
     }
    ]
@@ -2874,7 +2890,7 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkdrRlJYaUhQOHp5a0JTX1NnRnpuby1vdGVZODR5Y05qVkZEcWNvenJrbEVlUUd5dTE3SUIwc3RkdmltQUE5MGd1SlJlaUlVcE9tQXJzaFE5cEtGeUdNT1FFN2FBdzJadDhxQWg3cVp1VU9tQlUtemNacDM2UXhKS21MY1p0LWVxY0J3eTQyT0hIMjEtY1lDcDExTQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T10:17:54+00:00",
-    "score": 11.73,
+    "score": 11.69,
     "duplicates": 2
    },
    {
@@ -2883,7 +2899,7 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTZYUmwtYU84TWxXZkgzZHFrUFdjc3VrQnAtbXZuTmd6UkE2aVhXekRlWHJLaWpob0JkQk0zY1I4Ylk0N0QxOU1pczdidUdYbFlkMkhKV3lYWU5qQ181NG5FWWFfZkFZZi1HcVJLMm9SUWRveFNMa0FNQkppX1U3NXdqd3ctOFd3aEJCNUNmeko4Ml8xdk93X0VoaFdodEQ2TG4yTzVJSVhXZFdoTU5pWg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:33:30+00:00",
-    "score": 10.44,
+    "score": 10.4,
     "duplicates": 1
    },
    {
@@ -2892,7 +2908,7 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T09:56:00+00:00",
-    "score": 9.67,
+    "score": 9.63,
     "duplicates": 0
    },
    {
@@ -2901,7 +2917,7 @@
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVM5ckUxYnhmZUFHUnJJLXZlbEw4RjlkUXVzakYwMzdJMGI4ZnB6cVlYQTZ3M1c0S0NNNUdXdmQ0Zk15TjBmbWg4aGc3RkpoTWhqV2ZzN0x5MEJad0tTQzBfRFBuRnEzMVRpblphNkU1cGN5ZmpYdTdpWnpHWmQyME9sSW9mUQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-09T10:16:00+00:00",
-    "score": 8.72,
+    "score": 8.68,
     "duplicates": 0
    },
    {
@@ -2910,7 +2926,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmp1U2g4bmxPdHlRR1NBempORFFBRGFSczUzWGtNUndmbmxxbWt5NXdMTUVuemFzejFFY2E5UW1iZ3gyaUhDVkptZnVpeVp1OEpDNS00VFdpMWtEYW9iMnNQUUVOdEhqV2hRMmZRYzhXTmpYZEQySVNRY2NKZkxLN1pZZ2ZkdXk3dHJpVlM1YXRjUEh6TGQ2dVk5NHdfZFBHR0M1UUkxZzBXT3FOb1VCUG50QUpVelZ2WDFz?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T02:41:40+00:00",
-    "score": 8.46,
+    "score": 8.42,
     "duplicates": 0
    },
    {
@@ -2919,7 +2935,7 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:15:52+00:00",
-    "score": 8.39,
+    "score": 8.35,
     "duplicates": 1
    },
    {
@@ -2928,7 +2944,7 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT19zZ2ZVUU9pZFVpaFQ2Q2xVOVJZWE1oUEFUWGIwU3FNUUhmZ3VfTWJmS0NjXy1DRnhuUEZxeHlxWkc0ZHd5Z0pHR0NPelRUU2tIOXhXeXhxc1hzMUpOc3RjTF9PQ3dXdTd3SV9yMFd3cUlySDZndG9Jb3B6RzkxdDFmc09IS19NdkhRdk9zNWdCenpJa2RtMEJidEgxMWRXeTVYWWVPTlhBdElD?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-09T08:02:27+00:00",
-    "score": 8.35,
+    "score": 8.31,
     "duplicates": 2
    },
    {
@@ -2937,17 +2953,8 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmdGd0ItcnRzajhUc1JZSVFRdFVJVHdUVTJ5NjdwRXZJTDRLcXlOWlJZUm11NUthMVZIZWtYWkNEMm1ZY2wxdTluNXVmQUlnTjYxNzJjbW9HanB4X2RpTzB2NEVCMkl4M0NOZi1wWUJUeFFFUkFKOUt6X3AwZllpSTg2dWZqVFQ4alV1ckZZTnJYN3lTXzZ6TDdZeUJfRTYtVUhBTGEzS1QxMHk1TGh5X1M1TQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T06:22:46+00:00",
-    "score": 8.08,
+    "score": 8.03,
     "duplicates": 0
-   },
-   {
-    "id": "048a6b82ec",
-    "title": "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier. - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2x6dTBlS1h3MlgxV1l0ZGhpZmVReG5hWktrelVYNnhtT2w0S3ZRYUlSX0hPdHJFaHozNU1hOFlnWl9oLUZyZEU5NmxLNzJreFRwZWdZWEFrVG1KakVuVjhLRVVmXzdjNm94eEsxQ2RUYmRZU3RWc3laZExWc3B0d3pGUlZHSW9TQjlkTHlIWThrNENESnVTc3lMRHhsd1R6RldfcnVYZw?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-09T10:50:00+00:00",
-    "score": 7.82,
-    "duplicates": 1
    },
    {
     "id": "32eb34bf6d",
@@ -2955,7 +2962,7 @@
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVMzVGLXRuUWJBNVhtdmlCeFd2U3ZNU3V4M1FBTnZDa3E2U2djcUhFVTBDQjltY3FmRlpKd19zY25YZ1BZajVQT0ZWM3E0dFNkSTNadEFqZURYSHB2Umh2aVJJMVpydkpO?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T10:35:26+00:00",
-    "score": 7.78,
+    "score": 7.73,
     "duplicates": 0
    },
    {
@@ -2964,7 +2971,7 @@
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT0VNYktYREVLV0cwVlpFcmhyM2w2RnA0Z093M2x2ZERDcnZ1TEEtUDB6U1VQZ3BMTnhyOGduS3pRbW5LdmxGMUdNV0ZaSmpodUJidlhUV09vY0Q3TXpMYkRPdHZLZEpwRXFiXzdGWmU5a0NyUmlYc1FWaFpHNmp2WWd2ekVMcGtBbjRERVJhQ09TQklXel90SUtPOXptVTQwUWhKWG1ORTNmZnB3SWFieXJ1R09PdWhXWjNGSHJiTnQxWmZYbXAycDIyX0Q2d0VWT196MzlqZ0pkM0htM2NsQnZYTDNaenROTTBz?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T10:23:20+00:00",
-    "score": 7.74,
+    "score": 7.7,
     "duplicates": 0
    },
    {
@@ -2973,7 +2980,16 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTg?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-09T10:18:49+00:00",
-    "score": 7.73,
+    "score": 7.69,
+    "duplicates": 1
+   },
+   {
+    "id": "25b0d1ce15",
+    "title": "U.S. stock futures slip as traders await Fed rate decision - PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY3ZRd2Q3Ymx0Y0NNTlJnbGFoaEhnVWNhT0J1S3k3ZkZvY1ZfMzVpSHNNcThFR3RsRUY0MEQxckhWc3E4b1JPa1hudkphVl9YUThKMll1bVNIT3g2akdxQ2JmXzRCWlFnOWowUjJuVnJkMlZ6ck13ekN0M01DUUNZMmNySldWbEJHa2pNNg?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-09T07:02:11+00:00",
+    "score": 7.64,
     "duplicates": 1
    }
   ],
