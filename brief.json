@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-09T15:29:26.571823+00:00",
-  "generated_at_local": "Wed 09 Dec 2026 11:29 AST",
+  "generated_at_utc": "2026-12-09T15:44:43.233747+00:00",
+  "generated_at_local": "Wed 09 Dec 2026 11:44 AST",
   "trading_day": "2026-12-09",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -217,7 +217,7 @@
    "time_utc": "2026-12-09T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "3h 30m",
+   "in": "3h 15m",
    "consensus": "4.25%",
    "prior": "4.00%"
   },
@@ -228,10 +228,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T15:29:26.571823+00:00",
+   "as_of_utc": "2026-12-09T15:44:43.233747+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7275.25,
+   "last_price": 7256.75,
    "levels": [
     {
      "tag": "pwh",
@@ -283,8 +283,8 @@
      "note": "2026-12-08"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
      "price": 7275.0,
      "group": "round",
      "note": ""
@@ -396,8 +396,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T15:19:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-09T15:34:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 1091503.0,
     "prior_day": "2026-12-08",
@@ -1672,19 +1672,27 @@
      "t": "2026-12-09T15:15:00+00:00",
      "o": 7290.0,
      "h": 7292.75,
-     "l": 7275.0,
-     "c": 7275.25,
-     "v": 16959.0
+     "l": 7263.25,
+     "c": 7266.5,
+     "v": 57087.0
+    },
+    {
+     "t": "2026-12-09T15:30:00+00:00",
+     "o": 7266.75,
+     "h": 7267.0,
+     "l": 7255.25,
+     "c": 7256.75,
+     "v": 15954.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T15:29:26.571823+00:00",
+   "as_of_utc": "2026-12-09T15:44:43.233747+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26860.25,
+   "last_price": 26769.25,
    "levels": [
     {
      "tag": "pwh",
@@ -1715,20 +1723,6 @@
      "note": "so far"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 26900.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 26850.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "pdh",
      "label": "Prior-day high (RTH)",
      "price": 26821.5,
@@ -1743,9 +1737,16 @@
      "note": "2 session(s) of data — PARTIAL"
     },
     {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
      "price": 26800.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 26750.0,
      "group": "round",
      "note": ""
     },
@@ -1769,6 +1770,13 @@
      "price": 26715.75,
      "group": "prior_day",
      "note": "2026-12-08"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 26700.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "onh",
@@ -1849,8 +1857,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T15:19:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-09T15:34:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 425152.0,
     "prior_day": "2026-12-08",
@@ -3125,9 +3133,17 @@
      "t": "2026-12-09T15:15:00+00:00",
      "o": 26920.75,
      "h": 26935.5,
-     "l": 26846.0,
-     "c": 26860.25,
-     "v": 11798.0
+     "l": 26802.5,
+     "c": 26817.75,
+     "v": 30284.0
+    },
+    {
+     "t": "2026-12-09T15:30:00+00:00",
+     "o": 26817.5,
+     "h": 26822.0,
+     "l": 26760.25,
+     "c": 26769.25,
+     "v": 7585.0
     }
    ]
   }
@@ -3140,7 +3156,7 @@
     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVjF0cEE2S1FScFRRZ2k5SkltTzJ3NTFuYzU1NDN5cDk4dlZmX1VEQVBGejc2QXNIM1BFaFNLdEtQZlFkQXkxRlhBazYwMGQxc2pSSGVLc2FQZU45M0RrNHUzODhrcFhXeTdjVjdwd2J6YWFSMDV5OGlYZFFIVGlZSXRMZzk4U2NIcmNGZGZ4MjRCN3lCUEc1czFKWG5qTzVwRUR0RGMtRXNRRk16elBmOUFnbUh6VmpmNFV4d0xkSUxmZnFQLW1BWVQwaHE5TlJOWDhJem92dWEtclhUZ1hsUElUdnZEZm1uYk1zN2pYTklPU0hPZVhHd2prRUZTRzIyYWFwLXdDMS00aU5PRTRHb0hGMG9HR21zakQ0NVlaSUFWbFltdER3aV9BLTQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T13:40:53+00:00",
-    "score": 11.2,
+    "score": 11.16,
     "duplicates": 1
    },
    {
@@ -3149,7 +3165,7 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T13:09:00+00:00",
-    "score": 10.11,
+    "score": 10.07,
     "duplicates": 1
    },
    {
@@ -3158,7 +3174,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcUYyeEpZVHNMR2gtZzBGaGw5d0lsSy16MDFRZTcyWS1MQ2hybkhyalI3RkpaNzNsMHdBc3dvQnVtVEgtamE3VWNkcF9NeG1RQm9SVmJoN00wTlMxdnVIem5EaXppY0Z1OThfbG1kN0Etd1hUM2lHd0VadEljQXpSTFdkelJxREN6ZlZMQVUtN1VpdUdIUlNNSjQzQmprM2IwVDZqRVlNUUxDamlMa1hnblNPeFJIdw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T15:10:45+00:00",
-    "score": 9.95,
+    "score": 9.91,
     "duplicates": 0
    },
    {
@@ -3167,7 +3183,7 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTZYUmwtYU84TWxXZkgzZHFrUFdjc3VrQnAtbXZuTmd6UkE2aVhXekRlWHJLaWpob0JkQk0zY1I4Ylk0N0QxOU1pczdidUdYbFlkMkhKV3lYWU5qQ181NG5FWWFfZkFZZi1HcVJLMm9SUWRveFNMa0FNQkppX1U3NXdqd3ctOFd3aEJCNUNmeko4Ml8xdk93X0VoaFdodEQ2TG4yTzVJSVhXZFdoTU5pWg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:33:30+00:00",
-    "score": 9.84,
+    "score": 9.8,
     "duplicates": 1
    },
    {
@@ -3176,7 +3192,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iS2llSDN3RTZEOG5aZ09UTVNaLTNPbzI1dWZEOW15Yk8yOG9WNE40OEE4NEpJb2lyS0xtQW5mYjVpT2dXb1otb3JfWlBtNjBWSGlxV2VmMFlfZHczT1RhVjEzVTZScWRkQWsxbDBLdVR4NlBIcEE?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T15:05:00+00:00",
-    "score": 9.43,
+    "score": 9.39,
     "duplicates": 0
    },
    {
@@ -3185,7 +3201,7 @@
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR0E3ZzdpTG1DWWZhX28zbHZqaWszQXV5c0RpZllIN1FlRmlNeG1GX0pjMy10NW1GZ0k4N2ctN1k3QzVKY2VhNW1iVmI4em5ZNlRDS2ZLd1kwN2R3RkpyZXp5QWtBYmQzZUdMaFhha2k4ME4tRWIwWEVYQ05DdHpNYmxMZlhsd1FvUzgzcmw0aGlPVE9JeVAxNmRGOGh4RkZ3UTVwMUY1eC0xVjdQQzZTaENXazhtTVROcFdpc3VQcnptV1hiZ3k2cmxITkx1bl9CTThQTXVCbWdJdTBNbjBNdTB3QlRFWElzdnZyaEI3UW1QYzFpX2lEd29CUS0yNXJUdlJrS2J4WXNNTGFvc0E?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-09T14:43:15+00:00",
-    "score": 9.37,
+    "score": 9.33,
     "duplicates": 9
    },
    {
@@ -3194,7 +3210,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3QUNMT3hSZk9ILXlkeW1Oc0xmamgzeE9TMkNIYnhodmMwZFowY0RoY1d5Q0d5MzFKX3pNWGZVVmd5WUdhMV9DN04wSmgzZXhIMXRnbFJoVDZwOVBRQURkd3FYVzNvc193V3pmaU5GNGxxd2IzTkE?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-09T12:55:00+00:00",
-    "score": 8.57,
+    "score": 8.53,
     "duplicates": 0
    },
    {
@@ -3203,7 +3219,7 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmhLbGE0aWhTQU1YR1RRUFpjay1rT2Fsek16dHdDWHNaRnNVQldlczBOM3pSb0FHaGpfN2RIRWpmb2ZtTk83T0JiWi1iczJWMnktV0pmTEsxSkFIYW94cDJLNWNEVWtPRFRLd0lMMG9SSGZSZUdlUm5XZ1ZETlJPejJZcHNUWmgtN2lKOU1YcW9jRG1Bc3NKdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T12:12:08+00:00",
-    "score": 8.45,
+    "score": 8.41,
     "duplicates": 2
    },
    {
@@ -3212,7 +3228,7 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHN3bUhWZ3k1WkE0b2hSdDJfdkNVWlpnOUsxdlcwOVJ5UzVaalZvbnZDY2RCVkROenRkWTdZUEh5b0EtTm9Cdmp0UVBpU29vVGtFRW9NSXA2YmUxYTFxNE9KM1Z6eTJ5OHFpclAzcTAyVk9wOGVfX25LdzdtNWd2akU5YWJST3FwemM4SEQ1THNmc0gwVjJlTA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T14:12:00+00:00",
-    "score": 8.28,
+    "score": 8.24,
     "duplicates": 1
    },
    {
@@ -3221,7 +3237,7 @@
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkdpRDNlaEVSTXFUR1lIM0RDZWpRNVA4MDNjOWtqcjBQMzJ0ZlNRQUtDcWo5a283TjRxQktRMTdPQkRjd0FzNlpEYVkzdEF3UzNCNExSX0puNTNkbThhb01TVHhGaVhPY05RT09aVDlHUExnLVpIRElnZTNGdEpjRFdmbzZEcFlhTmpmaGppT0ZPWVA4MnVtVk1qOGowZlFEcHpWWGlPeGZYbVp5bEtnd0RWMlg5VVZmMmJqbjF1OGVzUlpMUXNVbjJXSVFiNVZMTFBHdtIB2gFBVV95cUxPWnZ4bUdXVlZKR0YydTFIaDdBUTFSR3psWlloWEJVQkV1cFMwc1hCZkxpZjZLZXYzU1BXa2NoSjlvVWJrWllKN25aYlpyRlJwYWdTY0Q1NjZjNEFUME9ucWxGX1RZWGV0WGF2YmIycHJvOE9fQi1leFdJWkZIMFZTLW1sY2FrS0ZCQ0Q0dDg4cjhEZmZlai1yWEhyY2RYOHQtV2J3VzRDMmllNFhxYUtacUpCWjluVXlBZ0FDVkVKM3hDN09QcHJwdjVuVU13b1F4OGFBQ1VqUk8xUQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T13:16:01+00:00",
-    "score": 8.13,
+    "score": 8.09,
     "duplicates": 1
    },
    {
@@ -3230,7 +3246,7 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalNNbHQ1cnFXaU1YQ2t3ajVyOHUyY3ZTVGs4OEs1STEtdUhhWkdPSnRHbW5VMWo3djY3MzVLd3NBdjdxczhRVnY1R0M1VDlmWFVlcU1keGR0NjRjc1NST055am9vQ21ITW5PVElDbExLRFFXS0tTYkNVTkFnT1BvcVJFcHo3RUt1MHNwMzQ3MXhPZUU1SDRtbDl2RUQ1eGwxa3c?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T13:08:44+00:00",
-    "score": 8.11,
+    "score": 8.07,
     "duplicates": 1
    },
    {
@@ -3239,7 +3255,7 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXYwUjRKcHZLZDlqWHZoVERoQ3FZcDZlaEZfT2hMVEdmNXd1STZxWWhPT05SQXRPbkhOUlpnOGkzX1dlOXRIVkt0UnkxQk9JXzR5czdXcnJfWDdjemI0N1lPLUswWC02OFdLTDhCVzlTX2plS3h0RkVEMEVXSzZ4eEVQMjZfNk5BaTJPZWo0d2hscHJzbGhqUk1GNEU0ODVKU1M3OEIxWDhTQkhUTlh2ejBMRQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T12:24:43+00:00",
-    "score": 7.99,
+    "score": 7.94,
     "duplicates": 0
    }
   ],
