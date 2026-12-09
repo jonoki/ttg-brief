@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-09T17:01:11.839366+00:00",
-  "generated_at_local": "Wed 09 Dec 2026 13:01 AST",
+  "generated_at_utc": "2026-12-09T21:05:01.767008+00:00",
+  "generated_at_local": "Wed 09 Dec 2026 17:05 AST",
   "trading_day": "2026-12-09",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "intraday",
+  "run": "post-close",
   "variant": "public"
  },
  "calendar": {
@@ -212,14 +212,14 @@
    }
   ],
   "next_event": {
-   "name": "Federal Funds Rate",
+   "name": "Core CPI m/m",
    "impact": "high",
-   "time_utc": "2026-12-09T19:00:00+00:00",
-   "local": "15:00 AST",
-   "et": "14:00 ET",
-   "in": "1h 58m",
-   "consensus": "4.25%",
-   "prior": "4.00%"
+   "time_utc": "2026-12-10T13:30:00+00:00",
+   "local": "09:30 AST",
+   "et": "08:30 ET",
+   "in": "16h 24m",
+   "consensus": "0.2%",
+   "prior": "0.3%"
   },
   "sources": [],
   "warnings": []
@@ -228,24 +228,24 @@
   {
    "root": "ES",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T17:01:11.839366+00:00",
+   "as_of_utc": "2026-12-09T21:05:01.767008+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7256.25,
+   "last_price": 7251.75,
    "levels": [
-    {
-     "tag": "pwh",
-     "label": "Prior-week high",
-     "price": 7432.25,
-     "group": "week",
-     "note": "2 session(s) of data — PARTIAL"
-    },
     {
      "tag": "exp_hi",
      "label": "Expected-range high (close + ATR)",
      "price": 7427.86,
      "group": "range",
      "note": "ATR over 14 days"
+    },
+    {
+     "tag": "pwh",
+     "label": "Prior-week high",
+     "price": 7422.25,
+     "group": "week",
+     "note": "2 session(s) of data — PARTIAL"
     },
     {
      "tag": "wh",
@@ -266,7 +266,7 @@
      "label": "Today's RTH high",
      "price": 7295.25,
      "group": "today",
-     "note": "so far"
+     "note": "session complete"
     },
     {
      "tag": "pwl",
@@ -318,6 +318,13 @@
      "note": "since 18:00 ET, 920 bars"
     },
     {
+     "tag": "tdc",
+     "label": "Today's RTH close (16:00 bar)",
+     "price": 7251.75,
+     "group": "today",
+     "note": "becomes next session's prior-day close"
+    },
+    {
      "tag": "rn_major_dn",
      "label": "Round 50 below",
      "price": 7250.0,
@@ -344,13 +351,6 @@
      "price": 7239.5,
      "group": "profile",
      "note": "70 % value area"
-    },
-    {
-     "tag": "tdl",
-     "label": "Today's RTH low",
-     "price": 7237.5,
-     "group": "today",
-     "note": ""
     },
     {
      "tag": "onvwap",
@@ -381,9 +381,16 @@
      "note": ""
     },
     {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 7163.25,
+     "group": "today",
+     "note": ""
+    },
+    {
      "tag": "wl",
      "label": "Week low",
-     "price": 7209.5,
+     "price": 7163.25,
      "group": "week",
      "note": ""
     },
@@ -396,8 +403,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T16:51:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-09T20:55:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 1091503.0,
     "prior_day": "2026-12-08",
@@ -1720,24 +1727,152 @@
      "t": "2026-12-09T16:45:00+00:00",
      "o": 7262.0,
      "h": 7264.75,
-     "l": 7254.25,
-     "c": 7256.25,
-     "v": 10532.0
+     "l": 7244.0,
+     "c": 7245.0,
+     "v": 32226.0
+    },
+    {
+     "t": "2026-12-09T17:00:00+00:00",
+     "o": 7244.75,
+     "h": 7250.75,
+     "l": 7242.5,
+     "c": 7247.0,
+     "v": 38069.0
+    },
+    {
+     "t": "2026-12-09T17:15:00+00:00",
+     "o": 7247.0,
+     "h": 7256.0,
+     "l": 7244.75,
+     "c": 7250.5,
+     "v": 27864.0
+    },
+    {
+     "t": "2026-12-09T17:30:00+00:00",
+     "o": 7250.0,
+     "h": 7252.0,
+     "l": 7245.5,
+     "c": 7250.25,
+     "v": 22587.0
+    },
+    {
+     "t": "2026-12-09T17:45:00+00:00",
+     "o": 7249.75,
+     "h": 7252.75,
+     "l": 7240.0,
+     "c": 7240.75,
+     "v": 21158.0
+    },
+    {
+     "t": "2026-12-09T18:00:00+00:00",
+     "o": 7241.0,
+     "h": 7248.75,
+     "l": 7240.5,
+     "c": 7245.25,
+     "v": 25139.0
+    },
+    {
+     "t": "2026-12-09T18:15:00+00:00",
+     "o": 7245.25,
+     "h": 7251.25,
+     "l": 7242.75,
+     "c": 7249.75,
+     "v": 23776.0
+    },
+    {
+     "t": "2026-12-09T18:30:00+00:00",
+     "o": 7250.25,
+     "h": 7257.75,
+     "l": 7249.75,
+     "c": 7250.25,
+     "v": 25404.0
+    },
+    {
+     "t": "2026-12-09T18:45:00+00:00",
+     "o": 7250.5,
+     "h": 7255.5,
+     "l": 7247.75,
+     "c": 7252.75,
+     "v": 17797.0
+    },
+    {
+     "t": "2026-12-09T19:00:00+00:00",
+     "o": 7252.0,
+     "h": 7252.75,
+     "l": 7201.0,
+     "c": 7202.0,
+     "v": 118252.0
+    },
+    {
+     "t": "2026-12-09T19:15:00+00:00",
+     "o": 7201.75,
+     "h": 7207.25,
+     "l": 7185.0,
+     "c": 7191.75,
+     "v": 73700.0
+    },
+    {
+     "t": "2026-12-09T19:30:00+00:00",
+     "o": 7191.5,
+     "h": 7237.75,
+     "l": 7186.0,
+     "c": 7219.75,
+     "v": 106955.0
+    },
+    {
+     "t": "2026-12-09T19:45:00+00:00",
+     "o": 7219.0,
+     "h": 7243.5,
+     "l": 7200.5,
+     "c": 7231.75,
+     "v": 72117.0
+    },
+    {
+     "t": "2026-12-09T20:00:00+00:00",
+     "o": 7231.25,
+     "h": 7240.75,
+     "l": 7214.75,
+     "c": 7220.25,
+     "v": 47070.0
+    },
+    {
+     "t": "2026-12-09T20:15:00+00:00",
+     "o": 7220.25,
+     "h": 7222.5,
+     "l": 7163.25,
+     "c": 7180.5,
+     "v": 83548.0
+    },
+    {
+     "t": "2026-12-09T20:30:00+00:00",
+     "o": 7180.5,
+     "h": 7226.5,
+     "l": 7180.0,
+     "c": 7223.25,
+     "v": 65945.0
+    },
+    {
+     "t": "2026-12-09T20:45:00+00:00",
+     "o": 7223.0,
+     "h": 7260.0,
+     "l": 7222.25,
+     "c": 7251.75,
+     "v": 56717.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T17:01:11.839366+00:00",
+   "as_of_utc": "2026-12-09T21:05:01.767008+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26796.25,
+   "last_price": 26764.5,
    "levels": [
     {
      "tag": "pwh",
      "label": "Prior-week high",
-     "price": 27792.75,
+     "price": 27737.0,
      "group": "week",
      "note": "2 session(s) of data — PARTIAL"
     },
@@ -1760,7 +1895,7 @@
      "label": "Today's RTH high",
      "price": 26951.25,
      "group": "today",
-     "note": "so far"
+     "note": "session complete"
     },
     {
      "tag": "pdh",
@@ -1782,6 +1917,13 @@
      "price": 26800.0,
      "group": "round",
      "note": ""
+    },
+    {
+     "tag": "tdc",
+     "label": "Today's RTH close (16:00 bar)",
+     "price": 26764.5,
+     "group": "today",
+     "note": "becomes next session's prior-day close"
     },
     {
      "tag": "rn_minor_dn",
@@ -1840,13 +1982,6 @@
      "note": "09:30 bar open"
     },
     {
-     "tag": "tdl",
-     "label": "Today's RTH low",
-     "price": 26580.5,
-     "group": "today",
-     "note": ""
-    },
-    {
      "tag": "pdo",
      "label": "Prior-day RTH open",
      "price": 26573.0,
@@ -1882,9 +2017,16 @@
      "note": ""
     },
     {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 26370.5,
+     "group": "today",
+     "note": ""
+    },
+    {
      "tag": "wl",
      "label": "Week low",
-     "price": 26373.5,
+     "price": 26370.5,
      "group": "week",
      "note": ""
     },
@@ -1897,8 +2039,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T16:51:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-09T20:55:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 425152.0,
     "prior_day": "2026-12-08",
@@ -3221,9 +3363,137 @@
      "t": "2026-12-09T16:45:00+00:00",
      "o": 26831.75,
      "h": 26843.5,
-     "l": 26785.0,
-     "c": 26796.25,
-     "v": 3764.0
+     "l": 26729.5,
+     "c": 26732.75,
+     "v": 11603.0
+    },
+    {
+     "t": "2026-12-09T17:00:00+00:00",
+     "o": 26733.0,
+     "h": 26770.25,
+     "l": 26721.75,
+     "c": 26749.0,
+     "v": 12244.0
+    },
+    {
+     "t": "2026-12-09T17:15:00+00:00",
+     "o": 26746.5,
+     "h": 26788.25,
+     "l": 26732.5,
+     "c": 26758.75,
+     "v": 9464.0
+    },
+    {
+     "t": "2026-12-09T17:30:00+00:00",
+     "o": 26757.75,
+     "h": 26768.75,
+     "l": 26727.5,
+     "c": 26759.25,
+     "v": 7670.0
+    },
+    {
+     "t": "2026-12-09T17:45:00+00:00",
+     "o": 26757.75,
+     "h": 26775.75,
+     "l": 26721.5,
+     "c": 26724.75,
+     "v": 6427.0
+    },
+    {
+     "t": "2026-12-09T18:00:00+00:00",
+     "o": 26725.5,
+     "h": 26769.75,
+     "l": 26724.5,
+     "c": 26756.25,
+     "v": 6939.0
+    },
+    {
+     "t": "2026-12-09T18:15:00+00:00",
+     "o": 26754.5,
+     "h": 26790.75,
+     "l": 26746.0,
+     "c": 26780.0,
+     "v": 6409.0
+    },
+    {
+     "t": "2026-12-09T18:30:00+00:00",
+     "o": 26782.25,
+     "h": 26815.0,
+     "l": 26777.25,
+     "c": 26778.25,
+     "v": 6604.0
+    },
+    {
+     "t": "2026-12-09T18:45:00+00:00",
+     "o": 26779.0,
+     "h": 26816.75,
+     "l": 26767.25,
+     "c": 26804.5,
+     "v": 5818.0
+    },
+    {
+     "t": "2026-12-09T19:00:00+00:00",
+     "o": 26803.0,
+     "h": 26803.0,
+     "l": 26595.75,
+     "c": 26605.5,
+     "v": 35838.0
+    },
+    {
+     "t": "2026-12-09T19:15:00+00:00",
+     "o": 26605.75,
+     "h": 26631.75,
+     "l": 26527.25,
+     "c": 26548.25,
+     "v": 24957.0
+    },
+    {
+     "t": "2026-12-09T19:30:00+00:00",
+     "o": 26544.0,
+     "h": 26774.25,
+     "l": 26518.25,
+     "c": 26674.75,
+     "v": 41912.0
+    },
+    {
+     "t": "2026-12-09T19:45:00+00:00",
+     "o": 26670.75,
+     "h": 26796.75,
+     "l": 26585.5,
+     "c": 26729.25,
+     "v": 26864.0
+    },
+    {
+     "t": "2026-12-09T20:00:00+00:00",
+     "o": 26727.25,
+     "h": 26769.25,
+     "l": 26634.75,
+     "c": 26656.75,
+     "v": 18314.0
+    },
+    {
+     "t": "2026-12-09T20:15:00+00:00",
+     "o": 26659.0,
+     "h": 26669.0,
+     "l": 26370.5,
+     "c": 26462.25,
+     "v": 29452.0
+    },
+    {
+     "t": "2026-12-09T20:30:00+00:00",
+     "o": 26464.75,
+     "h": 26665.5,
+     "l": 26449.5,
+     "c": 26649.25,
+     "v": 20638.0
+    },
+    {
+     "t": "2026-12-09T20:45:00+00:00",
+     "o": 26649.25,
+     "h": 26817.0,
+     "l": 26630.75,
+     "c": 26764.5,
+     "v": 19147.0
     }
    ]
   }
@@ -3231,22 +3501,40 @@
  "news": {
   "headlines": [
    {
-    "id": "e5263304bb",
-    "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - AP News",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-09T16:08:00+00:00",
-    "score": 11.35,
-    "duplicates": 13
+    "id": "d39463870c",
+    "title": "Cramer Warns Fed's Expected Quarter-Point Hike Won't Curb Tariff- and Oil-Driven Inflation - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93Mm1IVVNYRTRZRTdWaUZ4dGNyZ3lWSUlaNjVuLWdDdll3UzhjQk8tOElmbzlZYkgwN21HXzA5MXBnUlpHZ3VuYk5IeElUb2YtOTItZXBPa1B0dktpTExmbGt4UVk4ZmMtNmNhQVlCX0ZwY3BlUkE?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-09T17:55:00+00:00",
+    "score": 10.47,
+    "duplicates": 0
    },
    {
-    "id": "376c181cdf",
-    "title": "Jim Cramer Says Fed Rate Hikes Could Fuel Inflation Instead of Curbing It, Blames Oil and Tariff Woes, But Spots One Silver Lining: 'That's Something' - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVjF0cEE2S1FScFRRZ2k5SkltTzJ3NTFuYzU1NDN5cDk4dlZmX1VEQVBGejc2QXNIM1BFaFNLdEtQZlFkQXkxRlhBazYwMGQxc2pSSGVLc2FQZU45M0RrNHUzODhrcFhXeTdjVjdwd2J6YWFSMDV5OGlYZFFIVGlZSXRMZzk4U2NIcmNGZGZ4MjRCN3lCUEc1czFKWG5qTzVwRUR0RGMtRXNRRk16elBmOUFnbUh6VmpmNFV4d0xkSUxmZnFQLW1BWVQwaHE5TlJOWDhJem92dWEtclhUZ1hsUElUdnZEZm1uYk1zN2pYTklPU0hPZVhHd2prRUZTRzIyYWFwLXdDMS00aU5PRTRHb0hGMG9HR21zakQ0NVlaSUFWbFltdER3aV9BLTQ?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-09T13:40:53+00:00",
-    "score": 10.94,
+    "id": "664ebfd3fc",
+    "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+    "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-09T17:10:11+00:00",
+    "score": 10.35,
     "duplicates": 1
+   },
+   {
+    "id": "e5263304bb",
+    "title": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming - AP News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-09T20:34:00+00:00",
+    "score": 9.91,
+    "duplicates": 6
+   },
+   {
+    "id": "2c45fd92ce",
+    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+    "link": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-09T20:29:48+00:00",
+    "score": 9.9,
+    "duplicates": 2
    },
    {
     "id": "32cc132b48",
@@ -3254,7 +3542,7 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlc4ZE9Bc3hVMWNYMmNHZ0xTU1lGRl9Mbl9uYkxHUE10TEk0T05YakJfY0hiM2RUWTdCU0lOWDZhdmJ1TW9udXFDMU9qQ0lkTENnSDgyVDNPNEdtM3o4THJCQ3lsWllfUDJWVzRId2ZubkdfalFHa1VFS2pJT05MTFo4NkkxQVdmMEtRcFhjS2pOZmNDa0x6SVdEdWh3d2N1c0hLYmhOSGtvZXBxN2dNMA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T13:19:24+00:00",
-    "score": 9.88,
+    "score": 9.21,
     "duplicates": 1
    },
    {
@@ -3263,89 +3551,71 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHNROFlVcjMxZXB4UDgxSk5MM3RSRFVlXzZzVFJDNWpFaWNmYVpVLTIwMWxnNWttOS1YVUU4M2xOdW9RU3lUWTluejlidHF1RkZVYlhRajJnclJlMmlLamtNaU1PX3Ryb095THRfa0l1YTJrNXVjY1RLZUNhUDZnT08yOWROV1JTeEExTjRLcHk2ci10MXJ5OGtvaFV3THVWSWt6RTFFU1JSalYyYjhyQWlB?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T15:10:45+00:00",
-    "score": 9.69,
+    "score": 9.02,
     "duplicates": 0
    },
    {
-    "id": "a3e2258d02",
-    "title": "U.S. Stock Futures Slip With Focus on Nvidia Filing and Fed Decision - Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTZYUmwtYU84TWxXZkgzZHFrUFdjc3VrQnAtbXZuTmd6UkE2aVhXekRlWHJLaWpob0JkQk0zY1I4Ylk0N0QxOU1pczdidUdYbFlkMkhKV3lYWU5qQ181NG5FWWFfZkFZZi1HcVJLMm9SUWRveFNMa0FNQkppX1U3NXdqd3ctOFd3aEJCNUNmeko4Ml8xdk93X0VoaFdodEQ2TG4yTzVJSVhXZFdoTU5pWg?oc=5",
+    "id": "0a663b6ea3",
+    "title": "Fed Rate Decision: Inflation, Treasury Yields, And The Road Ahead (US10Y) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZzF0MkpoeTNSczgyTjBMQjFaZU9jNTNId2l6aG5UZV9wdmRfOUNEeVQzQ29FdTQzcW1CeHc5SENMcEZVTjR3X1pqRzJmVFJRZkxfV1VVYjQtYUdkdnd1RlJRVmpKQTJGLVBuV2l2c0hhSUh6V3FDWEZ5U3ZQQlJYbUE4M29IVmhaQWxHb1JJaHhpRW5jZGhkZGI2VGg2YnM5?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-09T17:45:56+00:00",
+    "score": 8.95,
+    "duplicates": 0
+   },
+   {
+    "id": "15ff99a9eb",
+    "title": "Wall Street steadies before Fed; chips offset tech weakness - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-09T17:05:05+00:00",
+    "score": 8.83,
+    "duplicates": 1
+   },
+   {
+    "id": "a50f335652",
+    "title": "Fed unanimously raises rates; stocks, Treasury yields pull back - Mecklenburg Times",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdGZwTkdNOVlGMkVxazZNV3U2dlptUjVrOGRrTmpxU3lpWXE1Q2hzTS1EajRKQ2t5emI4RGo5R19DY3ZKTjE5SUREd2d4V1R3bmUxWXAwSnJGNFpuczkwYVg0My1uZDE1aURyQTlTQVJaUFRVODRodXZQR01QNklwTlB1TzJzUS1uZ25ZemUtYlVwbmxxWmQwSENBVkJSSzlRNnc?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-09T20:53:18+00:00",
+    "score": 8.47,
+    "duplicates": 3
+   },
+   {
+    "id": "8d169c837e",
+    "title": "Fed, Broadcom and CPI: The 18 Hours That Could Define Year-End - Zacks Investment Research",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzl3MENSQlZyN3ppLU02VDJmWFM5LU1RTHdyZGEzdDNERGF5UDJIUERiSzFtakZaeVdwMnUzNnJDekxoZjU0N0lFeW9nSFQ4ekNoQWFtVDBlM0NZUDN2aW9pRW5RYkVlN3E0aGxRZ1BqTHQ4NFMycGtIVG5IOWU2V3RPVlpLRGlRZlJITERMM2h0a2IyaEpaaFN6SGNqaVdNZkNZ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-09T14:37:24+00:00",
+    "score": 8.42,
+    "duplicates": 0
+   },
+   {
+    "id": "d947fc9441",
+    "title": "U.S. Stock Futures Slip With Focus on Nvidia Filing and Fed Decision - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGd1QlFEZTlabTJia2RnQmM3QXgwblNTX1YwUzEtR25uc2F6al9JSXhUbFpqNjZrV250Y2kwTWlEXy1FaWk4UUJ0S0dTeFk3RTVDdU5YT3NMR1kyY0Vwc1NYc3g0Q1V3OWxyUWpIUS1RU09zRmwyUGxmT3ZESkJOaVBvTGltN2hnUDc0dmt6Mkw3cnpKaUE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:33:30+00:00",
-    "score": 9.59,
-    "duplicates": 1
-   },
-   {
-    "id": "7a5be976ef",
-    "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-    "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-    "source": "marketwatch_top",
-    "published_utc": "2026-12-09T16:58:00+00:00",
-    "score": 9.49,
-    "duplicates": 1
-   },
-   {
-    "id": "cef833bee3",
-    "title": "CPI and Fed Decision Just 18 Hours Apart; S&P 500 Options Pricing Shows Inflation-Day Swings May Exceed Rate-Day Moves - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iS2llSDN3RTZEOG5aZ09UTVNaLTNPbzI1dWZEOW15Yk8yOG9WNE40OEE4NEpJb2lyS0xtQW5mYjVpT2dXb1otb3JfWlBtNjBWSGlxV2VmMFlfZHczT1RhVjEzVTZScWRkQWsxbDBLdVR4NlBIcEE?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-09T15:05:00+00:00",
-    "score": 9.18,
+    "score": 8.41,
     "duplicates": 0
    },
    {
-    "id": "328072fde6",
-    "title": "Fed, Broadcom and CPI: The 18 Hours That Could Define Year-End - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlF1NkJSYzY3UzZSRDJDdTNYTHZZa1RrNHVFc3NKdUt3VVdsNmFUR3dKaUlqMUlwN3NueU55Uzdzd3M0bTk0MzIyVzJqcmNNeWxYeW5SQmRYR2lzcW1rSWRWZzFod0VaR09BeXUwdXloWUROa0NqZExjelRxNXZBbjc2VjF1Q1M1YW1EbFlQN1lnMk9k?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-09T14:30:00+00:00",
-    "score": 9.08,
-    "duplicates": 0
-   },
-   {
-    "id": "370267fd95",
-    "title": "Broadcom Slides Ahead of Earnings as AI Trade Braces for a Triple Test: Fed, Nvidia Filing, Chip Guidance - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3QUNMT3hSZk9ILXlkeW1Oc0xmamgzeE9TMkNIYnhodmMwZFowY0RoY1d5Q0d5MzFKX3pNWGZVVmd5WUdhMV9DN04wSmgzZXhIMXRnbFJoVDZwOVBRQURkd3FYVzNvc193V3pmaU5GNGxxd2IzTkE?oc=5",
-    "source": "gnews_megacap",
-    "published_utc": "2026-12-09T12:55:00+00:00",
-    "score": 8.32,
-    "duplicates": 0
-   },
-   {
-    "id": "bd14ef3db7",
-    "title": "US Stock Futures Slip as Wall Street Awaits Fed’s Interest Rate Decision - CoinGape",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmhLbGE0aWhTQU1YR1RRUFpjay1rT2Fsek16dHdDWHNaRnNVQldlczBOM3pSb0FHaGpfN2RIRWpmb2ZtTk83T0JiWi1iczJWMnktV0pmTEsxSkFIYW94cDJLNWNEVWtPRFRLd0lMMG9SSGZSZUdlUm5XZ1ZETlJPejJZcHNUWmgtN2lKOU1YcW9jRG1Bc3NKdw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-09T12:12:08+00:00",
-    "score": 8.2,
+    "id": "1c08009527",
+    "title": "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHY4NldhWnVKZFdGOVlPalYzcEREVktxMHMtQ1hveGt6aG56aFNDbm5faHZBQ2NjdFAwZUpNaUhpTjBOUGVaV0VVZGlQeHAwWlVxQzdFS3NCNENQTnRibXkzN1RuT2J5RUNHcU5ZSWJBSHhMRlNBc3FTSTJzWW91UHZvRGNKdkxZNEZOTGl0UlMzYnFr0gGaAUFVX3lxTE5La1NTRk4yX0o5SDV0encwWm42anhRc2ZBaS1hc2poVE40NjhZSV83NE54UTYxVE83Y3llYlo4ZlVQYjJqUWRPcXdGQ3ctTDc1dmVPWlVSVnV4RnctZXlxb1pGSHF1c0J3NVBad1E3V3ExNC15ZWJVRnBaTndXMTZ5VVdqamxrZVNzcmZKQjlCRG52bl84R2lpdkE?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-09T19:09:00+00:00",
+    "score": 8.18,
     "duplicates": 2
-   },
-   {
-    "id": "1ebf299ade",
-    "title": "US Stock Futures Point to Lower Open as Investors Await Federal Reserve Decision and 2027 Rate Projections: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHN3bUhWZ3k1WkE0b2hSdDJfdkNVWlpnOUsxdlcwOVJ5UzVaalZvbnZDY2RCVkROenRkWTdZUEh5b0EtTm9Cdmp0UVBpU29vVGtFRW9NSXA2YmUxYTFxNE9KM1Z6eTJ5OHFpclAzcTAyVk9wOGVfX25LdzdtNWd2akU5YWJST3FwemM4SEQ1THNmc0gwVjJlTA?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-09T14:12:00+00:00",
-    "score": 8.03,
-    "duplicates": 1
-   },
-   {
-    "id": "8a6b0755da",
-    "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYm52RlJ0WWZIT3dBbHI3NTBHbHhzam5SMFhWT3dtTE9JY0h3WWRPclk0ZTEySjNFbXNlUUlEWkI0ZFJKTkQ1emJsVmt4M3lrVnNxX29oWDdHUWY2UW1VM2ZmcnVCUElZVnYzSmk5ejVZTVRTZUN6X08zZTA5SUxPM2dCUGVYaHJsRjdHVnd1dzJsUQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-09T13:13:35+00:00",
-    "score": 7.87,
-    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
-    "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - AP News [e5263304bb]",
-    "Jim Cramer Says Fed Rate Hikes Could Fuel Inflation Instead of Curbing It, Blames Oil and Tariff Woes, But Spots One Silver Lining: 'That's Something' - TradingView [376c181cdf]",
-    "Stock Futures Slide With Nvidia Filing, Fed in Focus -- Update - marketscreener.com [32cc132b48]",
-    "Tariffs could be at the heart of the Fed's next inflation obstacle - Yahoo Finance [efec1a8909]",
-    "U.S. Stock Futures Slip With Focus on Nvidia Filing and Fed Decision - Barchart.com [a3e2258d02]"
+    "Cramer Warns Fed's Expected Quarter-Point Hike Won't Curb Tariff- and Oil-Driven Inflation - BigGo Finance [d39463870c]",
+    "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout [664ebfd3fc]",
+    "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming - AP News [e5263304bb]",
+    "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings [2c45fd92ce]",
+    "Stock Futures Slide With Nvidia Filing, Fed in Focus -- Update - marketscreener.com [32cc132b48]"
    ],
    "backend": "none",
    "model": null,
