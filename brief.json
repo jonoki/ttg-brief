@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-09T14:58:52.683962+00:00",
-  "generated_at_local": "Wed 09 Dec 2026 10:58 AST",
+  "generated_at_utc": "2026-12-09T15:14:09.701162+00:00",
+  "generated_at_local": "Wed 09 Dec 2026 11:14 AST",
   "trading_day": "2026-12-09",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -217,7 +217,7 @@
    "time_utc": "2026-12-09T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "4h 01m",
+   "in": "3h 45m",
    "consensus": "4.25%",
    "prior": "4.00%"
   },
@@ -228,10 +228,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T14:58:52.683962+00:00",
+   "as_of_utc": "2026-12-09T15:14:09.701162+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7273.5,
+   "last_price": 7290.25,
    "levels": [
     {
      "tag": "pwh",
@@ -264,7 +264,7 @@
     {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 7285.0,
+     "price": 7293.0,
      "group": "today",
      "note": "so far"
     },
@@ -283,8 +283,8 @@
      "note": "2026-12-08"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 25 above",
+     "tag": "rn_minor_dn",
+     "label": "Round 25 below",
      "price": 7275.0,
      "group": "round",
      "note": ""
@@ -396,8 +396,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T14:48:00+00:00",
-    "last_bar_age_min": 10.9,
+    "last_bar_utc": "2026-12-09T15:04:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 1091503.0,
     "prior_day": "2026-12-08",
@@ -1655,20 +1655,28 @@
     {
      "t": "2026-12-09T14:45:00+00:00",
      "o": 7279.25,
-     "h": 7285.0,
+     "h": 7293.0,
      "l": 7272.25,
-     "c": 7273.5,
-     "v": 15412.0
+     "c": 7288.5,
+     "v": 71515.0
+    },
+    {
+     "t": "2026-12-09T15:00:00+00:00",
+     "o": 7288.0,
+     "h": 7292.75,
+     "l": 7284.25,
+     "c": 7290.25,
+     "v": 15572.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-09",
-   "as_of_utc": "2026-12-09T14:58:52.683962+00:00",
+   "as_of_utc": "2026-12-09T15:14:09.701162+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26760.0,
+   "last_price": 26913.5,
    "levels": [
     {
      "tag": "pwh",
@@ -1692,11 +1700,32 @@
      "note": "since 2026-12-07"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 27000.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 26950.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 26860.5,
+     "price": 26917.75,
      "group": "today",
      "note": "so far"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 26900.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pdh",
@@ -1711,20 +1740,6 @@
      "price": 26818.75,
      "group": "week",
      "note": "2 session(s) of data — PARTIAL"
-    },
-    {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 26800.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 26750.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "vah",
@@ -1746,13 +1761,6 @@
      "price": 26715.75,
      "group": "prior_day",
      "note": "2026-12-08"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 26700.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onh",
@@ -1833,8 +1841,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-09T14:48:00+00:00",
-    "last_bar_age_min": 10.9,
+    "last_bar_utc": "2026-12-09T15:04:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 425152.0,
     "prior_day": "2026-12-08",
@@ -3092,10 +3100,18 @@
     {
      "t": "2026-12-09T14:45:00+00:00",
      "o": 26815.0,
-     "h": 26840.75,
+     "h": 26891.75,
      "l": 26758.25,
-     "c": 26760.0,
-     "v": 6746.0
+     "c": 26870.0,
+     "v": 35175.0
+    },
+    {
+     "t": "2026-12-09T15:00:00+00:00",
+     "o": 26870.75,
+     "h": 26917.75,
+     "l": 26856.25,
+     "c": 26913.5,
+     "v": 6852.0
     }
    ]
   }
@@ -3108,7 +3124,7 @@
     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVjF0cEE2S1FScFRRZ2k5SkltTzJ3NTFuYzU1NDN5cDk4dlZmX1VEQVBGejc2QXNIM1BFaFNLdEtQZlFkQXkxRlhBazYwMGQxc2pSSGVLc2FQZU45M0RrNHUzODhrcFhXeTdjVjdwd2J6YWFSMDV5OGlYZFFIVGlZSXRMZzk4U2NIcmNGZGZ4MjRCN3lCUEc1czFKWG5qTzVwRUR0RGMtRXNRRk16elBmOUFnbUh6VmpmNFV4d0xkSUxmZnFQLW1BWVQwaHE5TlJOWDhJem92dWEtclhUZ1hsUElUdnZEZm1uYk1zN2pYTklPU0hPZVhHd2prRUZTRzIyYWFwLXdDMS00aU5PRTRHb0hGMG9HR21zakQ0NVlaSUFWbFltdER3aV9BLTQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T13:40:53+00:00",
-    "score": 11.28,
+    "score": 11.24,
     "duplicates": 1
    },
    {
@@ -3117,7 +3133,7 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTZYUmwtYU84TWxXZkgzZHFrUFdjc3VrQnAtbXZuTmd6UkE2aVhXekRlWHJLaWpob0JkQk0zY1I4Ylk0N0QxOU1pczdidUdYbFlkMkhKV3lYWU5qQ181NG5FWWFfZkFZZi1HcVJLMm9SUWRveFNMa0FNQkppX1U3NXdqd3ctOFd3aEJCNUNmeko4Ml8xdk93X0VoaFdodEQ2TG4yTzVJSVhXZFdoTU5pWg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:33:30+00:00",
-    "score": 10.43,
+    "score": 10.39,
     "duplicates": 2
    },
    {
@@ -3126,8 +3142,26 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T13:09:00+00:00",
-    "score": 10.19,
+    "score": 10.15,
     "duplicates": 1
+   },
+   {
+    "id": "ce089bedc7",
+    "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - Idaho State Journal",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcTctVkJ3LWJKdUJjenVlOXN1VnFMelh2UWE5Q1N2S0xaRTBMTXJwajBXQXpvQ09kOU5yVTk4ZDNEeFJfZ21VcmZLbThJWFZGbjByXzJKN3Z1cTFaOG1UMWx4dHlFS3NVU2FoRUh3ckRlbW9zaElTbkNGeDkyanpJYzhWQ1JtRVB4Ul9TSW1LN0pXaTJTUDdMT2ZsNDQzcFQ3NFBBWGJLYmw4Snl4TUoxRFZqV2JKMWlHWjhEV0xGWUg3TmtDRFRkQTdsdTludXZzeFpkNURnWGNVWUozb01vZDlISEQ5WG5ySjhjNjJKcDhublN5TG5JLWd4OFNZREY4enM5eEF5SlJSdHBIYk9MSUpVTQ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-09T14:43:15+00:00",
+    "score": 9.91,
+    "duplicates": 10
+   },
+   {
+    "id": "7e0ae322a4",
+    "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight - Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lNzRjanJJWFd0bHFfY3A2WjQwZmF1SmhHV3BHbjZXSHBBUXlfTU90aERVak9CTEJCWWdJ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-09T13:49:51+00:00",
+    "score": 8.77,
+    "duplicates": 3
    },
    {
     "id": "370267fd95",
@@ -3135,7 +3169,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3QUNMT3hSZk9ILXlkeW1Oc0xmamgzeE9TMkNIYnhodmMwZFowY0RoY1d5Q0d5MzFKX3pNWGZVVmd5WUdhMV9DN04wSmgzZXhIMXRnbFJoVDZwOVBRQURkd3FYVzNvc193V3pmaU5GNGxxd2IzTkE?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-09T12:55:00+00:00",
-    "score": 8.66,
+    "score": 8.61,
     "duplicates": 0
    },
    {
@@ -3144,17 +3178,17 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmhLbGE0aWhTQU1YR1RRUFpjay1rT2Fsek16dHdDWHNaRnNVQldlczBOM3pSb0FHaGpfN2RIRWpmb2ZtTk83T0JiWi1iczJWMnktV0pmTEsxSkFIYW94cDJLNWNEVWtPRFRLd0lMMG9SSGZSZUdlUm5XZ1ZETlJPejJZcHNUWmgtN2lKOU1YcW9jRG1Bc3NKdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T12:12:08+00:00",
-    "score": 8.54,
+    "score": 8.49,
     "duplicates": 2
    },
    {
-    "id": "fc856eda19",
-    "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting - The Frederick News-Post",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOZ3FtY2tfV3UxZnVmN0FjdTNnLUtjWGIxT0J1RHhOcXBnb29UM3JGa2NROWRNdm12aVd4ME1NZGl6M0hfRUh5d21CTGdSbnlhUUJLTTQ0cVRDZzgwX0hrMDJZMVY1VTdTTXlnb1VzWkhHTnRnMHNIdWxYaFNkS0d6Z0NUc2JmWmdsb3AtbXVjWFZCVkRWUFhPa2ozVHJsUjJGZmUtU3VNVFVwbEEtY2tCUEUtUTJMNGVKU1Zxc3ozUDBCTFZqenRSTzZjaHBtdmoyc0JTb29HYjdaeVRpVDRmYlYyU3B6VGd2Qk9hQk0wOGkyTGwxTWpUeUE0bGYzLTI3ODNaX0RPVDNlcm15Xy1PZ2hsa1dZS1JXaGc?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-09T14:30:00+00:00",
-    "score": 8.42,
-    "duplicates": 7
+    "id": "8a6b0755da",
+    "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYm52RlJ0WWZIT3dBbHI3NTBHbHhzam5SMFhWT3dtTE9JY0h3WWRPclk0ZTEySjNFbXNlUUlEWkI0ZFJKTkQ1emJsVmt4M3lrVnNxX29oWDdHUWY2UW1VM2ZmcnVCUElZVnYzSmk5ejVZTVRTZUN6X08zZTA5SUxPM2dCUGVYaHJsRjdHVnd1dzJsUQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-09T13:13:35+00:00",
+    "score": 8.17,
+    "duplicates": 1
    },
    {
     "id": "3ea182f203",
@@ -3162,17 +3196,8 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalNNbHQ1cnFXaU1YQ2t3ajVyOHUyY3ZTVGs4OEs1STEtdUhhWkdPSnRHbW5VMWo3djY3MzVLd3NBdjdxczhRVnY1R0M1VDlmWFVlcU1keGR0NjRjc1NST055am9vQ21ITW5PVElDbExLRFFXS0tTYkNVTkFnT1BvcVJFcHo3RUt1MHNwMzQ3MXhPZUU1SDRtbDl2RUQ1eGwxa3c?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T13:08:44+00:00",
-    "score": 8.19,
+    "score": 8.15,
     "duplicates": 1
-   },
-   {
-    "id": "57ce05774b",
-    "title": "Federal Reserve expected to raise interest rates as inflation stays above target - kens5.com",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcE5PYy1BbWhzQThOUWdtYWRGMXB4bUsyZEFLUTYwc0RoeGVSWmdoNUJqbnZtSmk0R2xvR0hUYXo2Nk1hSDlKQ1lfbE05cnd0ckJlWnpYVUVGQU9aZ3NyQTJHdXVGOThyV3hidm1sNGtZNnVqOXNWNjREOXczSHNxdDBRWFlSQnVIS3NaMzM4Qk9PQlp3REhOTFRnUktDWEc0UHVlRzBERDVXOW02VFZOcG5MMVFXMEl3ZGVxbTdOMXkzWEFvU1Y1bTJuR0xmVDU5SHV2WnZxdll4RkFDMTJ2eElqSGM4Wm5UcF84WGNjcDY0ajlwS1JVUjY1MA?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-09T13:07:30+00:00",
-    "score": 8.19,
-    "duplicates": 2
    },
    {
     "id": "d8305bc015",
@@ -3180,17 +3205,8 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXYwUjRKcHZLZDlqWHZoVERoQ3FZcDZlaEZfT2hMVEdmNXd1STZxWWhPT05SQXRPbkhOUlpnOGkzX1dlOXRIVkt0UnkxQk9JXzR5czdXcnJfWDdjemI0N1lPLUswWC02OFdLTDhCVzlTX2plS3h0RkVEMEVXSzZ4eEVQMjZfNk5BaTJPZWo0d2hscHJzbGhqUk1GNEU0ODVKU1M3OEIxWDhTQkhUTlh2ejBMRQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-09T12:24:43+00:00",
-    "score": 8.07,
+    "score": 8.03,
     "duplicates": 0
-   },
-   {
-    "id": "ce089bedc7",
-    "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - Idaho State Journal",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcTctVkJ3LWJKdUJjenVlOXN1VnFMelh2UWE5Q1N2S0xaRTBMTXJwajBXQXpvQ09kOU5yVTk4ZDNEeFJfZ21VcmZLbThJWFZGbjByXzJKN3Z1cTFaOG1UMWx4dHlFS3NVU2FoRUh3ckRlbW9zaElTbkNGeDkyanpJYzhWQ1JtRVB4Ul9TSW1LN0pXaTJTUDdMT2ZsNDQzcFQ3NFBBWGJLYmw4Snl4TUoxRFZqV2JKMWlHWjhEV0xGWUg3TmtDRFRkQTdsdTludXZzeFpkNURnWGNVWUozb01vZDlISEQ5WG5ySjhjNjJKcDhublN5TG5JLWd4OFNZREY4enM5eEF5SlJSdHBIYk9MSUpVTQ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-09T14:43:15+00:00",
-    "score": 7.96,
-    "duplicates": 6
    },
    {
     "id": "6047781514",
@@ -3198,7 +3214,7 @@
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUm9Tc0dSbUVSb05sZ2RSQm53SE5qbjJYNmZrSm5rX1pmOUc2UHNzazVrQzJmekc2N0Rmc1lCTEl4VHY2WE84cVhLbEszNER2Q3k5Wk8wU1F5ekJtY2xtOXUyTm43TmRhSWlkQVotTWprcXZ5bElLSUhMcVVtanEzb2F6QUJnN2VGV1Q0?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-09T11:30:54+00:00",
-    "score": 7.92,
+    "score": 7.88,
     "duplicates": 1
    },
    {
@@ -3207,7 +3223,7 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT19zZ2ZVUU9pZFVpaFQ2Q2xVOVJZWE1oUEFUWGIwU3FNUUhmZ3VfTWJmS0NjXy1DRnhuUEZxeHlxWkc0ZHd5Z0pHR0NPelRUU2tIOXhXeXhxc1hzMUpOc3RjTF9PQ3dXdTd3SV9yMFd3cUlySDZndG9Jb3B6RzkxdDFmc09IS19NdkhRdk9zNWdCenpJa2RtMEJidEgxMWRXeTVYWWVPTlhBdElD?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-09T08:02:27+00:00",
-    "score": 7.84,
+    "score": 7.8,
     "duplicates": 2
    }
   ],
@@ -3216,8 +3232,8 @@
     "Jim Cramer Says Fed Rate Hikes Could Fuel Inflation Instead of Curbing It, Blames Oil and Tariff Woes, But Spots One Silver Lining: 'That's Something' - TradingView [376c181cdf]",
     "U.S. Stock Futures Slip With Focus on Nvidia Filing and Fed Decision - Barchart.com [a3e2258d02]",
     "Stock Futures Slide With Nvidia Filing, Fed in Focus - WSJ [152afc9782]",
-    "Broadcom Slides Ahead of Earnings as AI Trade Braces for a Triple Test: Fed, Nvidia Filing, Chip Guidance - BigGo Finance [370267fd95]",
-    "US Stock Futures Slip as Wall Street Awaits Fed’s Interest Rate Decision - CoinGape [bd14ef3db7]"
+    "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - Idaho State Journal [ce089bedc7]",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight - Howl.Link [7e0ae322a4]"
    ],
    "backend": "none",
    "model": null,
