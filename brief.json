@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-10T13:27:15.188461+00:00",
-  "generated_at_local": "Thu 10 Dec 2026 09:27 AST",
+  "generated_at_utc": "2026-12-10T13:30:24.831937+00:00",
+  "generated_at_local": "Thu 10 Dec 2026 09:30 AST",
   "trading_day": "2026-12-10",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "overnight",
+  "run": "post-data",
   "variant": "public"
  },
  "calendar": {
@@ -22,8 +22,8 @@
      "what": "Consumer prices excluding food and energy (08:30 ET).",
      "why": "The Fed's preferred CPI read; a 0.1-point surprise on core moves rate expectations and index futures immediately."
     },
-    "actual": null,
-    "note": null,
+    "actual": "0.2%",
+    "note": "actual via BLS API",
     "consensus": "0.2%",
     "prior": "0.3%",
     "source": "",
@@ -40,8 +40,8 @@
      "what": "Consumer prices excluding food and energy (08:30 ET).",
      "why": "The Fed's preferred CPI read; a 0.1-point surprise on core moves rate expectations and index futures immediately."
     },
-    "actual": null,
-    "note": null,
+    "actual": "2.9%",
+    "note": "actual via BLS API",
     "consensus": "2.9%",
     "prior": "2.6%",
     "source": "",
@@ -58,8 +58,8 @@
      "what": "Headline consumer price index — the inflation rate consumers feel (08:30 ET).",
      "why": "Top-tier release: inflation surprises reprice the whole rates curve and hit long-duration Nasdaq names hardest."
     },
-    "actual": null,
-    "note": null,
+    "actual": "-0.1%",
+    "note": "actual via BLS API",
     "consensus": "-0.1%",
     "prior": "0.4%",
     "source": "",
@@ -76,8 +76,8 @@
      "what": "Headline consumer price index — the inflation rate consumers feel (08:30 ET).",
      "why": "Top-tier release: inflation surprises reprice the whole rates curve and hit long-duration Nasdaq names hardest."
     },
-    "actual": null,
-    "note": null,
+    "actual": "3.7%",
+    "note": "actual via BLS API",
     "consensus": "3.7%",
     "prior": "3.7%",
     "source": "",
@@ -140,14 +140,14 @@
    }
   ],
   "next_event": {
-   "name": "Core CPI m/m",
+   "name": "30-Year bond auction (reopening)",
    "impact": "high",
-   "time_utc": "2026-12-10T13:30:00+00:00",
-   "local": "09:30 AST",
-   "et": "08:30 ET",
-   "in": "2 min",
-   "consensus": "0.2%",
-   "prior": "0.3%"
+   "time_utc": "2026-12-10T18:00:00+00:00",
+   "local": "14:00 AST",
+   "et": "13:00 ET",
+   "in": "4h 29m",
+   "consensus": null,
+   "prior": null
   },
   "sources": [],
   "warnings": []
@@ -3028,7 +3028,24 @@
  },
  "flags": [],
  "earnings": {
-  "reported": [],
+  "reported": [
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom Inc.",
+    "timing": "unknown",
+    "date": "2026-12-09",
+    "reported_at": "12/9/2026",
+    "reported": true
+   },
+   {
+    "symbol": "ADBE",
+    "name": "Adobe Inc.",
+    "timing": "unknown",
+    "date": "2026-12-09",
+    "reported_at": "12/9/2026",
+    "reported": true
+   }
+  ],
   "today": [
    {
     "symbol": "COST",
