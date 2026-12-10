@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-10T11:40:21.567490+00:00",
-  "generated_at_local": "Thu 10 Dec 2026 07:40 AST",
+  "generated_at_utc": "2026-12-10T11:55:37.368101+00:00",
+  "generated_at_local": "Thu 10 Dec 2026 07:55 AST",
   "trading_day": "2026-12-10",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -145,7 +145,7 @@
    "time_utc": "2026-12-10T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "1h 49m",
+   "in": "1h 34m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -156,10 +156,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-10",
-   "as_of_utc": "2026-12-10T11:40:21.567490+00:00",
+   "as_of_utc": "2026-12-10T11:55:37.368101+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7232.5,
+   "last_price": 7221.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -187,7 +187,7 @@
      "label": "Overnight high",
      "price": 7302.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 741 bars"
+     "note": "since 18:00 ET, 756 bars"
     },
     {
      "tag": "pdh",
@@ -239,8 +239,8 @@
      "note": "2026-12-09"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
      "price": 7225.0,
      "group": "round",
      "note": ""
@@ -248,7 +248,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7224.0,
+     "price": 7224.05,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -303,14 +303,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-10T11:30:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-10T11:45:00+00:00",
+    "last_bar_age_min": 10.6,
     "market_state": "open",
     "profile_volume": 1429882.0,
     "prior_day": "2026-12-09",
     "prior_day_rth_range": 132.0,
     "overnight_range": 133.0,
-    "gap_vs_prior_close": -32.0,
+    "gap_vs_prior_close": -42.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 167.45,
     "atr_days": 14,
@@ -1458,9 +1458,17 @@
     {
      "t": "2026-12-10T11:30:00+00:00",
      "o": 7233.0,
-     "h": 7233.0,
-     "l": 7231.75,
-     "c": 7232.5,
+     "h": 7233.25,
+     "l": 7220.25,
+     "c": 7221.5,
+     "v": 3090.0
+    },
+    {
+     "t": "2026-12-10T11:45:00+00:00",
+     "o": 7221.75,
+     "h": 7222.0,
+     "l": 7219.75,
+     "c": 7221.75,
      "v": 0.0
     }
    ]
@@ -1468,10 +1476,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-10",
-   "as_of_utc": "2026-12-10T11:40:21.567490+00:00",
+   "as_of_utc": "2026-12-10T11:55:37.368101+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26714.25,
+   "last_price": 26656.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1499,7 +1507,7 @@
      "label": "Overnight high",
      "price": 27058.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 741 bars"
+     "note": "since 18:00 ET, 756 bars"
     },
     {
      "tag": "pgh",
@@ -1537,13 +1545,6 @@
      "note": "1 session(s) of data — PARTIAL"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 26800.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "poc",
      "label": "Prior-day POC",
      "price": 26755.5,
@@ -1551,15 +1552,8 @@
      "note": "2026-12-09 RTH, bin 1.0"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 26750.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
      "price": 26700.0,
      "group": "round",
      "note": ""
@@ -1572,11 +1566,25 @@
      "note": "70 % value area"
     },
     {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 26650.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26644.1,
+     "price": 26644.77,
      "group": "overnight",
      "note": "typical-price VWAP"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 26600.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pdo",
@@ -1622,14 +1630,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-10T11:30:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-10T11:45:00+00:00",
+    "last_bar_age_min": 10.6,
     "market_state": "open",
     "profile_volume": 533539.0,
     "prior_day": "2026-12-09",
     "prior_day_rth_range": 580.75,
     "overnight_range": 734.25,
-    "gap_vs_prior_close": -171.25,
+    "gap_vs_prior_close": -228.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 946.23,
     "atr_days": 14,
@@ -2777,9 +2785,17 @@
     {
      "t": "2026-12-10T11:30:00+00:00",
      "o": 26715.25,
-     "h": 26718.75,
-     "l": 26712.75,
-     "c": 26714.25,
+     "h": 26722.25,
+     "l": 26647.5,
+     "c": 26659.25,
+     "v": 2237.0
+    },
+    {
+     "t": "2026-12-10T11:45:00+00:00",
+     "o": 26658.0,
+     "h": 26660.0,
+     "l": 26649.0,
+     "c": 26656.75,
      "v": 0.0
     }
    ]
@@ -2793,8 +2809,8 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVfTkYzMnlKTXJDYTFzZDV4dVFpcnVpNUJBelcwVDhtWlpYb0M5dFVXOXpwVFdkLWR0R013b1NPVHBjcTczaXp4b01KUmFLZ29zeXBFbk1kczNJYnNNM0dOVjM0S0JsT1BnVnUySmcxNEFCVDV2YU1STDFoZHZaNmdqX3BvYUc4ZEk5WHlQQjA1TnkwR1hBSg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-10T09:57:31+00:00",
-    "score": 12.21,
-    "duplicates": 0
+    "score": 13.17,
+    "duplicates": 2
    },
    {
     "id": "1457f0148d",
@@ -2802,16 +2818,16 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTXdPOTBRV3J6WlFCc2NBTDBVZnBYODh0bzRMMER3VzFhTUZBdUlsRjA4S0o0eGJkY2c3Vlp2bFlNMGNReksxUEhSem9GQ1VYcl80b2FBbXlRZUFlb0dHdDc0TjZLamRLMFE3MjZfOG85V2RpNDVyZWE0RGhlWEhPbXc0U2JySkRFYXJ0MWI4QjhJMUE2UEVQMGYzRWp6UjZWODljN2Q5Z19yT0lyZldLRVFWYTNwTHFYbFRBYXpB?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-10T09:22:00+00:00",
-    "score": 11.62,
+    "score": 11.57,
     "duplicates": 3
    },
    {
-    "id": "cf0b36c7b8",
+    "id": "91b7a83374",
     "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNEVhUDhsUkpzS29MUFRBWTYxX25FVEJieXJPMy1NbXJycTRKMkFPaFpGUVVOWkhNYUN4ZnJTZnBGeEJmRE5lbVNFaDR2VmZwS2VpQzZWaXlPU0V6bkRMNGNLTE5nend5dE9ZOWJwQm94b3FoWG1hMWdrc1JrZmJ0VlVsczU0QkQyeURGQ2FkNzZqV2ZfenBmRnpzU0Q1WDkwRmpHaDJnVjlMZnY0V01WWjQzOXpOSmkwYlloNmVmYVNvYzF0YmFTakdRRDA2dkdBTF91bDVHdmlqYVI2TDloSEpxejJnNWlEOXVnWHdGT2xvQ0JW?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTC15VE54UFcyWlB6cFVwbVdVWk1Zdmt4NUlyTUhWUVdpUTdYNEZiYW5PM3d5V2pVRWY5aG1GT0tfZ2NVMkZWeU9sZUg0VlF2N3lIX1I3eHVCU25pNE9iNlFHVzV1cUhacDJvZUlVNHdVcS0wNE5jYkRDVlAzakZvUHZjQ09hRE96bnBIR051cEd3V3I3eTl2VDd3YXIyNFVCOEwyYW9wdjBhOVNjekNqd0piQUd5OUo4YWdWOW0xTjZtNS1wczBRN3o1NGhyRGJCeHNuSTBmV1M4ZXhxTDk5bTc3bTdHUThIUWl3d3d0VUIwOVBa?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-10T04:24:57+00:00",
-    "score": 11.29,
+    "score": 11.25,
     "duplicates": 0
    },
    {
@@ -2820,17 +2836,8 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWFhdGRsTzZydHhLU2k5WmRaSHFEOXRfSVF2dVRObW9NMHhycG1rQ3lQSDVKUUZhSVlXdWpVRG55SEhrVHVPZlZUeFdMY1lkYnpDdW5RWTNMQnA5Q3NUTzJWa2pzZ1hNRjl2SWRqRkk0aU5uel9NRzhBWGNUaEdfQ3JPa0FPdDYtNmVWZEJadjZZRWpOY0FOUDF3ZTk1a1JCZXpjY3RXMDlNc3B3bWotZGpMYw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-10T09:04:25+00:00",
-    "score": 10.57,
+    "score": 10.52,
     "duplicates": 0
-   },
-   {
-    "id": "f6425294ee",
-    "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-10T11:01:43+00:00",
-    "score": 10.39,
-    "duplicates": 1
    },
    {
     "id": "fee86ed69a",
@@ -2838,7 +2845,7 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaVhDeXZGN3g1NmlfWW95TUJVdGlYSW5Zc09GNnE4T0hJbnh6MTVYT2toN2tWc0piMTlBcHkxem0wQU56RVdnbGtBS1F4LUFudTVNazNDa0Z4Y3ZfQTRrOWlNZDNsVFpwaDdYSEE4ZzY5SllWQjhOYTVFTlFKZ3lnbUxlSEVKV0FfSEdQNU11aTJjOC11a2xZVVBIZk4?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-10T10:45:27+00:00",
-    "score": 9.85,
+    "score": 9.81,
     "duplicates": 0
    },
    {
@@ -2847,7 +2854,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIZXc2Nnc3dDVNV190Z2VBbWFOMEZ4anRoYjV6SkV6Y09MWDhjdENTbnJMWUk1QzdRVWVpTGV5MU16LUQzUnFibWZuaEhKVl9GbDZqd3p2aXMtTFVaVEREaEFyMk9XNTdMcTZRWFJtU1ZDLTlxTGc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-10T07:35:00+00:00",
-    "score": 9.82,
+    "score": 9.78,
     "duplicates": 0
    },
    {
@@ -2856,8 +2863,26 @@
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWZaOU9YeThXSURkdzBUZmx5blFjbk12Tmd6VFplVmJwQUtPWEJvbzB3WFViWW5CUEhRdzhtWUZwdmFNR1R5TWlZcjcxWXdOUWVqclBjUnhFd3IyNG5jYVN1cFZtRXV3eG1FM3lkZjBlNnN0S3lBWExjQXlvTkUxM3pCRlZlT1ZhLWFlX0o5OUota1Zrb2tLRnpGeExzeW5zNUZoaDFGaDFQeVM0MFRabmxzWE9PWktYdjNtMUNkR25taWRUVFV6VlMxOWhoUFV4UlVHdGpEVDEtTVVYNWlQc0ZiUmpUZk1LTzFScg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-10T10:29:51+00:00",
-    "score": 9.8,
+    "score": 9.76,
     "duplicates": 1
+   },
+   {
+    "id": "abc352b5ad",
+    "title": "Treasury yields are little changed after Fed hike as traders await inflation data - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-10T09:21:26+00:00",
+    "score": 9.57,
+    "duplicates": 1
+   },
+   {
+    "id": "b7a2482460",
+    "title": "US Treasury Yields Rise Early Thursday as Fed Projected Two Rate Increases in 2027 Without Sight of October Inflation Print - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSXktOGN3SEFIRUxiWFJuOGtkbkRUZGdKNldvVjdHMHdYVWNhdGVSaWVIcFdjazBnUW9PeXYzOWNPQ1VvcmRvczdfNTFoUDNlV0xNMU5FV3VjZnp4NVcyT0h4MjZleFBpalFNci1hcVdleWJPR0J2ZnpDS2VkNGV6NE1vR2tzLWVKY0E3RkJQYi16WWpWYjlhdzZ5TENzQVdLRGU1Y05ROFN0YmRGcXBQLWJZMFRPbnphWllJdlJvM0N0X05sT0lnNHR3aS1DX0NfNlNFYWFPUENuRjlaeWNrSGc5emRaLVU?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-10T10:04:25+00:00",
+    "score": 9.19,
+    "duplicates": 0
    },
    {
     "id": "eef522faf9",
@@ -2865,16 +2890,7 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CbWRZQzdBeHhremtMZ09qVlpSTUcwc3Flck53TXZ3MzdtOTZydERiR1JNU2RBdkVwVkhleVREbXpROE5WSU5pTjhRLXpNc1lUYjhkdW9ydjVCS2w3T1NuMV9MNUR1SWRoaGhNckNPSmxxM29LaFdiY3VYUXI?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-10T09:57:22+00:00",
-    "score": 9.21,
-    "duplicates": 0
-   },
-   {
-    "id": "c7f8f334fb",
-    "title": "Treasury yields are little changed after Fed hike as traders await inflation data - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-10T09:21:26+00:00",
-    "score": 9.11,
+    "score": 9.17,
     "duplicates": 0
    },
    {
@@ -2883,26 +2899,26 @@
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHpPb25oQXp3X01IMU9DNlpDSG9VRFVfZzBwa1BLaWNwV2JTU2xjcnU3SzVrUkV5VEVHTDVyZ0ZraDZ5N1hwNmJRU0VsTXFfN3RxcHJ0Wm9hY1FYT3BzUUJJcFFSYm5hNHZ4RVdVdGx4THpDak1PZUJLYU82Zy1ETW1R?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-10T08:01:45+00:00",
-    "score": 8.89,
+    "score": 8.85,
     "duplicates": 0
    },
    {
-    "id": "fe83a769da",
-    "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses - Investor's Business Daily",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
-    "source": "gnews_megacap",
-    "published_utc": "2026-12-10T04:08:00+00:00",
-    "score": 8.74,
-    "duplicates": 0
+    "id": "401f394de0",
+    "title": "Federal Reserve raises key interest rate by a quarter point, signals more hikes to come in 2027 - WKYC",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPQl93ME15eWUxdkJVZ1F4Yl90djl4Z3JRZlNxWnI0NE5HME5LOWZuRDQ3S0lfWjFRYW5FU2gzTTYxQk9JRjNqMUZPSFY2bVY4azV2QTJvOVpVTzV6Z2s1YUpmXy1FdUYtLTFqbzk4M1owcDVvYlRmYTZqd1c0M3pSWHpFeUVKQ1dDODdLVDZaVV9ocVRwcHc2Y3pqUm1ESjFZZEdTT0RXVER6WlM2X2NJZ1c2X2NQVUtERzd3b2h5N1o0YUo2WjhQdmZuRk9TUGRvVW95Z28zRFc0UUlnVFZwRFA4OC1pU0VuQklWRkxLc0RwNVNJaDRZZ1ZGLS15aVBnbjlFSzktcUhWeVBKOWNyTXNlNGtLaGFiQWszcEtB?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-10T10:35:00+00:00",
+    "score": 8.78,
+    "duplicates": 8
    }
   ],
   "summary": {
    "lines": [
     "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [c117cf28a2]",
     "The Federal Reserve's Initial December Inflation Forecast Has Arrived, and There's a Subtle Silver Lining for Wall Street - Nasdaq [1457f0148d]",
-    "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView [cf0b36c7b8]",
+    "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView [91b7a83374]",
     "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test - Bloomberg.com [c160084f64]",
-    "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com [f6425294ee]"
+    "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus - Yahoo Finance [fee86ed69a]"
    ],
    "backend": "none",
    "model": null,
