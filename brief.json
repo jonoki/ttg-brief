@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-11T11:56:23.134435+00:00",
-  "generated_at_local": "Fri 11 Dec 2026 07:56 AST",
+  "generated_at_utc": "2026-12-11T12:12:03.503413+00:00",
+  "generated_at_local": "Fri 11 Dec 2026 08:12 AST",
   "trading_day": "2026-12-11",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -37,7 +37,7 @@
    "time_utc": "2026-12-11T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "7h 03m",
+   "in": "6h 47m",
    "consensus": null,
    "prior": null
   },
@@ -48,10 +48,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-11",
-   "as_of_utc": "2026-12-11T11:56:23.134435+00:00",
+   "as_of_utc": "2026-12-11T12:12:03.503413+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7069.5,
+   "last_price": 7080.0,
    "levels": [
     {
      "tag": "wh",
@@ -103,8 +103,15 @@
      "note": ""
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 25 above",
+     "tag": "onh",
+     "label": "Overnight high",
+     "price": 7083.25,
+     "group": "overnight",
+     "note": "since 18:00 ET, 773 bars"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 25 below",
      "price": 7075.0,
      "group": "round",
      "note": ""
@@ -115,13 +122,6 @@
      "price": 7072.88,
      "group": "profile",
      "note": "2026-12-10 RTH, bin 0.25"
-    },
-    {
-     "tag": "onh",
-     "label": "Overnight high",
-     "price": 7071.0,
-     "group": "overnight",
-     "note": "since 18:00 ET, 757 bars"
     },
     {
      "tag": "pdc",
@@ -161,7 +161,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7026.64,
+     "price": 7028.86,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -188,14 +188,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-11T11:46:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-11T12:02:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 1591026.0,
     "prior_day": "2026-12-10",
     "prior_day_rth_range": 229.5,
-    "overnight_range": 80.5,
-    "gap_vs_prior_close": 18.5,
+    "overnight_range": 92.75,
+    "gap_vs_prior_close": 29.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 167.14,
     "atr_days": 14,
@@ -1351,20 +1351,28 @@
     {
      "t": "2026-12-11T11:45:00+00:00",
      "o": 7068.5,
-     "h": 7071.0,
+     "h": 7083.25,
      "l": 7068.0,
-     "c": 7069.5,
-     "v": 526.0
+     "c": 7079.75,
+     "v": 9230.0
+    },
+    {
+     "t": "2026-12-11T12:00:00+00:00",
+     "o": 7079.5,
+     "h": 7082.0,
+     "l": 7077.25,
+     "c": 7080.0,
+     "v": 1886.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-11",
-   "as_of_utc": "2026-12-11T11:56:23.134435+00:00",
+   "as_of_utc": "2026-12-11T12:12:03.503413+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26133.0,
+   "last_price": 26168.25,
    "levels": [
     {
      "tag": "wh",
@@ -1416,18 +1424,18 @@
      "note": ""
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
+     "tag": "onh",
+     "label": "Overnight high",
+     "price": 26198.75,
+     "group": "overnight",
+     "note": "since 18:00 ET, 773 bars"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
      "price": 26150.0,
      "group": "round",
      "note": ""
-    },
-    {
-     "tag": "onh",
-     "label": "Overnight high",
-     "price": 26145.5,
-     "group": "overnight",
-     "note": "since 18:00 ET, 757 bars"
     },
     {
      "tag": "rn_major_dn",
@@ -1474,7 +1482,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 25858.02,
+     "price": 25866.02,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1501,14 +1509,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-11T11:46:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-11T12:02:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 573143.0,
     "prior_day": "2026-12-10",
     "prior_day_rth_range": 1062.25,
-    "overnight_range": 507.25,
-    "gap_vs_prior_close": 130.0,
+    "overnight_range": 560.5,
+    "gap_vs_prior_close": 165.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 930.12,
     "atr_days": 14,
@@ -2664,10 +2672,18 @@
     {
      "t": "2026-12-11T11:45:00+00:00",
      "o": 26133.75,
-     "h": 26145.5,
-     "l": 26129.75,
-     "c": 26133.0,
-     "v": 265.0
+     "h": 26198.75,
+     "l": 26124.5,
+     "c": 26181.5,
+     "v": 3906.0
+    },
+    {
+     "t": "2026-12-11T12:00:00+00:00",
+     "o": 26178.5,
+     "h": 26190.25,
+     "l": 26151.25,
+     "c": 26168.25,
+     "v": 603.0
     }
    ]
   }
@@ -2680,7 +2696,7 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T02:49:00+00:00",
-    "score": 12.48,
+    "score": 12.44,
     "duplicates": 0
    },
    {
@@ -2689,7 +2705,7 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGlfZzZjeTN3bEhKUkVJWGFkbkpLbTA3bEd2Ukhwei16dnlmM3BwamdxVUs2OHZOTDJpNVoxT08yX0V6SVNfcXNBZ19tTnRieDJqMVFLN2huMnBjTWJwUDhzaUV5dUZkdF9FT2lFMm5EYjdBdGFiSXZPVGpvMWw2bzhlbXFWYU56Rm5VUmUzTFZGOUlDTzJHYmI0TlBQNGsza04ydV9kcWlMSXRmTkVCbkxLc0M2VFZiSnp3RmxR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T11:48:10+00:00",
-    "score": 9.98,
+    "score": 9.93,
     "duplicates": 0
    },
    {
@@ -2698,7 +2714,7 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T09:58:53+00:00",
-    "score": 8.67,
+    "score": 8.63,
     "duplicates": 0
    },
    {
@@ -2707,8 +2723,17 @@
     "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-11T11:51:00+00:00",
-    "score": 8.49,
+    "score": 8.44,
     "duplicates": 0
+   },
+   {
+    "id": "da4681088c",
+    "title": "Stock futures drop as inflation worries resurface (SPX:) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcV9kNzBGVTAyZGUwMDA1d29HTUg1Q3M4WDgxcUd6UXpIYTVNamdHUHhHRDlwbDRXRzR4a3BkUjF2TWlVb1B2RGNwTUplXzBfM3ZVTkNSck9PNUlrUkhoaUNMNHQ0MkUyMHNWUzlRVWlNUGJEc0NJUmt0WmFIMVNvLU53UnFBNUtf?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-11T09:21:56+00:00",
+    "score": 8.03,
+    "duplicates": 2
    },
    {
     "id": "2899fad33c",
@@ -2725,7 +2750,7 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T10:46:43+00:00",
-    "score": 7.81,
+    "score": 7.76,
     "duplicates": 1
    },
    {
@@ -2734,7 +2759,7 @@
     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVEJmemh3V2sxUW5VR1hjLWxjcEhOcWM0STg0cFdDd1U2ajRDSlBjV0d6RTRXRWhCSzl5UkJEV2dydWpUcWU5Z1NFeFV1eEtPVmczcHd6WGZPQmYyVWJxa3U5REVRbl9TOFB1bWp2NVpLOFItSnZMb1BNMDhNSHdVQmdaWGxMMEJwclJ2Ynd1eFBTbGQzZlVGWHFpajJ5UFp1UU1ueVBueGdGMVRDbkpOTzV0V3QyeDJmS2FTU2cyc2lhc0hsdWtrR3pfdFNOV1lDdnplbFI5NUFtd0pjZEhPVzJseDFGRFdiOFZUWXd1M0Voc2Yza0s0Y25iOXNjZEw1WjVvT0xrbjhQQ2thM2hTZm03czJUTTMxY2Zr?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T10:15:04+00:00",
-    "score": 7.72,
+    "score": 7.68,
     "duplicates": 1
    },
    {
@@ -2743,24 +2768,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDd3THFTOGRnUEhHVlctalVzalo1VmZ4a2gzSWlOajNyRU11QU0xckVmTm9OdXZBY2FicGlndEJ5bDhfYmFxVVFxb1NWVlJrTThkSjhJMGxBQnlTblVQMVV2eXNfZWVqX3dYTnJSdk9vYWZONC1oalYzUTlvTDNMS2JSWmU0Y3FkZDY2bHpQRFFyTEw2REw0ZmNDZnhGeG8?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-11T09:25:02+00:00",
-    "score": 7.58,
-    "duplicates": 1
-   },
-   {
-    "id": "da4681088c",
-    "title": "Stock futures drop as inflation worries resurface (SPX:) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcV9kNzBGVTAyZGUwMDA1d29HTUg1Q3M4WDgxcUd6UXpIYTVNamdHUHhHRDlwbDRXRzR4a3BkUjF2TWlVb1B2RGNwTUplXzBfM3ZVTkNSck9PNUlrUkhoaUNMNHQ0MkUyMHNWUzlRVWlNUGJEc0NJUmt0WmFIMVNvLU53UnFBNUtf?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-11T09:21:56+00:00",
-    "score": 7.57,
-    "duplicates": 1
-   },
-   {
-    "id": "579195dca1",
-    "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTNacGtJanVVSGJaR2l1bE16bEJEMFZsVFRERGpGbk9oeXFXb2FlYlBoM1Vmd2pNdW1XcjduVVRGQ1h6MENKY2lnUDhhSGdfQU9FUFVtY2RXMVpQak82OHgyRTNsQVh0bU1KUnNfd0VtRk8tbnFCSFQzcV93MzRFWkVQZlVIOXRkeWtWNmctV1RxTm5HNzl1ZENCOUpRcHJIa2JPTTlUTG5ZVkE?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-11T09:10:23+00:00",
     "score": 7.54,
     "duplicates": 1
    },
@@ -2774,13 +2781,22 @@
     "duplicates": 0
    },
    {
-    "id": "41d13eec63",
-    "title": "Hawkish Fed dot plot weighs on stock futures. - CME Group",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTFyZm54Rk5aWXp0SVhmU2kzSVlkQnFzdjR1NXdHNlVJNDlwanQ3SmIydS1KYVpvaWNUaktyVzJtSXJlWXhsbXZBR1VhSnNrZVRReGx4NnJuWXIxVFhOWGNRaTdrNzNLUFdfZk96azBtYUw5TEhKZ3lHT1JYcl9BLUFMc1VWM3R5eEF5UEZtNUpUQVlteW1uQjZ0X21NRVIzVmJN?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-11T08:27:36+00:00",
-    "score": 7.42,
-    "duplicates": 0
+    "id": "579195dca1",
+    "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTNacGtJanVVSGJaR2l1bE16bEJEMFZsVFRERGpGbk9oeXFXb2FlYlBoM1Vmd2pNdW1XcjduVVRGQ1h6MENKY2lnUDhhSGdfQU9FUFVtY2RXMVpQak82OHgyRTNsQVh0bU1KUnNfd0VtRk8tbnFCSFQzcV93MzRFWkVQZlVIOXRkeWtWNmctV1RxTm5HNzl1ZENCOUpRcHJIa2JPTTlUTG5ZVkE?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-11T09:10:23+00:00",
+    "score": 7.5,
+    "duplicates": 1
+   },
+   {
+    "id": "a2cbff3c9a",
+    "title": "U.S. Federal Reserve Raises Interest Rates As Inflation Remains Elevated - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRDMzdvNU5VUWN3enh2RlNub1lwRXFubTk2emZJTi0ybXJZbGJlcGhOYUh1MUJTWFVWai14TkdRYW9UTkhjdnlJYVNUOFlhbzJPY1l4NzlTcEJ5LVpIaExlamhoNTVlVEZ2M2RfMjJkVWFnNWtwWnJUNTVwN0dxNkYwOU5fTTdpWFloNDYwdi01dUdpVU1yWWJtbERRNWJtSGVidnFwUjdONVFM?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-11T09:04:00+00:00",
+    "score": 7.48,
+    "duplicates": 1
    }
   ],
   "summary": {
@@ -2789,7 +2805,7 @@
     "Nasdaq Futures Climb as Oil Slump Offers Relief to AI Stocks; Fed Speak on Tap - Barchart.com [f710ce290e]",
     "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [af5caa7087]",
     "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so. [672383016a]",
-    "Chip export control bills in peril as House fails to advance defense authorization measure [2899fad33c]"
+    "Stock futures drop as inflation worries resurface (SPX:) - Seeking Alpha [da4681088c]"
    ],
    "backend": "none",
    "model": null,
