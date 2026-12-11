@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-11T12:59:05.698189+00:00",
-  "generated_at_local": "Fri 11 Dec 2026 08:59 AST",
+  "generated_at_utc": "2026-12-11T13:14:47.750864+00:00",
+  "generated_at_local": "Fri 11 Dec 2026 09:14 AST",
   "trading_day": "2026-12-11",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -37,7 +37,7 @@
    "time_utc": "2026-12-11T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "6h 00m",
+   "in": "5h 45m",
    "consensus": null,
    "prior": null
   },
@@ -48,10 +48,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-11",
-   "as_of_utc": "2026-12-11T12:59:05.698189+00:00",
+   "as_of_utc": "2026-12-11T13:14:47.750864+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7054.5,
+   "last_price": 7048.25,
    "levels": [
     {
      "tag": "wh",
@@ -96,25 +96,11 @@
      "note": "70 % value area"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 50 above",
-     "price": 7100.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 7083.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 820 bars"
-    },
-    {
-     "tag": "rn_minor_up",
-     "label": "Round 25 above",
-     "price": 7075.0,
-     "group": "round",
-     "note": ""
+     "note": "since 18:00 ET, 835 bars"
     },
     {
      "tag": "poc",
@@ -131,8 +117,8 @@
      "note": "2026-12-10"
     },
     {
-     "tag": "rn_major_dn",
-     "label": "Round 50 below",
+     "tag": "rn_major_up",
+     "label": "Round 50 above",
      "price": 7050.0,
      "group": "round",
      "note": ""
@@ -161,9 +147,23 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7032.29,
+     "price": 7032.9,
      "group": "overnight",
      "note": "typical-price VWAP"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 25 below",
+     "price": 7025.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 50 below",
+     "price": 7000.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "onl",
@@ -188,14 +188,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-11T12:49:00+00:00",
-    "last_bar_age_min": 10.1,
+    "last_bar_utc": "2026-12-11T13:04:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 1591026.0,
     "prior_day": "2026-12-10",
     "prior_day_rth_range": 229.5,
     "overnight_range": 92.75,
-    "gap_vs_prior_close": 3.5,
+    "gap_vs_prior_close": -2.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 167.14,
     "atr_days": 14,
@@ -1383,20 +1383,28 @@
     {
      "t": "2026-12-11T12:45:00+00:00",
      "o": 7051.25,
-     "h": 7055.25,
+     "h": 7057.25,
      "l": 7049.25,
-     "c": 7054.5,
-     "v": 3262.0
+     "c": 7052.25,
+     "v": 8509.0
+    },
+    {
+     "t": "2026-12-11T13:00:00+00:00",
+     "o": 7052.5,
+     "h": 7052.5,
+     "l": 7046.0,
+     "c": 7048.25,
+     "v": 3621.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-11",
-   "as_of_utc": "2026-12-11T12:59:05.698189+00:00",
+   "as_of_utc": "2026-12-11T13:14:47.750864+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26060.0,
+   "last_price": 26043.5,
    "levels": [
     {
      "tag": "wh",
@@ -1445,7 +1453,7 @@
      "label": "Overnight high",
      "price": 26198.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 820 bars"
+     "note": "since 18:00 ET, 835 bars"
     },
     {
      "tag": "rn_major_up",
@@ -1462,8 +1470,8 @@
      "note": "2026-12-10 RTH, bin 1.0"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
      "price": 26050.0,
      "group": "round",
      "note": ""
@@ -1497,18 +1505,18 @@
      "note": "70 % value area"
     },
     {
+     "tag": "onvwap",
+     "label": "Overnight VWAP",
+     "price": 25882.28,
+     "group": "overnight",
+     "note": "typical-price VWAP"
+    },
+    {
      "tag": "pgl",
      "label": "Prior Globex-session low",
      "price": 25881.5,
      "group": "prior_day",
      "note": "full 18:00→17:00 session"
-    },
-    {
-     "tag": "onvwap",
-     "label": "Overnight VWAP",
-     "price": 25879.41,
-     "group": "overnight",
-     "note": "typical-price VWAP"
     },
     {
      "tag": "onl",
@@ -1533,14 +1541,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-11T12:49:00+00:00",
-    "last_bar_age_min": 10.1,
+    "last_bar_utc": "2026-12-11T13:04:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 573143.0,
     "prior_day": "2026-12-10",
     "prior_day_rth_range": 1062.25,
     "overnight_range": 560.5,
-    "gap_vs_prior_close": 57.0,
+    "gap_vs_prior_close": 40.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 930.12,
     "atr_days": 14,
@@ -2728,10 +2736,18 @@
     {
      "t": "2026-12-11T12:45:00+00:00",
      "o": 26038.75,
-     "h": 26064.0,
+     "h": 26086.0,
      "l": 26029.75,
-     "c": 26060.0,
-     "v": 770.0
+     "c": 26062.25,
+     "v": 2506.0
+    },
+    {
+     "t": "2026-12-11T13:00:00+00:00",
+     "o": 26062.25,
+     "h": 26063.75,
+     "l": 26036.75,
+     "c": 26043.5,
+     "v": 1139.0
     }
    ]
   }
@@ -2744,7 +2760,7 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T02:49:00+00:00",
-    "score": 12.31,
+    "score": 12.26,
     "duplicates": 0
    },
    {
@@ -2753,7 +2769,7 @@
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaWNsejFMcVV3X3FtNlNLcUtpWVpDRFd5MnEza3p3VFNfQmc5Sl9wd3B5bjAxczRmZ0ZaSWdmMHRNaV9jbVZlVUJhMVQtVG8zb2ZGNG1xNFFtWWp1blQzUk9YdXRyTmdXcjNyR0FPNDhKS09ldXBDYjRfbzFmRlRVV0phenRrQVBCd01WOVZrWmFCYV9lb3hrR1ExcDVmSDRqb2RzTldPYjZaYk1qVUFVZ3VpR2pTaEczTmVxaC1yUXhYNXNyajdDTXBMTFd1bnF1M3dOTWg5WnZDTlJacjBPdFVHOXN0cnlONG5NWHVxMG05SWMtVHc?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-11T12:17:24+00:00",
-    "score": 9.88,
+    "score": 9.84,
     "duplicates": 1
    },
    {
@@ -2762,7 +2778,7 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVHFvd3pLaVFXY3BubDVZZTBGS1J3SzdSVEd6YVIzM0xhM1MzV0xZYS1JeG15RWZoeTVJV0otYmRXVkQ3clZ5MHJZM0hNVy1yX2cyeEUxMklHMG5ySmhTdGtQSm1iNjJUTHNtT09jVXQwTWVhSmd4WndjVlRpdGFpYmxpSDZjTGJpd1VLRTFwZS1QSlk4UjhCQWkyRHpqbDJsWjAyUDB3Rzh0dHJiS2N0T0NseDczdVVxdkFteA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T12:14:00+00:00",
-    "score": 9.87,
+    "score": 9.83,
     "duplicates": 2
    },
    {
@@ -2771,16 +2787,7 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGlfZzZjeTN3bEhKUkVJWGFkbkpLbTA3bEd2Ukhwei16dnlmM3BwamdxVUs2OHZOTDJpNVoxT08yX0V6SVNfcXNBZ19tTnRieDJqMVFLN2huMnBjTWJwUDhzaUV5dUZkdF9FT2lFMm5EYjdBdGFiSXZPVGpvMWw2bzhlbXFWYU56Rm5VUmUzTFZGOUlDTzJHYmI0TlBQNGsza04ydV9kcWlMSXRmTkVCbkxLc0M2VFZiSnp3RmxR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T11:48:10+00:00",
-    "score": 9.8,
-    "duplicates": 0
-   },
-   {
-    "id": "87b74d9d52",
-    "title": "A ‘buyer’s strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
-    "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
-    "source": "marketwatch_top",
-    "published_utc": "2026-12-11T12:52:00+00:00",
-    "score": 8.98,
+    "score": 9.76,
     "duplicates": 0
    },
    {
@@ -2789,7 +2796,16 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T09:58:53+00:00",
-    "score": 8.5,
+    "score": 8.96,
+    "duplicates": 1
+   },
+   {
+    "id": "87b74d9d52",
+    "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+    "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-11T12:52:00+00:00",
+    "score": 8.94,
     "duplicates": 0
    },
    {
@@ -2798,7 +2814,7 @@
     "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-11T11:51:00+00:00",
-    "score": 8.31,
+    "score": 8.27,
     "duplicates": 0
    },
    {
@@ -2816,16 +2832,7 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcV9kNzBGVTAyZGUwMDA1d29HTUg1Q3M4WDgxcUd6UXpIYTVNamdHUHhHRDlwbDRXRzR4a3BkUjF2TWlVb1B2RGNwTUplXzBfM3ZVTkNSck9PNUlrUkhoaUNMNHQ0MkUyMHNWUzlRVWlNUGJEc0NJUmt0WmFIMVNvLU53UnFBNUtf?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T11:08:56+00:00",
-    "score": 7.69,
-    "duplicates": 1
-   },
-   {
-    "id": "2327a135b5",
-    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflation Numbers — GME, COST, PL in Focus - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVEJmemh3V2sxUW5VR1hjLWxjcEhOcWM0STg0cFdDd1U2ajRDSlBjV0d6RTRXRWhCSzl5UkJEV2dydWpUcWU5Z1NFeFV1eEtPVmczcHd6WGZPQmYyVWJxa3U5REVRbl9TOFB1bWp2NVpLOFItSnZMb1BNMDhNSHdVQmdaWGxMMEJwclJ2Ynd1eFBTbGQzZlVGWHFpajJ5UFp1UU1ueVBueGdGMVRDbkpOTzV0V3QyeDJmS2FTU2cyc2lhc0hsdWtrR3pfdFNOV1lDdnplbFI5NUFtd0pjZEhPVzJseDFGRFdiOFZUWXd1M0Voc2Yza0s0Y25iOXNjZEw1WjVvT0xrbjhQQ2thM2hTZm03czJUTTMxY2Zr?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-11T10:15:04+00:00",
-    "score": 7.54,
+    "score": 7.65,
     "duplicates": 1
    },
    {
@@ -2838,13 +2845,22 @@
     "duplicates": 0
    },
    {
-    "id": "ccf29b43c4",
-    "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDd3THFTOGRnUEhHVlctalVzalo1VmZ4a2gzSWlOajNyRU11QU0xckVmTm9OdXZBY2FicGlndEJ5bDhfYmFxVVFxb1NWVlJrTThkSjhJMGxBQnlTblVQMVV2eXNfZWVqX3dYTnJSdk9vYWZONC1oalYzUTlvTDNMS2JSWmU0Y3FkZDY2bHpQRFFyTEw2REw0ZmNDZnhGeG8?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-11T09:25:02+00:00",
-    "score": 7.41,
+    "id": "2327a135b5",
+    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflation Numbers — GME, COST, PL in Focus - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVEJmemh3V2sxUW5VR1hjLWxjcEhOcWM0STg0cFdDd1U2ajRDSlBjV0d6RTRXRWhCSzl5UkJEV2dydWpUcWU5Z1NFeFV1eEtPVmczcHd6WGZPQmYyVWJxa3U5REVRbl9TOFB1bWp2NVpLOFItSnZMb1BNMDhNSHdVQmdaWGxMMEJwclJ2Ynd1eFBTbGQzZlVGWHFpajJ5UFp1UU1ueVBueGdGMVRDbkpOTzV0V3QyeDJmS2FTU2cyc2lhc0hsdWtrR3pfdFNOV1lDdnplbFI5NUFtd0pjZEhPVzJseDFGRFdiOFZUWXd1M0Voc2Yza0s0Y25iOXNjZEw1WjVvT0xrbjhQQ2thM2hTZm03czJUTTMxY2Zr?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-11T10:15:04+00:00",
+    "score": 7.5,
     "duplicates": 1
+   },
+   {
+    "id": "0982031b11",
+    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-11T13:01:46+00:00",
+    "score": 7.46,
+    "duplicates": 0
    }
   ],
   "summary": {
@@ -2853,7 +2869,7 @@
     "Dow Jones drops Thursday after federal reserve raises interest rates amid inflation concerns - KVUE [a3f604afd3]",
     "US stock futures inch lower on AI concerns, rate hike bets - Free Malaysia Today [0700064287]",
     "Nasdaq Futures Climb as Oil Slump Offers Relief to AI Stocks; Fed Speak on Tap - Barchart.com [f710ce290e]",
-    "A ‘buyer’s strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff. [87b74d9d52]"
+    "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [af5caa7087]"
    ],
    "backend": "none",
    "model": null,
