@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-11T16:54:47.142800+00:00",
-  "generated_at_local": "Fri 11 Dec 2026 12:54 AST",
+  "generated_at_utc": "2026-12-11T21:05:11.259197+00:00",
+  "generated_at_local": "Fri 11 Dec 2026 17:05 AST",
   "trading_day": "2026-12-11",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "intraday",
+  "run": "post-close",
   "variant": "public"
  },
  "calendar": {
@@ -31,16 +31,7 @@
     "source_url": null
    }
   ],
-  "next_event": {
-   "name": "FOMC Member Waller Speaks",
-   "impact": "medium",
-   "time_utc": "2026-12-11T19:00:00+00:00",
-   "local": "15:00 AST",
-   "et": "14:00 ET",
-   "in": "2h 05m",
-   "consensus": null,
-   "prior": null
-  },
+  "next_event": null,
   "sources": [],
   "warnings": []
  },
@@ -48,10 +39,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-11",
-   "as_of_utc": "2026-12-11T16:54:47.142800+00:00",
+   "as_of_utc": "2026-12-11T21:05:11.259197+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7109.75,
+   "last_price": 7080.0,
    "levels": [
     {
      "tag": "wh",
@@ -96,29 +87,15 @@
      "note": "70 % value area"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 50 above",
-     "price": 7150.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "tdh",
      "label": "Today's RTH high",
      "price": 7128.75,
      "group": "today",
-     "note": "so far"
+     "note": "session complete"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 25 above",
-     "price": 7125.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 50 below",
+     "tag": "rn_major_up",
+     "label": "Round 50 above",
      "price": 7100.0,
      "group": "round",
      "note": ""
@@ -129,6 +106,20 @@
      "price": 7083.25,
      "group": "overnight",
      "note": "since 18:00 ET, 920 bars"
+    },
+    {
+     "tag": "tdc",
+     "label": "Today's RTH close (16:00 bar)",
+     "price": 7080.0,
+     "group": "today",
+     "note": "becomes next session's prior-day close"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 25 below",
+     "price": 7075.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "poc",
@@ -143,6 +134,13 @@
      "price": 7051.0,
      "group": "prior_day",
      "note": "2026-12-10"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 50 below",
+     "price": 7050.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pdl",
@@ -209,8 +207,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-11T16:44:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-11T20:55:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 1591026.0,
     "prior_day": "2026-12-10",
@@ -1526,18 +1524,154 @@
      "o": 7114.0,
      "h": 7128.75,
      "l": 7106.5,
-     "c": 7109.75,
-     "v": 76251.0
+     "c": 7110.0,
+     "v": 79979.0
+    },
+    {
+     "t": "2026-12-11T16:45:00+00:00",
+     "o": 7110.25,
+     "h": 7111.75,
+     "l": 7095.75,
+     "c": 7107.0,
+     "v": 72981.0
+    },
+    {
+     "t": "2026-12-11T17:00:00+00:00",
+     "o": 7107.25,
+     "h": 7117.75,
+     "l": 7098.25,
+     "c": 7110.75,
+     "v": 62261.0
+    },
+    {
+     "t": "2026-12-11T17:15:00+00:00",
+     "o": 7111.0,
+     "h": 7114.25,
+     "l": 7095.75,
+     "c": 7101.25,
+     "v": 46431.0
+    },
+    {
+     "t": "2026-12-11T17:30:00+00:00",
+     "o": 7101.5,
+     "h": 7109.25,
+     "l": 7098.0,
+     "c": 7109.0,
+     "v": 43050.0
+    },
+    {
+     "t": "2026-12-11T17:45:00+00:00",
+     "o": 7108.25,
+     "h": 7113.5,
+     "l": 7103.25,
+     "c": 7111.25,
+     "v": 37770.0
+    },
+    {
+     "t": "2026-12-11T18:00:00+00:00",
+     "o": 7111.0,
+     "h": 7116.75,
+     "l": 7105.75,
+     "c": 7114.0,
+     "v": 41887.0
+    },
+    {
+     "t": "2026-12-11T18:15:00+00:00",
+     "o": 7114.25,
+     "h": 7114.5,
+     "l": 7103.5,
+     "c": 7108.5,
+     "v": 35604.0
+    },
+    {
+     "t": "2026-12-11T18:30:00+00:00",
+     "o": 7108.25,
+     "h": 7116.0,
+     "l": 7107.25,
+     "c": 7115.25,
+     "v": 36349.0
+    },
+    {
+     "t": "2026-12-11T18:45:00+00:00",
+     "o": 7115.25,
+     "h": 7116.25,
+     "l": 7105.25,
+     "c": 7108.25,
+     "v": 31669.0
+    },
+    {
+     "t": "2026-12-11T19:00:00+00:00",
+     "o": 7108.0,
+     "h": 7108.0,
+     "l": 7093.25,
+     "c": 7098.25,
+     "v": 41443.0
+    },
+    {
+     "t": "2026-12-11T19:15:00+00:00",
+     "o": 7098.25,
+     "h": 7099.0,
+     "l": 7087.25,
+     "c": 7095.25,
+     "v": 51651.0
+    },
+    {
+     "t": "2026-12-11T19:30:00+00:00",
+     "o": 7095.25,
+     "h": 7100.0,
+     "l": 7092.25,
+     "c": 7093.75,
+     "v": 40285.0
+    },
+    {
+     "t": "2026-12-11T19:45:00+00:00",
+     "o": 7093.5,
+     "h": 7095.75,
+     "l": 7084.25,
+     "c": 7087.5,
+     "v": 40584.0
+    },
+    {
+     "t": "2026-12-11T20:00:00+00:00",
+     "o": 7087.25,
+     "h": 7087.5,
+     "l": 7069.25,
+     "c": 7069.5,
+     "v": 54249.0
+    },
+    {
+     "t": "2026-12-11T20:15:00+00:00",
+     "o": 7069.25,
+     "h": 7076.25,
+     "l": 7068.5,
+     "c": 7069.5,
+     "v": 58387.0
+    },
+    {
+     "t": "2026-12-11T20:30:00+00:00",
+     "o": 7069.5,
+     "h": 7087.75,
+     "l": 7068.5,
+     "c": 7085.5,
+     "v": 61567.0
+    },
+    {
+     "t": "2026-12-11T20:45:00+00:00",
+     "o": 7085.25,
+     "h": 7085.75,
+     "l": 7068.25,
+     "c": 7080.0,
+     "v": 59792.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-11",
-   "as_of_utc": "2026-12-11T16:54:47.142800+00:00",
+   "as_of_utc": "2026-12-11T21:05:11.259197+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26405.75,
+   "last_price": 26366.5,
    "levels": [
     {
      "tag": "wh",
@@ -1586,26 +1720,33 @@
      "label": "Today's RTH high",
      "price": 26520.75,
      "group": "today",
-     "note": "so far"
+     "note": "session complete"
     },
     {
      "tag": "rn_major_up",
      "label": "Round 100 above",
-     "price": 26500.0,
+     "price": 26400.0,
      "group": "round",
      "note": ""
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 26450.0,
+     "tag": "tdc",
+     "label": "Today's RTH close (16:00 bar)",
+     "price": 26366.5,
+     "group": "today",
+     "note": "becomes next session's prior-day close"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 26350.0,
      "group": "round",
      "note": ""
     },
     {
      "tag": "rn_major_dn",
      "label": "Round 100 below",
-     "price": 26400.0,
+     "price": 26300.0,
      "group": "round",
      "note": ""
     },
@@ -1695,8 +1836,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-11T16:44:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-11T20:55:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 573143.0,
     "prior_day": "2026-12-10",
@@ -3012,8 +3153,144 @@
      "o": 26449.25,
      "h": 26520.75,
      "l": 26393.5,
-     "c": 26405.75,
-     "v": 24423.0
+     "c": 26407.0,
+     "v": 25706.0
+    },
+    {
+     "t": "2026-12-11T16:45:00+00:00",
+     "o": 26407.75,
+     "h": 26430.75,
+     "l": 26338.5,
+     "c": 26409.75,
+     "v": 20124.0
+    },
+    {
+     "t": "2026-12-11T17:00:00+00:00",
+     "o": 26408.75,
+     "h": 26475.75,
+     "l": 26366.5,
+     "c": 26438.0,
+     "v": 16949.0
+    },
+    {
+     "t": "2026-12-11T17:15:00+00:00",
+     "o": 26439.25,
+     "h": 26453.0,
+     "l": 26359.25,
+     "c": 26396.25,
+     "v": 13176.0
+    },
+    {
+     "t": "2026-12-11T17:30:00+00:00",
+     "o": 26396.0,
+     "h": 26445.0,
+     "l": 26388.5,
+     "c": 26442.5,
+     "v": 11202.0
+    },
+    {
+     "t": "2026-12-11T17:45:00+00:00",
+     "o": 26440.0,
+     "h": 26468.5,
+     "l": 26404.75,
+     "c": 26456.75,
+     "v": 9860.0
+    },
+    {
+     "t": "2026-12-11T18:00:00+00:00",
+     "o": 26455.75,
+     "h": 26483.0,
+     "l": 26424.5,
+     "c": 26470.0,
+     "v": 10395.0
+    },
+    {
+     "t": "2026-12-11T18:15:00+00:00",
+     "o": 26471.25,
+     "h": 26473.0,
+     "l": 26412.5,
+     "c": 26440.0,
+     "v": 9674.0
+    },
+    {
+     "t": "2026-12-11T18:30:00+00:00",
+     "o": 26439.0,
+     "h": 26482.0,
+     "l": 26434.25,
+     "c": 26469.5,
+     "v": 9400.0
+    },
+    {
+     "t": "2026-12-11T18:45:00+00:00",
+     "o": 26468.75,
+     "h": 26476.5,
+     "l": 26420.5,
+     "c": 26431.0,
+     "v": 8553.0
+    },
+    {
+     "t": "2026-12-11T19:00:00+00:00",
+     "o": 26430.5,
+     "h": 26430.5,
+     "l": 26364.0,
+     "c": 26392.0,
+     "v": 11576.0
+    },
+    {
+     "t": "2026-12-11T19:15:00+00:00",
+     "o": 26393.5,
+     "h": 26396.75,
+     "l": 26333.25,
+     "c": 26378.75,
+     "v": 13165.0
+    },
+    {
+     "t": "2026-12-11T19:30:00+00:00",
+     "o": 26378.5,
+     "h": 26411.75,
+     "l": 26365.75,
+     "c": 26387.5,
+     "v": 10119.0
+    },
+    {
+     "t": "2026-12-11T19:45:00+00:00",
+     "o": 26388.25,
+     "h": 26400.5,
+     "l": 26332.0,
+     "c": 26351.5,
+     "v": 8705.0
+    },
+    {
+     "t": "2026-12-11T20:00:00+00:00",
+     "o": 26350.5,
+     "h": 26351.5,
+     "l": 26269.75,
+     "c": 26274.0,
+     "v": 12706.0
+    },
+    {
+     "t": "2026-12-11T20:15:00+00:00",
+     "o": 26273.25,
+     "h": 26311.25,
+     "l": 26263.0,
+     "c": 26266.75,
+     "v": 10864.0
+    },
+    {
+     "t": "2026-12-11T20:30:00+00:00",
+     "o": 26267.25,
+     "h": 26361.0,
+     "l": 26262.5,
+     "c": 26340.25,
+     "v": 13174.0
+    },
+    {
+     "t": "2026-12-11T20:45:00+00:00",
+     "o": 26337.0,
+     "h": 26372.75,
+     "l": 26278.5,
+     "c": 26366.5,
+     "v": 13166.0
     }
    ]
   }
@@ -3021,49 +3298,49 @@
  "news": {
   "headlines": [
    {
-    "id": "921a836828",
-    "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-11T02:49:00+00:00",
-    "score": 12.5,
-    "duplicates": 1
-   },
-   {
     "id": "3cd9225eee",
-    "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
     "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
     "source": "cnbc_markets",
-    "published_utc": "2026-12-11T16:23:44+00:00",
-    "score": 10.41,
+    "published_utc": "2026-12-11T19:52:02+00:00",
+    "score": 9.3,
+    "duplicates": 0
+   },
+   {
+    "id": "0700064287",
+    "title": "US stock futures inch lower on AI concerns, rate hike bets - Free Malaysia Today",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVHFvd3pLaVFXY3BubDVZZTBGS1J3SzdSVEd6YVIzM0xhM1MzV0xZYS1JeG15RWZoeTVJV0otYmRXVkQ3clZ5MHJZM0hNVy1yX2cyeEUxMklHMG5ySmhTdGtQSm1iNjJUTHNtT09jVXQwTWVhSmd4WndjVlRpdGFpYmxpSDZjTGJpd1VLRTFwZS1QSlk4UjhCQWkyRHpqbDJsWjAyUDB3Rzh0dHJiS2N0T0NseDczdVVxdkFteA?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-11T12:14:00+00:00",
+    "score": 8.52,
     "duplicates": 2
    },
    {
-    "id": "3a562648fa",
-    "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Stubborn Inflation And Fed Path - Simply Wall St",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUklnalBDZDl1WTVqc2pVR1pqbmoteGQtajF3bUJxRzVPTVJOQjZ1eC03bE9fendSclRJaGkzdjNKd0VMc2hCVFVkZmZoYmJ1bHVEY2pFQ1BoY0pkTmtQUm1md0RlY3RBVmFnM18tYkF5ZF9GTDFmSXJqcG5TNjc1SjVNSjQ3NDdBRDltbk1kQmdES0c2OXo4Tmp2bC16U3BlR290SlhPYnc2T2lrNVU5VlpWYkx6TTIzVkxUVXAtUlhXLUJuZS12SEFUUXZuQdIB0wFBVV95cUxQaThUZkZKdW5zeEdCSi1EVWVrUDBoZ3dBLU1CYzAxcnJQbXViTjlmWWZTZlZEOFZyVDlkbWZVMzFOYVRQaWxua1JRYUUxVnh0T2RvdFdoMFFVMm11S3U1anhxNnN6c1kxRDZHRF85RmdLeUJHeGFQalpzWjR6ckRTT0txaVBuR0hEaEN1ckEybzBoM2VOUHZqY09yVi1nQ1JDRHpwRlVUeHc1NW54TmlKSDNiX0RROHNlUUhDbTVIMWZWaV90aVlzY0RZZWtIRGF1NzVR?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-11T13:12:45+00:00",
-    "score": 9.88,
-    "duplicates": 0
-   },
-   {
-    "id": "a3f604afd3",
-    "title": "Dow Jones drops Thursday after federal reserve raises interest rates amid inflation concerns - KVUE",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaWNsejFMcVV3X3FtNlNLcUtpWVpDRFd5MnEza3p3VFNfQmc5Sl9wd3B5bjAxczRmZ0ZaSWdmMHRNaV9jbVZlVUJhMVQtVG8zb2ZGNG1xNFFtWWp1blQzUk9YdXRyTmdXcjNyR0FPNDhKS09ldXBDYjRfbzFmRlRVV0phenRrQVBCd01WOVZrWmFCYV9lb3hrR1ExcDVmSDRqb2RzTldPYjZaYk1qVUFVZ3VpR2pTaEczTmVxaC1yUXhYNXNyajdDTXBMTFd1bnF1M3dOTWg5WnZDTlJacjBPdFVHOXN0cnlONG5NWHVxMG05SWMtVHc?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-11T12:17:24+00:00",
-    "score": 9.23,
-    "duplicates": 1
-   },
-   {
-    "id": "f710ce290e",
+    "id": "fde17d2dee",
     "title": "Nasdaq Futures Gain as Oil Slump Offers Relief to AI Stocks; Fed Speak on Tap - Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGlfZzZjeTN3bEhKUkVJWGFkbkpLbTA3bEd2Ukhwei16dnlmM3BwamdxVUs2OHZOTDJpNVoxT08yX0V6SVNfcXNBZ19tTnRieDJqMVFLN2huMnBjTWJwUDhzaUV5dUZkdF9FT2lFMm5EYjdBdGFiSXZPVGpvMWw2bzhlbXFWYU56Rm5VUmUzTFZGOUlDTzJHYmI0TlBQNGsza04ydV9kcWlMSXRmTkVCbkxLc0M2VFZiSnp3RmxR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmVidUFfU1R4NUhPdTZHNUFMYldQU2h0U3pPZkl3OGJjNjlyZUdWSVJudVNfaGtuWVVpczhyTklUUUhJdWo2ZFltR1pWcjJGeVQtM0lGUEdpXzBEYWFvc28wWk9jcGpzQXg1WjdZUWdaYVBDbmxRMWlZblpNX2tJR20tOW0wSl9Ma1AwOGp3Y1J6ZDU4cmFtNGlyMnh0NHkzZTJXdHZuWEtwT3YxT3dHbWpWNTJFdXFQb2JjSw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-11T11:48:10+00:00",
-    "score": 9.15,
+    "score": 8.45,
     "duplicates": 0
+   },
+   {
+    "id": "4528154916",
+    "title": "Fed policymakers express concerns about inflation path - The Spokesman-Review",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWI1cmZyUzd5d1VVOGVzWDlJajdPcEwzZ2xzUFVTZlBKTHhfTXlKTVBvRFBSWlF2TTlwTm41MUJTVktuSzd3amNJQzJsNHpNV0pLQUtqdVp1cXd4akotSGtEYTEwQUJtVHdnLWlpT1J0VEVTMkpaRzRUa09CbHZHNko0VlJCblJpa0xlZE1XTmU2aExsNUFDQlVCUXlfdw?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-11T20:05:16+00:00",
+    "score": 8.33,
+    "duplicates": 2
+   },
+   {
+    "id": "df24d5412c",
+    "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+    "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-11T18:01:00+00:00",
+    "score": 7.99,
+    "duplicates": 1
    },
    {
     "id": "5e6f5be5e2",
@@ -3071,16 +3348,16 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNi1hWGMyemdnNVVPRnBycUdlU3VBTzBKQnc3ODRLN1NCaEJoZ21sTlBXVjA2anBKd193XzJ6cjY5b1Fva3F6aUZzS1IzcXpkWjk4UUJROVFhaG9GczdXVlNOdmtqZ042TktUVTBxcDV1LXRDX3RmUXJvWlBlX0UzNnZwbHh3UmJObkVPOVdPTklueVdnejhld05UN3JFVGFQZVkyYVVNNA?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-11T13:54:23+00:00",
-    "score": 8.5,
+    "score": 7.8,
     "duplicates": 0
    },
    {
     "id": "0f04c818fd",
-    "title": "Chicago Fed's Austan Goolsbee flags AI buildout as inflation worsens - qz.com",
+    "title": "Chicago Fed's Austan Goolsbee flags AI buildout as inflation worsens - Quartz",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMd0dKS1hncUZGWDhkZmxIQ3JGQXA5ZDJrWVhGVS1XT2poaHJLb3BzUHpYczNTbUpsTkY1UmV5My1rRTFPS1pYRjBBUW8wNTc5TTJWNE5uWVh2Ump4NG53YnhWTWFEdlhnclZOTnoyLTdyanJWaEExOUU3RnJGY00?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-11T16:50:35+00:00",
-    "score": 8.49,
+    "published_utc": "2026-12-11T16:50:19+00:00",
+    "score": 7.79,
     "duplicates": 0
    },
    {
@@ -3088,9 +3365,27 @@
     "title": "Ukraine’s Inflation Climbs to 12% in November as Vegetables, Fuel Costs and Mobile Tariffs Push Prices Up - Kyiv Post",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmZTdSTGs1WUlpcGdUV2VaM2JIcE5JWGdIUUN4bTFIUEFKb0xDZmt2MVpybGJGUXhvMUhMYnZMYUpQeTh4a0RxNlk5bw?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-11T16:26:39+00:00",
-    "score": 8.42,
+    "published_utc": "2026-12-11T16:48:53+00:00",
+    "score": 7.79,
     "duplicates": 0
+   },
+   {
+    "id": "26eb6e0690",
+    "title": "US Stock Futures Waver After AI and Fed Rate Concerns - Limapagi",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWNlBvTjlxMHFKN3VoNGVCRWVuaURBd3pETjRVQXQxcFl6ZEQySWdBSE9OS01YdllrWUhCREVGMktpQjF6QnhCaEh1SVlGUVZuVzBoNjZVQWlQSnhhYWdGZmRjblhVN2xBTDkw?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-11T13:25:02+00:00",
+    "score": 7.72,
+    "duplicates": 0
+   },
+   {
+    "id": "5c5609812d",
+    "title": "Federal Reserve's Cook says White House hearing is an 'ambush' she won't attend. Read the full letter - PBS",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVphT3VoblpkYU1tQ0pRbWFGRDBWVlZXRllQQ0J5VlhyOFFWNFdjR0cyT2tRUGJHaHBJdHBRSzZzNGhzUm1HUWt3UE4xSlJVbS00VjJ6dkFoTXVXbDlGU2tYVDJxcXM5M2FNb0gxYXc2LVBjUFJsc0l6V2F4Qm5acjVZUHZoNmxQOFhkZFlvUS02RzZ6T0tpRENIUkphOUpNUkp1NVhpNTZTSlpJVEtJMjVrNXVSUUhfNWVIZkFvcWI?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-11T19:00:41+00:00",
+    "score": 7.65,
+    "duplicates": 6
    },
    {
     "id": "377194d2eb",
@@ -3098,44 +3393,26 @@
     "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-11T14:46:51+00:00",
-    "score": 8.14,
+    "score": 7.45,
     "duplicates": 0
    },
    {
-    "id": "fd577db5fc",
-    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-    "source": "fed_press",
-    "published_utc": "2026-12-11T16:00:00+00:00",
-    "score": 7.85,
-    "duplicates": 0
-   },
-   {
-    "id": "af5caa7087",
-    "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-11T09:58:53+00:00",
-    "score": 7.84,
-    "duplicates": 0
-   },
-   {
-    "id": "d7d67d2213",
-    "title": "Has the Federal Reserve Overdone Rate Hikes? AI Bonds and High-Yield Bond Market Sound Alarm - Moomoo",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW96SjV1ZHVISUstOVVkTnoyWFJPTExFSXZWWi1zVGp5d0d2WVpuS3YxSmU2aEN0NWpFVW9lMlhDM2hqZF81TDNzSG8yVkJ2LUNzX01vN25JcExuQ0VzQUtrTTVOSldZMndnQm1RUjM0QlF5NnpxdjNjdTNlQTFLSDBTT0dfYXBTMWo2NTBSQ2FqZDhLaXVXWTJZN2gxNE1aN3c?oc=5",
+    "id": "610325b35b",
+    "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse' - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWG1xWnlZeS1jYmtBc0NHLTNhRW1MWDZkUDU4TF9YdllHQ2xMWGNobHpqOHR1amEyN1lqaUEzTDZiMHZuV2lDVy1zYm9GeXRLakoxbFVwUnh2M0tQY2dEVDdzTWtzR1JsQW95YVplMllqZ3ROdC04TTZPZ0g5ZmxwX1FJamphcExmVF9IRXFWbkVDck1fbnFPaXhldm44RGdMR3ZzcmRsNll4b0HSAbABQVVfeXFMTzAzMnlFTTNGbm9RS29jb1NTTHJTLTdDSUlHS1diU1pfaVppRTN3SGE5UzRNWVpybUo4UlNQcmtVS3l2bWVURmZhS1ZJSVhfaTRRMVc5RnZpYk92dXZpMWtLaTRvLVctdUdONG03Q3Y5aGx6TmRTaTMyRnltbDE4VnJaQWlVbHJsSHBmRWxnaTRzYmhLRmJERkZaTVl3eVJ4SWlOR1E2QmE5MkFST0prcks?oc=5",
     "source": "gnews_fed",
-    "published_utc": "2026-12-11T14:23:05+00:00",
-    "score": 7.58,
-    "duplicates": 0
+    "published_utc": "2026-12-11T16:11:23+00:00",
+    "score": 7.18,
+    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
-    "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy - Yahoo Finance [921a836828]",
-    "Chicago Fed President Goolsbee worries that inflation is 'getting worse' [3cd9225eee]",
-    "US Stock Market Today: S&P 500 Futures Edge Higher On Stubborn Inflation And Fed Path - Simply Wall St [3a562648fa]",
-    "Dow Jones drops Thursday after federal reserve raises interest rates amid inflation concerns - KVUE [a3f604afd3]",
-    "Nasdaq Futures Gain as Oil Slump Offers Relief to AI Stocks; Fed Speak on Tap - Barchart.com [f710ce290e]"
+    "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes [3cd9225eee]",
+    "US stock futures inch lower on AI concerns, rate hike bets - Free Malaysia Today [0700064287]",
+    "Nasdaq Futures Gain as Oil Slump Offers Relief to AI Stocks; Fed Speak on Tap - Barchart.com [fde17d2dee]",
+    "Fed policymakers express concerns about inflation path - The Spokesman-Review [4528154916]",
+    "What made the Fed change its tune on inflation — and start talking tough about raising rates [df24d5412c]"
    ],
    "backend": "none",
    "model": null,
