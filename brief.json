@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-14T13:46:13.200543+00:00",
-  "generated_at_local": "Mon 14 Dec 2026 09:46 AST",
+  "generated_at_utc": "2026-12-14T14:01:52.758416+00:00",
+  "generated_at_local": "Mon 14 Dec 2026 10:01 AST",
   "trading_day": "2026-12-14",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-15T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "23h 43m",
+   "in": "23h 28m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T13:46:13.200543+00:00",
+   "as_of_utc": "2026-12-14T14:01:52.758416+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7147.0,
+   "last_price": 7160.0,
    "levels": [
     {
      "tag": "pwh",
@@ -86,11 +86,25 @@
      "note": "ATR over 14 days"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 50 above",
+     "price": 7200.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
+     "price": 7175.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 7167.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 866 bars"
+     "note": "since 18:00 ET, 881 bars"
     },
     {
      "tag": "wh",
@@ -100,8 +114,8 @@
      "note": "since 2026-12-14"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 50 above",
+     "tag": "rn_major_dn",
+     "label": "Round 50 below",
      "price": 7150.0,
      "group": "round",
      "note": ""
@@ -109,7 +123,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7128.92,
+     "price": 7130.23,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -121,25 +135,11 @@
      "note": "2026-12-11"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
-     "price": 7125.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "vah",
      "label": "Prior-day VAH",
      "price": 7113.0,
      "group": "profile",
      "note": "70 % value area"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 50 below",
-     "price": 7100.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onl",
@@ -213,14 +213,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T13:36:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-14T13:51:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 1758244.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 97.0,
     "overnight_range": 93.5,
-    "gap_vs_prior_close": 79.5,
+    "gap_vs_prior_close": 92.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 154.25,
     "atr_days": 14,
@@ -1432,20 +1432,28 @@
     {
      "t": "2026-12-14T13:30:00+00:00",
      "o": 7142.0,
-     "h": 7149.25,
+     "h": 7153.5,
      "l": 7141.5,
-     "c": 7147.0,
-     "v": 5910.0
+     "c": 7152.0,
+     "v": 11022.0
+    },
+    {
+     "t": "2026-12-14T13:45:00+00:00",
+     "o": 7152.25,
+     "h": 7161.0,
+     "l": 7151.75,
+     "c": 7160.0,
+     "v": 7030.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T13:46:13.200543+00:00",
+   "as_of_utc": "2026-12-14T14:01:52.758416+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26332.75,
+   "last_price": 26400.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1466,7 +1474,7 @@
      "label": "Overnight high",
      "price": 26560.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 866 bars"
+     "note": "since 18:00 ET, 881 bars"
     },
     {
      "tag": "wh",
@@ -1490,23 +1498,30 @@
      "note": "70 % value area"
     },
     {
-     "tag": "onvwap",
-     "label": "Overnight VWAP",
-     "price": 26405.64,
-     "group": "overnight",
-     "note": "typical-price VWAP"
-    },
-    {
      "tag": "rn_major_up",
      "label": "Round 100 above",
-     "price": 26400.0,
+     "price": 26500.0,
      "group": "round",
      "note": ""
     },
     {
      "tag": "rn_minor_up",
      "label": "Round 50 above",
-     "price": 26350.0,
+     "price": 26450.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "onvwap",
+     "label": "Overnight VWAP",
+     "price": 26404.62,
+     "group": "overnight",
+     "note": "typical-price VWAP"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 26400.0,
      "group": "round",
      "note": ""
     },
@@ -1523,13 +1538,6 @@
      "price": 26317.0,
      "group": "prior_day",
      "note": "2026-12-11"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 26300.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onl",
@@ -1589,14 +1597,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T13:36:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-14T13:51:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 515123.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 559.75,
     "overnight_range": 312.75,
-    "gap_vs_prior_close": 15.75,
+    "gap_vs_prior_close": 83.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 876.95,
     "atr_days": 14,
@@ -2808,10 +2816,18 @@
     {
      "t": "2026-12-14T13:30:00+00:00",
      "o": 26315.0,
-     "h": 26354.25,
+     "h": 26375.75,
      "l": 26314.5,
-     "c": 26332.75,
-     "v": 840.0
+     "c": 26367.25,
+     "v": 2144.0
+    },
+    {
+     "t": "2026-12-14T13:45:00+00:00",
+     "o": 26365.25,
+     "h": 26415.5,
+     "l": 26364.75,
+     "c": 26400.5,
+     "v": 1551.0
     }
    ]
   }
@@ -2819,103 +2835,13 @@
  "news": {
   "headlines": [
    {
-    "id": "391f93670a",
-    "title": "Fed’s Kashkari Says Inflation Is “Still Way Too High” and More Rate Hikes Are Likely in 2027 - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTR0X3BIQkFGSmVjT0VjOUdvMlI4aTh4YlZxb2pRNzlLMHNtVGVIdWNVUk44SkhvVVlIOFcyVUwxY3JzSmRQMFpoX2ZQcGJMeDJhaWc5Wl9RdlNRdmFUZVZ4OTBXenNfTjdLNnhqQlFYR0hfNzJTM2lZc1pQVHZmbEkzeVJnQ3pmWnFWMmpILTFhbEtQaDhhX3laM2dXZnMtLUEzWG1XTzlVTUZfOVRjcDEzREFtZWlfV1hzenBZSDlsUWRCWEVJWFZmcTN6dw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T12:43:00+00:00",
-    "score": 8.82,
-    "duplicates": 3
-   },
-   {
-    "id": "0caf074d40",
-    "title": "Gold Slips on Fed Rate-hike Fears; Inflation Data in Focus - ASHARQ AL-AWSAT English",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGVkUkNkb2I2SkxoLXZaeU5PWks4a2tLSkdobWFzbVlfTkV1TVdqRVZCOWZVVjhaLVVGQ1dkZmxCc1pLNF9PNTN6SkN0Mm85cl9iVkpaXzV3aWphNlVtd3FQUUxQSG54Tk8xbWJIZW5VQThmQXhBdXh2Nkw5NmJ4bk9yVWRtQlNOWUo5QTF1eVZ4d3BZUEtlQ29JRQ?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T12:22:43+00:00",
-    "score": 7.77,
-    "duplicates": 1
-   },
-   {
-    "id": "f26a508aa3",
-    "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T12:10:47+00:00",
-    "score": 7.73,
-    "duplicates": 1
-   },
-   {
-    "id": "bf2d9b2a8a",
-    "title": "US stock futures muted as AI stocks steady after selloff - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T11:53:57+00:00",
-    "score": 7.69,
-    "duplicates": 1
-   },
-   {
-    "id": "cbcfebb92c",
-    "title": "ST LOUIS FED'S MUSALEM Q&A/CNBC: COMMITTED TO HITTING 2% INFLATION TARGET; PCE CORE IS +3.5%; 'DOT PLOT' CAN BE IMPROVED, IS 'VALUABLE' - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUHRaMTBnd3RyS2wyUmlSak9qcTMyeV9sX005a3VVS1BRMHhEVjRHZDRySWF3SDBWYnhtSXlVcjFsRDVOb1dqYWJSQ0JTNnJhZ29FZDNEZmhZZXpZY3hFNHlYRmkxZ01hc2tRQ0otdTAzYWplaGZXanBmSjkyOHhhZ3BleldRNF95cWZnU0NjUXFRTkVVcTc4c2hVeVpLTjZPcmFxUFpzMlo4UXA4cGpkX3NQVU01N2VNcWlfazdidkdMS1F2MGs1TDJuVklSOW5ZUWdFRlVRVzRjNTE3MmZUYlZZZHZMc0hnUEw2TkpXZjhraVRxbEhBdC03TGYtbnB4ZGZWLUExMklNS284eXBkRw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T13:24:00+00:00",
-    "score": 7.44,
-    "duplicates": 0
-   },
-   {
-    "id": "afac184a2a",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher with Oracle earnings, AI trade in focus - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzZOd2Zad25mazBGeUJyUUVHYkR0WEFyRy02b2JpT3pCb0piZmh3bWFaNjRZTmFQX0dQQ0RSSzJfS0F3MFM0VVJSamdENmVQZGlGQ0doRmgydEh6d05wUm9kWl80S1NrVGFQMzBuOEZVV3lsRFRIcUM2RjJULVpVelIxeWNUaE5nbFU0ZF9BNjc5MFYxMmN6ZUJnN1pBc0p0eHJfM3dUaC1uZEtIOXJhalE4Wk43djNJcVNGeUhhN0d3MmtTNTVJVEZpdw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T12:55:09+00:00",
-    "score": 7.36,
-    "duplicates": 1
-   },
-   {
-    "id": "9cdb1e4539",
-    "title": "2026 in thirty-one release hours: What the US jobs reports, CPI and the Fed did to a $5,000 day - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDFHbFVxUGQyYnpzVXp6MVA2R1RfQ3J5RkxwQUN3dzg4Nms5eFI0a3FOWXJIbWdrWkxnTEZCaDhBbHR0ZEtCVGtRZjZDVU1yeUZpUVhyUjJZbTJlMlRrQkJnUHpMVXRYOHJNc1EwX2lhT0dTUS1kM3JYM0xwa1c3c0ZxVzBMQkUteGNtYUx5MjFqbEhHMU5qOVdTVHRuTHZ4VF9lZEtkUDZhMDJJRmtWYjAtUUY4UHJqZmZOMEhjNEY0cW95dHQ5anRvQ21uYWxZdG9mRk53?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T12:19:45+00:00",
-    "score": 7.26,
-    "duplicates": 0
-   },
-   {
     "id": "c8d6c44b68",
     "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
     "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T11:04:00+00:00",
-    "score": 7.05,
+    "score": 7.01,
     "duplicates": 0
-   },
-   {
-    "id": "c114185cc4",
-    "title": "US Stock Market Today: S&P 500 Futures Edge Up As Bond Yield Pressure Eases - Simply Wall St",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEllUFE1OHYwUVJLVnJFb3o1a2VkWFJwUUJLUF9KRkhYQXNER193WGE2aFMyU05rNDNRUGU5WHhKaUs1eEpqZVR6QnA3NUZYS1BUTF9Zd0FCdjJDTzlQUGo1RGRoSTBzcGduTjRtNEF1ckNyRDV5RmRqZHVMQ0l6QnRpWV9OS3JYQnlsdEIwTlpoM0JzcTFmbHZKUnZwX3RVSHR4WG5uOUdseHl0d2ZIb1hnNlcxSFZQTlR5RVdoZTJfUHdnUXY4Smx2R0FRd9IB0wFBVV95cUxNVFdWcFhnbElTb3ZWWlkzZmNHTmNYMHo1MHV2YS1ZOVd5cm9tdlotYlBESG1RbmlGZDI2bGZiVVNSX2VubHIyd29YVEFIeHBiamhXam5ybWZpRmhvMWQ5bTJWcjB2dVVsRmlVX2M5cUFKeEZEMnd1SFF5VEdXMDU1MXZWME9SWmNYaVJ0REtXNXJJb2FTUXduRXJKZXRZaGdsUVNCbzFodXl2Ym5jUHE0RjN0V21rX04yWUhETWM0VVpCUlYwcXZMc1RMcFYwT0R3d3lZ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T13:14:12+00:00",
-    "score": 6.91,
-    "duplicates": 0
-   },
-   {
-    "id": "017489f9b6",
-    "title": "US Stock Market Today: S&P 500 Futures Rise As Bond Yield Relief Builds - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T13:08:13+00:00",
-    "score": 6.89,
-    "duplicates": 0
-   },
-   {
-    "id": "6c51cf0c40",
-    "title": "US stock futures rise as AI shares claw back some losses - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdmaWFtYWwzUkxzXzY2bHZTZGI0YW9PWlo5am80eC1yQ0taN1R6ZTJucnd1OWZZWDhwU0hHLVI2cWJ1aVlwT2lHc2R6R2pfX3BHdS1pN2NreFlsaXppMU54NzNEQ2tiWXk0bF9QR2JpTjJMSW9ka1RPTWRVenl2YjUxbFk1V000dzJ2d2EzNXpuTHNw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T12:49:13+00:00",
-    "score": 6.84,
-    "duplicates": 2
    },
    {
     "id": "23cd318e13",
@@ -2923,17 +2849,107 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DUkk0SUMwX0NOaGJ0T1FvUTdtcm9fTXRxV1d5bVdNQW9mSWpVNU4tekswVHFoY255c1ltbi1WdGRPZkdoUmNwbGJyN01EbkdtYzI4czFPUVpVaThyQklZbWgzQnc4X0VpeWVNY0NnV3p4SHZScDRuU1RkNTRwQQ?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-14T12:28:39+00:00",
-    "score": 6.78,
+    "score": 6.74,
+    "duplicates": 0
+   },
+   {
+    "id": "095d6de08d",
+    "title": "Fed Chair Kevin Warsh Just Put Wall Street on Notice, and Things May Get Ugly for the Stock Market in 2027 - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1JxOTU3cmVra2ZDTjBpTXBDR0pfUVVYaklvaUhHdUpjRkNqa1FrSWRZNHN3RUV4QWNZTy1XNWJJUDBGWXNnaC05ekVONGxYMzNhZHZYWmx4emdsci0xd2x2ZlktVzNfazdCREdNdEQ0T0FSS1NmdlhpeVFjRE1rV2xqRWQ5RW5uZ3lZMVJCV2pZRDk2cXlmZ1Q2blhrNHgxTzUtVl9QeHg4bDJJWWdEOXpSUWp5UllsZXc?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T09:26:00+00:00",
+    "score": 6.73,
+    "duplicates": 1
+   },
+   {
+    "id": "dda3587341",
+    "title": "Cathay United Bank's Post-FOMC Market Outlook: Fed Signals Further Rate Hikes in 2027 and Potential Easing in 2028 - Taiwan News",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43VThJNW1RdW13UVIzRFNjVHRwVnFzbE9TSUQ2QUlSSnBDMVUyNjU2WVdFaHkzVU1aRTVFQVhfNVYyWWtkRGtscnZETnkxVDVFRURBemtFM2k?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T07:56:00+00:00",
+    "score": 6.48,
+    "duplicates": 0
+   },
+   {
+    "id": "b539df795c",
+    "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVFoTHdfeldiSDdMeVk4NEdOTGlfZE5ySXJoVU1tcS10amp2eTFDb2lpcmFkaGV6dE9IWURhWERhckVxUlo2czhqX3BCRDBXbTktVzlFQWd3bkFTelVFalR6bnBSVWcyczRSU1BjWnF3alJQbzBfbHFCWkVMckFuaFVSb21oYzI4dmNiUkUyMXU4UVd3VzNsQjBlTnFWdzdBZGNZQlVOamE1Rm8?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-14T09:50:01+00:00",
+    "score": 6.3,
+    "duplicates": 0
+   },
+   {
+    "id": "304c84ce38",
+    "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+    "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-14T06:49:05+00:00",
+    "score": 6.3,
+    "duplicates": 1
+   },
+   {
+    "id": "9b6a1807d6",
+    "title": "Federal Reserve Hikes Again by a Quarter Point; S&P 500 Falls 3.19% for the Week as Wall Street Fears a Repeat of the 2018 Christmas Crash - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnMGpqckJFa3BPenJfV1RGY3FFYjg0akExajZldkdwU1NPVGFfdFdhYmtReGVLWHQ0UmRVMm5pZWxtdC03VFRwNm03ajVnTHBSZUFhRmtkakplRnRyNE81OGpQZWhxTmd1R1BrLUVvVmhkTzlWeVE?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T09:35:00+00:00",
+    "score": 6.26,
+    "duplicates": 0
+   },
+   {
+    "id": "18cc83334a",
+    "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+    "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-14T12:15:00+00:00",
+    "score": 6.2,
+    "duplicates": 0
+   },
+   {
+    "id": "23db86cd44",
+    "title": "Federal Reserve Cook - dailyrecordnews.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGk0OTNXMjRvX2xValJUUmFlRkE2aXRPeFFxNXBCZVlwVEEzaC1aLXhJUGhvMnh5VEoyVGw2aEQwREU3UEh6ekZJOTI1ZFJiRDVaQkxhVE1nV254dExqVU9SbGpqWXNnWGY0OXQ3dFg1aWQwU3AyNmpnTlROSzBYa0NkVVJiTEdGazFweDhkUTVudnBITWcyNGpST2FKZ2lsckh1NUZQYTZBQ2tQYW5xYQ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T13:32:59+00:00",
+    "score": 5.92,
+    "duplicates": 2
+   },
+   {
+    "id": "781780cabf",
+    "title": "Kevin Warsh Just Said the Fed \"Will Deliver Price Stability\" -- That Could Be Bad News for Wall Street - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTGt3ekdueThuSGk5enBXbXFYbFVaVVB5OHFlY0ZtTXB1Vi13YTFLNXgyZllSVHY2TnluS0ExRGpTTi1QTE94bENmYkVaSkMweUE5bXAzWWJWdm5KeUZCanVWNmxYaEwwYmxaamE5YjBKTEs4V1pDZVJ6b1pvODc2NHBvdW9pWWhJdnJ2RFVrYm8zTjJ3b2drMnJNeEFVZ2UzbmJEbjlSYkxlbV9hbGRRTjdKODdhdmQ0V0M2VkhoU1dzLW1xZ0dCNGtIcTFzYnJXa2FsVVZMaw?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T07:00:02+00:00",
+    "score": 5.83,
+    "duplicates": 0
+   },
+   {
+    "id": "a12a8c2265",
+    "title": "Fed’s Goolsbee Says Inflation Is ‘At Best Stalled Out’ - Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXNUZHNrX1FHTmJXRW96NWhuUXQxeTRuMzRQM19JRUgzS2lRSG9IRk9yZHhKRTRVR0k3REFmTzFXanBCVTFiZjVScXBPcVFNT1hrZ2F4X0hIaUxmakp5emdFLW43R05QbVdpZjR3My13UHBBQWhzODEtTVh3RlRFdURtUDRsUjh2ZHNpRGo3SFBWdml0LWR0cXRobkk2dw?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T03:16:57+00:00",
+    "score": 5.71,
+    "duplicates": 0
+   },
+   {
+    "id": "c22ebfeda1",
+    "title": "Gold falls as rising oil prices stoke rate hike fears - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T11:10:55+00:00",
+    "score": 5.53,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "Fed’s Kashkari Says Inflation Is “Still Way Too High” and More Rate Hikes Are Likely in 2027 - 24/7 Wall St. [391f93670a]",
-    "Gold Slips on Fed Rate-hike Fears; Inflation Data in Focus - ASHARQ AL-AWSAT English [0caf074d40]",
-    "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters [f26a508aa3]",
-    "US stock futures muted as AI stocks steady after selloff - Reuters [bf2d9b2a8a]",
-    "ST LOUIS FED'S MUSALEM Q&A/CNBC: COMMITTED TO HITTING 2% INFLATION TARGET; PCE CORE IS +3.5%; 'DOT PLOT' CAN BE IMPROVED, IS 'VALUABLE' - TradingView [cbcfebb92c]"
+    "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks [c8d6c44b68]",
+    "Microsoft: 18x Earnings Is Absurd (NASDAQ:MSFT) - Seeking Alpha [23cd318e13]",
+    "Fed Chair Kevin Warsh Just Put Wall Street on Notice, and Things May Get Ugly for the Stock Market in 2027 - Nasdaq [095d6de08d]",
+    "Cathay United Bank's Post-FOMC Market Outlook: Fed Signals Further Rate Hikes in 2027 and Potential Easing in 2028 - Taiwan News [dda3587341]",
+    "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst - Yahoo Finance [b539df795c]"
    ],
    "backend": "none",
    "model": null,
