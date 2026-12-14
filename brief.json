@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-14T11:25:01.962870+00:00",
-  "generated_at_local": "Mon 14 Dec 2026 07:25 AST",
+  "generated_at_utc": "2026-12-14T11:40:44.342717+00:00",
+  "generated_at_local": "Mon 14 Dec 2026 07:40 AST",
   "trading_day": "2026-12-14",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-15T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "26h 04m",
+   "in": "25h 49m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T11:25:01.962870+00:00",
+   "as_of_utc": "2026-12-14T11:40:44.342717+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7150.0,
+   "last_price": 7157.75,
    "levels": [
     {
      "tag": "pwh",
@@ -102,14 +102,14 @@
     {
      "tag": "onh",
      "label": "Overnight high",
-     "price": 7156.75,
+     "price": 7158.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 725 bars"
+     "note": "since 18:00 ET, 740 bars"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 7156.75,
+     "price": 7158.75,
      "group": "week",
      "note": "since 2026-12-14"
     },
@@ -130,7 +130,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7115.41,
+     "price": 7116.37,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -213,14 +213,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T11:15:00+00:00",
-    "last_bar_age_min": 10.0,
+    "last_bar_utc": "2026-12-14T11:30:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 1758244.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 97.0,
-    "overnight_range": 83.0,
-    "gap_vs_prior_close": 82.5,
+    "overnight_range": 85.0,
+    "gap_vs_prior_close": 90.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 154.25,
     "atr_days": 14,
@@ -1360,9 +1360,17 @@
     {
      "t": "2026-12-14T11:15:00+00:00",
      "o": 7149.75,
-     "h": 7152.75,
+     "h": 7156.0,
      "l": 7148.5,
-     "c": 7150.0,
+     "c": 7155.25,
+     "v": 3200.0
+    },
+    {
+     "t": "2026-12-14T11:30:00+00:00",
+     "o": 7155.25,
+     "h": 7158.75,
+     "l": 7154.75,
+     "c": 7157.75,
      "v": 0.0
     }
    ]
@@ -1370,10 +1378,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T11:25:01.962870+00:00",
+   "as_of_utc": "2026-12-14T11:40:44.342717+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26330.25,
+   "last_price": 26365.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1394,7 +1402,7 @@
      "label": "Overnight high",
      "price": 26560.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 725 bars"
+     "note": "since 18:00 ET, 740 bars"
     },
     {
      "tag": "wh",
@@ -1420,7 +1428,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26421.32,
+     "price": 26419.91,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1432,8 +1440,8 @@
      "note": ""
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
      "price": 26350.0,
      "group": "round",
      "note": ""
@@ -1517,14 +1525,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T11:15:00+00:00",
-    "last_bar_age_min": 10.0,
+    "last_bar_utc": "2026-12-14T11:30:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 515123.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 559.75,
     "overnight_range": 312.75,
-    "gap_vs_prior_close": 13.25,
+    "gap_vs_prior_close": 48.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 876.95,
     "atr_days": 14,
@@ -2664,9 +2672,17 @@
     {
      "t": "2026-12-14T11:15:00+00:00",
      "o": 26326.5,
-     "h": 26348.0,
+     "h": 26360.75,
      "l": 26322.75,
-     "c": 26330.25,
+     "c": 26352.5,
+     "v": 1392.0
+    },
+    {
+     "t": "2026-12-14T11:30:00+00:00",
+     "o": 26353.75,
+     "h": 26369.75,
+     "l": 26351.25,
+     "c": 26365.25,
      "v": 0.0
     }
    ]
@@ -2675,30 +2691,30 @@
  "news": {
   "headlines": [
    {
-    "id": "bf2d9b2a8a",
-    "title": "US stock futures muted as AI stocks steady after selloff - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T11:11:36+00:00",
-    "score": 7.96,
-    "duplicates": 1
-   },
-   {
     "id": "90ccc6af83",
     "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
     "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T10:04:00+00:00",
-    "score": 7.77,
+    "score": 7.73,
     "duplicates": 0
    },
    {
-    "id": "81e3f9f847",
-    "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737? - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT3RBT3lBbW84c2ZvUTRLSkF5OE9JbGk3dVVpZmtpQTFwc25UZExIajZfbUd1Wi1zVjNZMXFCS01LVVZVZWFnOXljQjdBeW8xSXNVT1d1TTFORHhVRmxKZUNtR095SjNQMU1kLVNxbUhxa1FIREFpWktqUmFpTDNjQThRZjJEX29qOHVoUjRWMmxTRXJhQ0lqeUNxNkMtUm1aY25kbFU1cl9mNjRvUGlDSzhlaXhibWQxMW5BcHRPWEhjV2h0RVpXWnZR?oc=5",
+    "id": "8467ae3b44",
+    "title": "Gold slips on Fed rate-hike fears; inflation data in focus - صحيفة مال",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVzF6cm9YRjBRbjNNMEVFODJnanJDcmFyMWhIRWNiTTU0c0N6ZEI1Z0lWMThUMjBxX0tLdDRNamFBTEhnUFFIdUotLU9wNHVOT0UtZWtaWm55Y1gyQ2ZrYU1kc3dmWm5JZE0yM0FWNXkyeEtTdXFqS01WR09RWmpnR1FaWDdwZGQwdGZqcWFLSmlYdmpyb0w4?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-14T06:51:30+00:00",
-    "score": 7.74,
+    "published_utc": "2026-12-14T08:16:29+00:00",
+    "score": 7.43,
+    "duplicates": 1
+   },
+   {
+    "id": "bf2d9b2a8a",
+    "title": "US stock futures muted as AI stocks steady after selloff - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-14T11:11:36+00:00",
+    "score": 7.42,
     "duplicates": 0
    },
    {
@@ -2707,7 +2723,7 @@
     "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T11:04:00+00:00",
-    "score": 7.44,
+    "score": 7.4,
     "duplicates": 0
    },
    {
@@ -2716,7 +2732,7 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1JxOTU3cmVra2ZDTjBpTXBDR0pfUVVYaklvaUhHdUpjRkNqa1FrSWRZNHN3RUV4QWNZTy1XNWJJUDBGWXNnaC05ekVONGxYMzNhZHZYWmx4emdsci0xd2x2ZlktVzNfazdCREdNdEQ0T0FSS1NmdlhpeVFjRE1rV2xqRWQ5RW5uZ3lZMVJCV2pZRDk2cXlmZ1Q2blhrNHgxTzUtVl9QeHg4bDJJWWdEOXpSUWp5UllsZXc?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-14T09:26:00+00:00",
-    "score": 7.17,
+    "score": 7.13,
     "duplicates": 1
    },
    {
@@ -2725,16 +2741,25 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vMzlpOFJuZGZFRS1xU1ZNSXVQTG52TElPbG5XVXBvZlNFMGZBZjVtaHJSSk9DREU4Z21lbjVreG1RUndaVkVCdWlSaGZSQlEzRzVITEI5R2FVUGEzV1lVSGZ1VmdaTzdGZkE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T05:07:01+00:00",
-    "score": 6.95,
+    "score": 6.91,
     "duplicates": 2
    },
    {
-    "id": "905079b600",
-    "title": "Gold slips on Fed rate-hike fears; inflation data in focus - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUjM1Z2F4di1SQnhpUl9zUWoyMkFVb0pzUU93cTlBQmRKdXItaUlRalktSTJnSkV6RlhGVHRLb3drN1lNeHdPTUh1TU9FUFZ1cWp6R2NEb3JKQzR2Z3lfLXVkSEpsZ3pYT1VLNThYWGN6QTVyUlRZb0lYMEdLR3c2cVFDMmRFa05QSTRjT3dPN0d5eGp4eks3THZ1LVJfQ3ZncXZ4Z2JodVNaaXBHM1BEUGlUT2RYemVyMzVKT3lkdTRNNmIxYlE?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T06:48:00+00:00",
-    "score": 6.73,
+    "id": "dda3587341",
+    "title": "Cathay United Bank's Post-FOMC Market Outlook: Fed Signals Further Rate Hikes in 2027 and Potential Easing in 2028 - Taiwan News",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43VThJNW1RdW13UVIzRFNjVHRwVnFzbE9TSUQ2QUlSSnBDMVUyNjU2WVdFaHkzVU1aRTVFQVhfNVYyWWtkRGtscnZETnkxVDVFRURBemtFM2k?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T07:56:00+00:00",
+    "score": 6.88,
+    "duplicates": 0
+   },
+   {
+    "id": "b539df795c",
+    "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVFoTHdfeldiSDdMeVk4NEdOTGlfZE5ySXJoVU1tcS10amp2eTFDb2lpcmFkaGV6dE9IWURhWERhckVxUlo2czhqX3BCRDBXbTktVzlFQWd3bkFTelVFalR6bnBSVWcyczRSU1BjWnF3alJQbzBfbHFCWkVMckFuaFVSb21oYzI4dmNiUkUyMXU4UVd3VzNsQjBlTnFWdzdBZGNZQlVOamE1Rm8?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-14T09:50:01+00:00",
+    "score": 6.69,
     "duplicates": 0
    },
    {
@@ -2743,7 +2768,7 @@
     "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-14T06:49:05+00:00",
-    "score": 6.73,
+    "score": 6.69,
     "duplicates": 1
    },
    {
@@ -2752,7 +2777,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnMGpqckJFa3BPenJfV1RGY3FFYjg0akExajZldkdwU1NPVGFfdFdhYmtReGVLWHQ0UmRVMm5pZWxtdC03VFRwNm03ajVnTHBSZUFhRmtkakplRnRyNE81OGpQZWhxTmd1R1BrLUVvVmhkTzlWeVE?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-14T09:35:00+00:00",
-    "score": 6.69,
+    "score": 6.65,
     "duplicates": 0
    },
    {
@@ -2761,7 +2786,7 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXNUZHNrX1FHTmJXRW96NWhuUXQxeTRuMzRQM19JRUgzS2lRSG9IRk9yZHhKRTRVR0k3REFmTzFXanBCVTFiZjVScXBPcVFNT1hrZ2F4X0hIaUxmakp5emdFLW43R05QbVdpZjR3My13UHBBQWhzODEtTVh3RlRFdURtUDRsUjh2ZHNpRGo3SFBWdml0LWR0cXRobkk2dw?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-14T03:16:57+00:00",
-    "score": 6.64,
+    "score": 6.6,
     "duplicates": 1
    },
    {
@@ -2770,24 +2795,15 @@
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeWwwN2xtbFltaEVLMldoNTdZb2wxZ3pfenotWnBKbDJJaFlNOExMdlk2TUtPdmN0dHMyZnFfc0RZUnFoWEh4djVYMHlCcDY4eF9BMktsa191T3hHeTFtekpiNTFKMy1Ec1c0UkwtbjlfcGJTWjZieFBfSnA3Wlh3STFaUnZBUm1DLXVaZFJLLWxjSzc0R1RBOGFJTXlYd3ZrLUwxVjNEeXgxVlJoczFPUFkxeTd3WFRlS3BLYlRUNEljVGpWUjZNTW45RmljSElVNE1BclR6N29zdzJZeDFtWVl4U0lmcC1aYmNmVWZ3SXBrR3pkdVJiczZmbm5OQTlvN1JQY1dZOWdNS1lLRHc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T10:12:16+00:00",
-    "score": 6.3,
-    "duplicates": 0
-   },
-   {
-    "id": "781780cabf",
-    "title": "Kevin Warsh Just Said the Fed \"Will Deliver Price Stability\" -- That Could Be Bad News for Wall Street - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTGt3ekdueThuSGk5enBXbXFYbFVaVVB5OHFlY0ZtTXB1Vi13YTFLNXgyZllSVHY2TnluS0ExRGpTTi1QTE94bENmYkVaSkMweUE5bXAzWWJWdm5KeUZCanVWNmxYaEwwYmxaamE5YjBKTEs4V1pDZVJ6b1pvODc2NHBvdW9pWWhJdnJ2RFVrYm8zTjJ3b2drMnJNeEFVZ2UzbmJEbjlSYkxlbV9hbGRRTjdKODdhdmQ0V0M2VkhoU1dzLW1xZ0dCNGtIcTFzYnJXa2FsVVZMaw?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-14T07:00:02+00:00",
-    "score": 6.26,
+    "score": 6.25,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "US stock futures muted as AI stocks steady after selloff - Reuters [bf2d9b2a8a]",
     "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown [90ccc6af83]",
-    "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737? - FXEmpire [81e3f9f847]",
+    "Gold slips on Fed rate-hike fears; inflation data in focus - صحيفة مال [8467ae3b44]",
+    "US stock futures muted as AI stocks steady after selloff - Reuters [bf2d9b2a8a]",
     "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks [c8d6c44b68]",
     "Fed Chair Kevin Warsh Just Put Wall Street on Notice, and Things May Get Ugly for the Stock Market in 2027 - Nasdaq [095d6de08d]"
    ],
