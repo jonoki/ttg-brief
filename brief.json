@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-14T12:59:10.324670+00:00",
-  "generated_at_local": "Mon 14 Dec 2026 08:59 AST",
+  "generated_at_utc": "2026-12-14T13:14:49.094005+00:00",
+  "generated_at_local": "Mon 14 Dec 2026 09:14 AST",
   "trading_day": "2026-12-14",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-15T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "24h 30m",
+   "in": "24h 15m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T12:59:10.324670+00:00",
+   "as_of_utc": "2026-12-14T13:14:49.094005+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7149.75,
+   "last_price": 7145.0,
    "levels": [
     {
      "tag": "pwh",
@@ -90,7 +90,7 @@
      "label": "Overnight high",
      "price": 7167.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 819 bars"
+     "note": "since 18:00 ET, 834 bars"
     },
     {
      "tag": "wh",
@@ -114,18 +114,18 @@
      "note": "2026-12-11"
     },
     {
+     "tag": "onvwap",
+     "label": "Overnight VWAP",
+     "price": 7125.97,
+     "group": "overnight",
+     "note": "typical-price VWAP"
+    },
+    {
      "tag": "rn_minor_dn",
      "label": "Round 25 below",
      "price": 7125.0,
      "group": "round",
      "note": ""
-    },
-    {
-     "tag": "onvwap",
-     "label": "Overnight VWAP",
-     "price": 7124.61,
-     "group": "overnight",
-     "note": "typical-price VWAP"
     },
     {
      "tag": "vah",
@@ -213,14 +213,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T12:49:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-14T13:04:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 1758244.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 97.0,
     "overnight_range": 93.5,
-    "gap_vs_prior_close": 82.25,
+    "gap_vs_prior_close": 77.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 154.25,
     "atr_days": 14,
@@ -1408,20 +1408,28 @@
     {
      "t": "2026-12-14T12:45:00+00:00",
      "o": 7149.75,
-     "h": 7150.5,
-     "l": 7148.0,
-     "c": 7149.75,
-     "v": 3191.0
+     "h": 7152.0,
+     "l": 7147.25,
+     "c": 7149.25,
+     "v": 10656.0
+    },
+    {
+     "t": "2026-12-14T13:00:00+00:00",
+     "o": 7149.25,
+     "h": 7149.5,
+     "l": 7143.25,
+     "c": 7145.0,
+     "v": 2665.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T12:59:10.324670+00:00",
+   "as_of_utc": "2026-12-14T13:14:49.094005+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26364.0,
+   "last_price": 26332.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1442,7 +1450,7 @@
      "label": "Overnight high",
      "price": 26560.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 819 bars"
+     "note": "since 18:00 ET, 834 bars"
     },
     {
      "tag": "wh",
@@ -1468,7 +1476,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26412.94,
+     "price": 26411.44,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1480,8 +1488,8 @@
      "note": ""
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
      "price": 26350.0,
      "group": "round",
      "note": ""
@@ -1565,14 +1573,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T12:49:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-14T13:04:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 515123.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 559.75,
     "overnight_range": 312.75,
-    "gap_vs_prior_close": 47.0,
+    "gap_vs_prior_close": 15.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 876.95,
     "atr_days": 14,
@@ -2760,10 +2768,18 @@
     {
      "t": "2026-12-14T12:45:00+00:00",
      "o": 26357.25,
-     "h": 26368.0,
+     "h": 26379.75,
      "l": 26350.0,
-     "c": 26364.0,
-     "v": 624.0
+     "c": 26361.5,
+     "v": 2125.0
+    },
+    {
+     "t": "2026-12-14T13:00:00+00:00",
+     "o": 26361.25,
+     "h": 26368.25,
+     "l": 26330.25,
+     "c": 26332.25,
+     "v": 984.0
     }
    ]
   }
@@ -2776,8 +2792,17 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTR0X3BIQkFGSmVjT0VjOUdvMlI4aTh4YlZxb2pRNzlLMHNtVGVIdWNVUk44SkhvVVlIOFcyVUwxY3JzSmRQMFpoX2ZQcGJMeDJhaWc5Wl9RdlNRdmFUZVZ4OTBXenNfTjdLNnhqQlFYR0hfNzJTM2lZc1pQVHZmbEkzeVJnQ3pmWnFWMmpILTFhbEtQaDhhX3laM2dXZnMtLUEzWG1XTzlVTUZfOVRjcDEzREFtZWlfV1hzenBZSDlsUWRCWEVJWFZmcTN6dw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:43:00+00:00",
-    "score": 8.46,
-    "duplicates": 2
+    "score": 8.91,
+    "duplicates": 3
+   },
+   {
+    "id": "f26a508aa3",
+    "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-14T12:10:47+00:00",
+    "score": 7.82,
+    "duplicates": 1
    },
    {
     "id": "bf2d9b2a8a",
@@ -2785,8 +2810,8 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T11:53:57+00:00",
-    "score": 8.32,
-    "duplicates": 2
+    "score": 7.78,
+    "duplicates": 1
    },
    {
     "id": "90ccc6af83",
@@ -2794,7 +2819,7 @@
     "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T10:04:00+00:00",
-    "score": 7.51,
+    "score": 7.47,
     "duplicates": 0
    },
    {
@@ -2803,17 +2828,8 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzZOd2Zad25mazBGeUJyUUVHYkR0WEFyRy02b2JpT3pCb0piZmh3bWFaNjRZTmFQX0dQQ0RSSzJfS0F3MFM0VVJSamdENmVQZGlGQ0doRmgydEh6d05wUm9kWl80S1NrVGFQMzBuOEZVV3lsRFRIcUM2RjJULVpVelIxeWNUaE5nbFU0ZF9BNjc5MFYxMmN6ZUJnN1pBc0p0eHJfM3dUaC1uZEtIOXJhalE4Wk43djNJcVNGeUhhN0d3MmtTNTVJVEZpdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T12:55:09+00:00",
-    "score": 7.49,
+    "score": 7.45,
     "duplicates": 1
-   },
-   {
-    "id": "81e3f9f847",
-    "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737? - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT3RBT3lBbW84c2ZvUTRLSkF5OE9JbGk3dVVpZmtpQTFwc25UZExIajZfbUd1Wi1zVjNZMXFCS01LVVZVZWFnOXljQjdBeW8xSXNVT1d1TTFORHhVRmxKZUNtR095SjNQMU1kLVNxbUhxa1FIREFpWktqUmFpTDNjQThRZjJEX29qOHVoUjRWMmxTRXJhQ0lqeUNxNkMtUm1aY25kbFU1cl9mNjRvUGlDSzhlaXhibWQxMW5BcHRPWEhjV2h0RVpXWnZR?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T06:51:30+00:00",
-    "score": 7.48,
-    "duplicates": 0
    },
    {
     "id": "9cdb1e4539",
@@ -2821,16 +2837,7 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDFHbFVxUGQyYnpzVXp6MVA2R1RfQ3J5RkxwQUN3dzg4Nms5eFI0a3FOWXJIbWdrWkxnTEZCaDhBbHR0ZEtCVGtRZjZDVU1yeUZpUVhyUjJZbTJlMlRrQkJnUHpMVXRYOHJNc1EwX2lhT0dTUS1kM3JYM0xwa1c3c0ZxVzBMQkUteGNtYUx5MjFqbEhHMU5qOVdTVHRuTHZ4VF9lZEtkUDZhMDJJRmtWYjAtUUY4UHJqZmZOMEhjNEY0cW95dHQ5anRvQ21uYWxZdG9mRk53?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:19:45+00:00",
-    "score": 7.39,
-    "duplicates": 0
-   },
-   {
-    "id": "7a66cb0e85",
-    "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - The Lufkin Daily News",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZlZqemJlX3pzdFB5b3diZGpUal83emRWbDdBakEyTTR1ekpLT3QweGh0MjJNenllbTQzR2Q2OTM3UzB4bTNUMUUyZFpJeGJfcHJvS204Z0EwZlhDOUNaRXdmWEdlZ195SEk0ZGx3RlJhbUd3R1dwdU9WdDZWTFd1eGQzQm44X2ZoTDY5NzF2dGpSSEVFVExxcXQya2M5N2t3QXBRRU9zRVp3b2VhT2JoNDVJQkZVSkhYam5zOXBYRS1fU0hKbXdENFplLUhKOWczaHZ2eTF5YkZUd19mRWlTSVFKZXBDZFBWWko1c2VrcFdnQTdKNmtjQkc3OHA5cmI3bGNB?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T12:10:15+00:00",
-    "score": 7.36,
+    "score": 7.35,
     "duplicates": 0
    },
    {
@@ -2839,7 +2846,7 @@
     "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T11:04:00+00:00",
-    "score": 7.18,
+    "score": 7.14,
     "duplicates": 0
    },
    {
@@ -2848,7 +2855,7 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DUkk0SUMwX0NOaGJ0T1FvUTdtcm9fTXRxV1d5bVdNQW9mSWpVNU4tekswVHFoY255c1ltbi1WdGRPZkdoUmNwbGJyN01EbkdtYzI4czFPUVpVaThyQklZbWgzQnc4X0VpeWVNY0NnV3p4SHZScDRuU1RkNTRwQQ?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-14T12:28:39+00:00",
-    "score": 6.92,
+    "score": 6.87,
     "duplicates": 0
    },
    {
@@ -2857,7 +2864,7 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1JxOTU3cmVra2ZDTjBpTXBDR0pfUVVYaklvaUhHdUpjRkNqa1FrSWRZNHN3RUV4QWNZTy1XNWJJUDBGWXNnaC05ekVONGxYMzNhZHZYWmx4emdsci0xd2x2ZlktVzNfazdCREdNdEQ0T0FSS1NmdlhpeVFjRE1rV2xqRWQ5RW5uZ3lZMVJCV2pZRDk2cXlmZ1Q2blhrNHgxTzUtVl9QeHg4bDJJWWdEOXpSUWp5UllsZXc?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-14T09:26:00+00:00",
-    "score": 6.91,
+    "score": 6.86,
     "duplicates": 1
    },
    {
@@ -2866,7 +2873,7 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vMzlpOFJuZGZFRS1xU1ZNSXVQTG52TElPbG5XVXBvZlNFMGZBZjVtaHJSSk9DREU4Z21lbjVreG1RUndaVkVCdWlSaGZSQlEzRzVITEI5R2FVUGEzV1lVSGZ1VmdaTzdGZkE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T05:07:01+00:00",
-    "score": 6.69,
+    "score": 6.64,
     "duplicates": 2
    },
    {
@@ -2875,17 +2882,26 @@
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43VThJNW1RdW13UVIzRFNjVHRwVnFzbE9TSUQ2QUlSSnBDMVUyNjU2WVdFaHkzVU1aRTVFQVhfNVYyWWtkRGtscnZETnkxVDVFRURBemtFM2k?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-14T07:56:00+00:00",
-    "score": 6.66,
+    "score": 6.61,
     "duplicates": 0
+   },
+   {
+    "id": "85e2d76201",
+    "title": "US stock futures rise as AI shares claw back some losses - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHIwd1Y4V2h2U01jcFl6czRPTFpJY19MR3FXb2o2RVlIRzRDelo0RTU5TGluYWpwUVU5VTZOWUNRbjZUbS16bktQRUVFazF3YXVRUy1meHZsbHp4TGh6Q19obGVGVktnb0syVXhNVVpMWmlnMVB3Z1FCUmJ0aDRiTGs1QXBBdEY5d29uUFQtaVhzeHpHWlA2eGtjSkUwTnh3OGwxN3MzWQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-14T12:56:52+00:00",
+    "score": 6.45,
+    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
     "Fed’s Kashkari Says Inflation Is “Still Way Too High” and More Rate Hikes Are Likely in 2027 - 24/7 Wall St. [391f93670a]",
+    "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters [f26a508aa3]",
     "US stock futures muted as AI stocks steady after selloff - Reuters [bf2d9b2a8a]",
     "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown [90ccc6af83]",
-    "Stock market today: Dow, S&P 500, Nasdaq futures edge higher with Oracle earnings, AI trade in focus - Yahoo Finance [afac184a2a]",
-    "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737? - FXEmpire [81e3f9f847]"
+    "Stock market today: Dow, S&P 500, Nasdaq futures edge higher with Oracle earnings, AI trade in focus - Yahoo Finance [afac184a2a]"
    ],
    "backend": "none",
    "model": null,
