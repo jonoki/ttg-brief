@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-14T13:14:49.094005+00:00",
-  "generated_at_local": "Mon 14 Dec 2026 09:14 AST",
+  "generated_at_utc": "2026-12-14T13:30:31.720331+00:00",
+  "generated_at_local": "Mon 14 Dec 2026 09:30 AST",
   "trading_day": "2026-12-14",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "overnight",
+  "run": "post-data",
   "variant": "public"
  },
  "calendar": {
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-15T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "24h 15m",
+   "in": "23h 59m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T13:14:49.094005+00:00",
+   "as_of_utc": "2026-12-14T13:30:31.720331+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7145.0,
+   "last_price": 7139.75,
    "levels": [
     {
      "tag": "pwh",
@@ -90,7 +90,7 @@
      "label": "Overnight high",
      "price": 7167.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 834 bars"
+     "note": "since 18:00 ET, 850 bars"
     },
     {
      "tag": "wh",
@@ -116,7 +116,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7125.97,
+     "price": 7127.73,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -213,14 +213,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T13:04:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-14T13:20:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 1758244.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 97.0,
     "overnight_range": 93.5,
-    "gap_vs_prior_close": 77.5,
+    "gap_vs_prior_close": 72.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 154.25,
     "atr_days": 14,
@@ -1416,20 +1416,28 @@
     {
      "t": "2026-12-14T13:00:00+00:00",
      "o": 7149.25,
-     "h": 7149.5,
-     "l": 7143.25,
-     "c": 7145.0,
-     "v": 2665.0
+     "h": 7149.75,
+     "l": 7142.75,
+     "c": 7145.25,
+     "v": 15250.0
+    },
+    {
+     "t": "2026-12-14T13:15:00+00:00",
+     "o": 7145.5,
+     "h": 7146.75,
+     "l": 7138.5,
+     "c": 7139.75,
+     "v": 4801.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T13:14:49.094005+00:00",
+   "as_of_utc": "2026-12-14T13:30:31.720331+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26332.25,
+   "last_price": 26298.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1450,7 +1458,7 @@
      "label": "Overnight high",
      "price": 26560.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 834 bars"
+     "note": "since 18:00 ET, 850 bars"
     },
     {
      "tag": "wh",
@@ -1476,23 +1484,9 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26411.44,
+     "price": 26407.83,
      "group": "overnight",
      "note": "typical-price VWAP"
-    },
-    {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 26400.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 26350.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "poc",
@@ -1509,9 +1503,16 @@
      "note": "2026-12-11"
     },
     {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
      "price": 26300.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 26250.0,
      "group": "round",
      "note": ""
     },
@@ -1527,6 +1528,13 @@
      "label": "Week low",
      "price": 26247.25,
      "group": "week",
+     "note": ""
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 26200.0,
+     "group": "round",
      "note": ""
     },
     {
@@ -1573,14 +1581,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T13:04:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-14T13:20:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 515123.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 559.75,
     "overnight_range": 312.75,
-    "gap_vs_prior_close": 15.25,
+    "gap_vs_prior_close": -18.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 876.95,
     "atr_days": 14,
@@ -2777,9 +2785,17 @@
      "t": "2026-12-14T13:00:00+00:00",
      "o": 26361.25,
      "h": 26368.25,
-     "l": 26330.25,
-     "c": 26332.25,
-     "v": 984.0
+     "l": 26317.25,
+     "c": 26327.25,
+     "v": 3690.0
+    },
+    {
+     "t": "2026-12-14T13:15:00+00:00",
+     "o": 26329.75,
+     "h": 26339.0,
+     "l": 26296.0,
+     "c": 26298.25,
+     "v": 1286.0
     }
    ]
   }
@@ -2792,7 +2808,7 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTR0X3BIQkFGSmVjT0VjOUdvMlI4aTh4YlZxb2pRNzlLMHNtVGVIdWNVUk44SkhvVVlIOFcyVUwxY3JzSmRQMFpoX2ZQcGJMeDJhaWc5Wl9RdlNRdmFUZVZ4OTBXenNfTjdLNnhqQlFYR0hfNzJTM2lZc1pQVHZmbEkzeVJnQ3pmWnFWMmpILTFhbEtQaDhhX3laM2dXZnMtLUEzWG1XTzlVTUZfOVRjcDEzREFtZWlfV1hzenBZSDlsUWRCWEVJWFZmcTN6dw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:43:00+00:00",
-    "score": 8.91,
+    "score": 8.87,
     "duplicates": 3
    },
    {
@@ -2801,7 +2817,7 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:10:47+00:00",
-    "score": 7.82,
+    "score": 7.78,
     "duplicates": 1
    },
    {
@@ -2810,7 +2826,7 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T11:53:57+00:00",
-    "score": 7.78,
+    "score": 7.73,
     "duplicates": 1
    },
    {
@@ -2819,7 +2835,7 @@
     "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T10:04:00+00:00",
-    "score": 7.47,
+    "score": 7.43,
     "duplicates": 0
    },
    {
@@ -2828,7 +2844,7 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzZOd2Zad25mazBGeUJyUUVHYkR0WEFyRy02b2JpT3pCb0piZmh3bWFaNjRZTmFQX0dQQ0RSSzJfS0F3MFM0VVJSamdENmVQZGlGQ0doRmgydEh6d05wUm9kWl80S1NrVGFQMzBuOEZVV3lsRFRIcUM2RjJULVpVelIxeWNUaE5nbFU0ZF9BNjc5MFYxMmN6ZUJnN1pBc0p0eHJfM3dUaC1uZEtIOXJhalE4Wk43djNJcVNGeUhhN0d3MmtTNTVJVEZpdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T12:55:09+00:00",
-    "score": 7.45,
+    "score": 7.4,
     "duplicates": 1
    },
    {
@@ -2837,7 +2853,7 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDFHbFVxUGQyYnpzVXp6MVA2R1RfQ3J5RkxwQUN3dzg4Nms5eFI0a3FOWXJIbWdrWkxnTEZCaDhBbHR0ZEtCVGtRZjZDVU1yeUZpUVhyUjJZbTJlMlRrQkJnUHpMVXRYOHJNc1EwX2lhT0dTUS1kM3JYM0xwa1c3c0ZxVzBMQkUteGNtYUx5MjFqbEhHMU5qOVdTVHRuTHZ4VF9lZEtkUDZhMDJJRmtWYjAtUUY4UHJqZmZOMEhjNEY0cW95dHQ5anRvQ21uYWxZdG9mRk53?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:19:45+00:00",
-    "score": 7.35,
+    "score": 7.3,
     "duplicates": 0
    },
    {
@@ -2846,8 +2862,26 @@
     "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T11:04:00+00:00",
-    "score": 7.14,
+    "score": 7.09,
     "duplicates": 0
+   },
+   {
+    "id": "c114185cc4",
+    "title": "US Stock Market Today: S&P 500 Futures Edge Up As Bond Yield Pressure Eases - Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEllUFE1OHYwUVJLVnJFb3o1a2VkWFJwUUJLUF9KRkhYQXNER193WGE2aFMyU05rNDNRUGU5WHhKaUs1eEpqZVR6QnA3NUZYS1BUTF9Zd0FCdjJDTzlQUGo1RGRoSTBzcGduTjRtNEF1ckNyRDV5RmRqZHVMQ0l6QnRpWV9OS3JYQnlsdEIwTlpoM0JzcTFmbHZKUnZwX3RVSHR4WG5uOUdseHl0d2ZIb1hnNlcxSFZQTlR5RVdoZTJfUHdnUXY4Smx2R0FRd9IB0wFBVV95cUxNVFdWcFhnbElTb3ZWWlkzZmNHTmNYMHo1MHV2YS1ZOVd5cm9tdlotYlBESG1RbmlGZDI2bGZiVVNSX2VubHIyd29YVEFIeHBiamhXam5ybWZpRmhvMWQ5bTJWcjB2dVVsRmlVX2M5cUFKeEZEMnd1SFF5VEdXMDU1MXZWME9SWmNYaVJ0REtXNXJJb2FTUXduRXJKZXRZaGdsUVNCbzFodXl2Ym5jUHE0RjN0V21rX04yWUhETWM0VVpCUlYwcXZMc1RMcFYwT0R3d3lZ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-14T13:14:12+00:00",
+    "score": 6.95,
+    "duplicates": 0
+   },
+   {
+    "id": "6c51cf0c40",
+    "title": "US stock futures rise as AI shares claw back some losses - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdmaWFtYWwzUkxzXzY2bHZTZGI0YW9PWlo5am80eC1yQ0taN1R6ZTJucnd1OWZZWDhwU0hHLVI2cWJ1aVlwT2lHc2R6R2pfX3BHdS1pN2NreFlsaXppMU54NzNEQ2tiWXk0bF9QR2JpTjJMSW9ka1RPTWRVenl2YjUxbFk1V000dzJ2d2EzNXpuTHNw?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-14T12:49:13+00:00",
+    "score": 6.89,
+    "duplicates": 2
    },
    {
     "id": "23cd318e13",
@@ -2855,7 +2889,7 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DUkk0SUMwX0NOaGJ0T1FvUTdtcm9fTXRxV1d5bVdNQW9mSWpVNU4tekswVHFoY255c1ltbi1WdGRPZkdoUmNwbGJyN01EbkdtYzI4czFPUVpVaThyQklZbWgzQnc4X0VpeWVNY0NnV3p4SHZScDRuU1RkNTRwQQ?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-14T12:28:39+00:00",
-    "score": 6.87,
+    "score": 6.83,
     "duplicates": 0
    },
    {
@@ -2864,7 +2898,7 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1JxOTU3cmVra2ZDTjBpTXBDR0pfUVVYaklvaUhHdUpjRkNqa1FrSWRZNHN3RUV4QWNZTy1XNWJJUDBGWXNnaC05ekVONGxYMzNhZHZYWmx4emdsci0xd2x2ZlktVzNfazdCREdNdEQ0T0FSS1NmdlhpeVFjRE1rV2xqRWQ5RW5uZ3lZMVJCV2pZRDk2cXlmZ1Q2blhrNHgxTzUtVl9QeHg4bDJJWWdEOXpSUWp5UllsZXc?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-14T09:26:00+00:00",
-    "score": 6.86,
+    "score": 6.82,
     "duplicates": 1
    },
    {
@@ -2873,26 +2907,8 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vMzlpOFJuZGZFRS1xU1ZNSXVQTG52TElPbG5XVXBvZlNFMGZBZjVtaHJSSk9DREU4Z21lbjVreG1RUndaVkVCdWlSaGZSQlEzRzVITEI5R2FVUGEzV1lVSGZ1VmdaTzdGZkE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T05:07:01+00:00",
-    "score": 6.64,
+    "score": 6.6,
     "duplicates": 2
-   },
-   {
-    "id": "dda3587341",
-    "title": "Cathay United Bank's Post-FOMC Market Outlook: Fed Signals Further Rate Hikes in 2027 and Potential Easing in 2028 - Taiwan News",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43VThJNW1RdW13UVIzRFNjVHRwVnFzbE9TSUQ2QUlSSnBDMVUyNjU2WVdFaHkzVU1aRTVFQVhfNVYyWWtkRGtscnZETnkxVDVFRURBemtFM2k?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-14T07:56:00+00:00",
-    "score": 6.61,
-    "duplicates": 0
-   },
-   {
-    "id": "85e2d76201",
-    "title": "US stock futures rise as AI shares claw back some losses - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHIwd1Y4V2h2U01jcFl6czRPTFpJY19MR3FXb2o2RVlIRzRDelo0RTU5TGluYWpwUVU5VTZOWUNRbjZUbS16bktQRUVFazF3YXVRUy1meHZsbHp4TGh6Q19obGVGVktnb0syVXhNVVpMWmlnMVB3Z1FCUmJ0aDRiTGs1QXBBdEY5d29uUFQtaVhzeHpHWlA2eGtjSkUwTnh3OGwxN3MzWQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T12:56:52+00:00",
-    "score": 6.45,
-    "duplicates": 1
    }
   ],
   "summary": {
