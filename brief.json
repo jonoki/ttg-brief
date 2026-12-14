@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-14T14:17:33.139286+00:00",
-  "generated_at_local": "Mon 14 Dec 2026 10:17 AST",
+  "generated_at_utc": "2026-12-14T14:33:14.692370+00:00",
+  "generated_at_local": "Mon 14 Dec 2026 10:33 AST",
   "trading_day": "2026-12-14",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "post-data",
+  "run": "intraday",
   "variant": "public"
  },
  "calendar": {
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-15T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "23h 12m",
+   "in": "22h 56m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T14:17:33.139286+00:00",
+   "as_of_utc": "2026-12-14T14:33:14.692370+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7153.5,
+   "last_price": 7151.75,
    "levels": [
     {
      "tag": "pwh",
@@ -104,7 +104,7 @@
      "label": "Overnight high",
      "price": 7167.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 897 bars"
+     "note": "since 18:00 ET, 913 bars"
     },
     {
      "tag": "wh",
@@ -123,7 +123,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7132.76,
+     "price": 7134.35,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -213,14 +213,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T14:07:00+00:00",
-    "last_bar_age_min": 10.6,
+    "last_bar_utc": "2026-12-14T14:23:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 1758244.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 97.0,
     "overnight_range": 93.5,
-    "gap_vs_prior_close": 86.0,
+    "gap_vs_prior_close": 84.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 154.25,
     "atr_days": 14,
@@ -1448,20 +1448,28 @@
     {
      "t": "2026-12-14T14:00:00+00:00",
      "o": 7153.25,
-     "h": 7155.5,
+     "h": 7158.5,
      "l": 7150.5,
-     "c": 7153.5,
-     "v": 11501.0
+     "c": 7155.75,
+     "v": 21214.0
+    },
+    {
+     "t": "2026-12-14T14:15:00+00:00",
+     "o": 7155.75,
+     "h": 7157.25,
+     "l": 7150.5,
+     "c": 7151.75,
+     "v": 9310.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T14:17:33.139286+00:00",
+   "as_of_utc": "2026-12-14T14:33:14.692370+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26378.25,
+   "last_price": 26373.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1482,7 +1490,7 @@
      "label": "Overnight high",
      "price": 26560.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 897 bars"
+     "note": "since 18:00 ET, 913 bars"
     },
     {
      "tag": "wh",
@@ -1508,7 +1516,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26404.05,
+     "price": 26403.39,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1605,14 +1613,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T14:07:00+00:00",
-    "last_bar_age_min": 10.6,
+    "last_bar_utc": "2026-12-14T14:23:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 515123.0,
     "prior_day": "2026-12-11",
     "prior_day_rth_range": 559.75,
     "overnight_range": 312.75,
-    "gap_vs_prior_close": 61.25,
+    "gap_vs_prior_close": 56.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 876.95,
     "atr_days": 14,
@@ -2840,10 +2848,18 @@
     {
      "t": "2026-12-14T14:00:00+00:00",
      "o": 26371.75,
-     "h": 26389.5,
+     "h": 26403.5,
      "l": 26360.0,
-     "c": 26378.25,
-     "v": 1000.0
+     "c": 26383.75,
+     "v": 2629.0
+    },
+    {
+     "t": "2026-12-14T14:15:00+00:00",
+     "o": 26381.75,
+     "h": 26388.75,
+     "l": 26364.5,
+     "c": 26373.75,
+     "v": 1519.0
     }
    ]
   }
@@ -2851,22 +2867,22 @@
  "news": {
   "headlines": [
    {
-    "id": "bf22eaf649",
-    "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-    "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-14T14:00:44+00:00",
-    "score": 9.45,
-    "duplicates": 2
-   },
-   {
     "id": "391f93670a",
     "title": "Fed’s Kashkari Says Inflation Is “Still Way Too High” and More Rate Hikes Are Likely in 2027 - 24/7 Wall St.",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTR0X3BIQkFGSmVjT0VjOUdvMlI4aTh4YlZxb2pRNzlLMHNtVGVIdWNVUk44SkhvVVlIOFcyVUwxY3JzSmRQMFpoX2ZQcGJMeDJhaWc5Wl9RdlNRdmFUZVZ4OTBXenNfTjdLNnhqQlFYR0hfNzJTM2lZc1pQVHZmbEkzeVJnQ3pmWnFWMmpILTFhbEtQaDhhX3laM2dXZnMtLUEzWG1XTzlVTUZfOVRjcDEzREFtZWlfV1hzenBZSDlsUWRCWEVJWFZmcTN6dw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:43:00+00:00",
-    "score": 8.24,
+    "score": 8.19,
     "duplicates": 2
+   },
+   {
+    "id": "783512d5f7",
+    "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-14T14:00:44+00:00",
+    "score": 7.91,
+    "duplicates": 1
    },
    {
     "id": "f26a508aa3",
@@ -2874,15 +2890,6 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:10:47+00:00",
-    "score": 7.65,
-    "duplicates": 1
-   },
-   {
-    "id": "bf2d9b2a8a",
-    "title": "US stock futures muted as AI stocks steady after selloff - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T11:53:57+00:00",
     "score": 7.6,
     "duplicates": 1
    },
@@ -2892,7 +2899,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONU9kQ193QWNWSzhabXd6RnNQTUlpVThEQ1V3WmExalExUS10MUFSMlBqelM1VjVUeGItWlRzeEwyTFEzTGUzNGFFTmRxOElBTkw1b1JuWDl5UElOUUM1MWxMS2dsbWdTU0tSTElrMVh0Z3RJZUwtLXlZemtoeU1DWjdEVzhKNlJ1SzF0Y0RLWjIxSVlFYjVRMXpPWWF5ekY0emZwRi11UjhMR2xNM2tNZUY1S3VJWFNK?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-14T13:56:00+00:00",
-    "score": 7.44,
+    "score": 7.4,
     "duplicates": 0
    },
    {
@@ -2901,7 +2908,7 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPajE0SHFfSWJwMTFpZ1hkWGcxTGw2TkNyNzZMamdJMjZqMUNOWXV0enY4WkxZZmo1T0VUVVdWVDJqTXg0VHlSd2ZIMFljekFnTUFpQmFlSnNJM1pnSnN2VmY4R0lPcnlFNHVpQmxXZmhuWVhKNURnWWIzZ19ZRVVkbWVEWkc4clVMcVo5SDhrcC0zN2pNWUJFdXZudnZNbzdwVnpVT2xOTXIza0I1NjM5VU9EcU50aUxFV0EyeXhobmxiQU1Gcnh4WGFzNFA?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T13:48:51+00:00",
-    "score": 7.42,
+    "score": 7.38,
     "duplicates": 0
    },
    {
@@ -2910,17 +2917,8 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzZOd2Zad25mazBGeUJyUUVHYkR0WEFyRy02b2JpT3pCb0piZmh3bWFaNjRZTmFQX0dQQ0RSSzJfS0F3MFM0VVJSamdENmVQZGlGQ0doRmgydEh6d05wUm9kWl80S1NrVGFQMzBuOEZVV3lsRFRIcUM2RjJULVpVelIxeWNUaE5nbFU0ZF9BNjc5MFYxMmN6ZUJnN1pBc0p0eHJfM3dUaC1uZEtIOXJhalE4Wk43djNJcVNGeUhhN0d3MmtTNTVJVEZpdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T13:46:59+00:00",
-    "score": 7.42,
+    "score": 7.37,
     "duplicates": 1
-   },
-   {
-    "id": "cbcfebb92c",
-    "title": "ST LOUIS FED'S MUSALEM Q&A/CNBC: COMMITTED TO HITTING 2% INFLATION TARGET; PCE CORE IS +3.5%; 'DOT PLOT' CAN BE IMPROVED, IS 'VALUABLE' - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUHRaMTBnd3RyS2wyUmlSak9qcTMyeV9sX005a3VVS1BRMHhEVjRHZDRySWF3SDBWYnhtSXlVcjFsRDVOb1dqYWJSQ0JTNnJhZ29FZDNEZmhZZXpZY3hFNHlYRmkxZ01hc2tRQ0otdTAzYWplaGZXanBmSjkyOHhhZ3BleldRNF95cWZnU0NjUXFRTkVVcTc4c2hVeVpLTjZPcmFxUFpzMlo4UXA4cGpkX3NQVU01N2VNcWlfazdidkdMS1F2MGs1TDJuVklSOW5ZUWdFRlVRVzRjNTE3MmZUYlZZZHZMc0hnUEw2TkpXZjhraVRxbEhBdC03TGYtbnB4ZGZWLUExMklNS284eXBkRw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-14T13:24:00+00:00",
-    "score": 7.35,
-    "duplicates": 0
    },
    {
     "id": "0caf074d40",
@@ -2928,7 +2926,7 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGVkUkNkb2I2SkxoLXZaeU5PWks4a2tLSkdobWFzbVlfTkV1TVdqRVZCOWZVVjhaLVVGQ1dkZmxCc1pLNF9PNTN6SkN0Mm85cl9iVkpaXzV3aWphNlVtd3FQUUxQSG54Tk8xbWJIZW5VQThmQXhBdXh2Nkw5NmJ4bk9yVWRtQlNOWUo5QTF1eVZ4d3BZUEtlQ29JRQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:22:43+00:00",
-    "score": 7.18,
+    "score": 7.14,
     "duplicates": 0
    },
    {
@@ -2937,7 +2935,16 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDFHbFVxUGQyYnpzVXp6MVA2R1RfQ3J5RkxwQUN3dzg4Nms5eFI0a3FOWXJIbWdrWkxnTEZCaDhBbHR0ZEtCVGtRZjZDVU1yeUZpUVhyUjJZbTJlMlRrQkJnUHpMVXRYOHJNc1EwX2lhT0dTUS1kM3JYM0xwa1c3c0ZxVzBMQkUteGNtYUx5MjFqbEhHMU5qOVdTVHRuTHZ4VF9lZEtkUDZhMDJJRmtWYjAtUUY4UHJqZmZOMEhjNEY0cW95dHQ5anRvQ21uYWxZdG9mRk53?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:19:45+00:00",
-    "score": 7.17,
+    "score": 7.13,
+    "duplicates": 0
+   },
+   {
+    "id": "a7427b7860",
+    "title": "US stock futures muted as AI stocks steady after selloff - Lexington Herald Leader",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wRjV2YnVpcmNydG1DX1VjN3RzS1d2eTAxZW16Rzh1bTBuTlU0UjFMOEJKcU14bDJYaDNoclYyU015NTA3YzNjZjRzTjhMeU5XMElZTFR2SEMyZVJyTlV4RXZCT2c0Z3E4RkU5ekxaTzZIRDh1VjNnalhaWDU5QQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-14T11:11:00+00:00",
+    "score": 6.94,
     "duplicates": 0
    },
    {
@@ -2946,7 +2953,7 @@
     "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T11:04:00+00:00",
-    "score": 6.96,
+    "score": 6.92,
     "duplicates": 0
    },
    {
@@ -2955,17 +2962,26 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEllUFE1OHYwUVJLVnJFb3o1a2VkWFJwUUJLUF9KRkhYQXNER193WGE2aFMyU05rNDNRUGU5WHhKaUs1eEpqZVR6QnA3NUZYS1BUTF9Zd0FCdjJDTzlQUGo1RGRoSTBzcGduTjRtNEF1ckNyRDV5RmRqZHVMQ0l6QnRpWV9OS3JYQnlsdEIwTlpoM0JzcTFmbHZKUnZwX3RVSHR4WG5uOUdseHl0d2ZIb1hnNlcxSFZQTlR5RVdoZTJfUHdnUXY4Smx2R0FRd9IB0wFBVV95cUxNVFdWcFhnbElTb3ZWWlkzZmNHTmNYMHo1MHV2YS1ZOVd5cm9tdlotYlBESG1RbmlGZDI2bGZiVVNSX2VubHIyd29YVEFIeHBiamhXam5ybWZpRmhvMWQ5bTJWcjB2dVVsRmlVX2M5cUFKeEZEMnd1SFF5VEdXMDU1MXZWME9SWmNYaVJ0REtXNXJJb2FTUXduRXJKZXRZaGdsUVNCbzFodXl2Ym5jUHE0RjN0V21rX04yWUhETWM0VVpCUlYwcXZMc1RMcFYwT0R3d3lZ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-14T13:14:12+00:00",
-    "score": 6.82,
+    "score": 6.78,
+    "duplicates": 0
+   },
+   {
+    "id": "017489f9b6",
+    "title": "US Stock Market Today: S&P 500 Futures Rise As Bond Yield Relief Builds - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-14T13:08:13+00:00",
+    "score": 6.76,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation [bf22eaf649]",
     "Fed’s Kashkari Says Inflation Is “Still Way Too High” and More Rate Hikes Are Likely in 2027 - 24/7 Wall St. [391f93670a]",
+    "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation - CNBC [783512d5f7]",
     "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters [f26a508aa3]",
-    "US stock futures muted as AI stocks steady after selloff - Reuters [bf2d9b2a8a]",
-    "Nvidia Shares Remain in Focus as Export Controls and AI Valuations Draw Scrutiny - kalkine.ca [c0e8624c72]"
+    "Nvidia Shares Remain in Focus as Export Controls and AI Valuations Draw Scrutiny - kalkine.ca [c0e8624c72]",
+    "Fed's Musalem: Economy strong enough to support rate hikes, core inflation near 3.5% and broad - investingLive [19b78b6785]"
    ],
    "backend": "none",
    "model": null,
