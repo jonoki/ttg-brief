@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-14T15:35:59.884507+00:00",
-  "generated_at_local": "Mon 14 Dec 2026 11:35 AST",
+  "generated_at_utc": "2026-12-14T15:51:39.890559+00:00",
+  "generated_at_local": "Mon 14 Dec 2026 11:51 AST",
   "trading_day": "2026-12-14",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-15T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "21h 54m",
+   "in": "21h 38m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T15:35:59.884507+00:00",
+   "as_of_utc": "2026-12-14T15:51:39.890559+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7181.25,
+   "last_price": 7168.5,
    "levels": [
     {
      "tag": "pwh",
@@ -107,8 +107,8 @@
      "note": "since 2026-12-14"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
      "price": 7175.0,
      "group": "round",
      "note": ""
@@ -234,8 +234,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T15:25:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-14T15:41:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 1758244.0,
     "prior_day": "2026-12-11",
@@ -1511,18 +1511,26 @@
      "o": 7172.5,
      "h": 7185.5,
      "l": 7168.5,
-     "c": 7181.25,
-     "v": 49194.0
+     "c": 7179.25,
+     "v": 77469.0
+    },
+    {
+     "t": "2026-12-14T15:30:00+00:00",
+     "o": 7178.5,
+     "h": 7182.5,
+     "l": 7166.0,
+     "c": 7168.5,
+     "v": 56145.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-14",
-   "as_of_utc": "2026-12-14T15:35:59.884507+00:00",
+   "as_of_utc": "2026-12-14T15:51:39.890559+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26637.5,
+   "last_price": 26570.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1555,20 +1563,6 @@
     {
      "tag": "rn_major_up",
      "label": "Round 100 above",
-     "price": 26700.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 26650.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
      "price": 26600.0,
      "group": "round",
      "note": ""
@@ -1579,6 +1573,13 @@
      "price": 26560.0,
      "group": "overnight",
      "note": "since 18:00 ET, 919 bars"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 26550.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pdh",
@@ -1593,6 +1594,13 @@
      "price": 26509.0,
      "group": "profile",
      "note": "70 % value area"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 26500.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "onvwap",
@@ -1687,8 +1695,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-14T15:26:00+00:00",
-    "last_bar_age_min": 10.0,
+    "last_bar_utc": "2026-12-14T15:41:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 515123.0,
     "prior_day": "2026-12-11",
@@ -2964,8 +2972,16 @@
      "o": 26598.0,
      "h": 26661.5,
      "l": 26570.75,
-     "c": 26637.5,
-     "v": 14493.0
+     "c": 26622.25,
+     "v": 18559.0
+    },
+    {
+     "t": "2026-12-14T15:30:00+00:00",
+     "o": 26623.5,
+     "h": 26653.75,
+     "l": 26559.5,
+     "c": 26570.5,
+     "v": 15677.0
     }
    ]
   }
@@ -2978,7 +2994,7 @@
     "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-14T14:32:45+00:00",
-    "score": 9.82,
+    "score": 9.78,
     "duplicates": 0
    },
    {
@@ -2987,7 +3003,7 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTR0X3BIQkFGSmVjT0VjOUdvMlI4aTh4YlZxb2pRNzlLMHNtVGVIdWNVUk44SkhvVVlIOFcyVUwxY3JzSmRQMFpoX2ZQcGJMeDJhaWc5Wl9RdlNRdmFUZVZ4OTBXenNfTjdLNnhqQlFYR0hfNzJTM2lZc1pQVHZmbEkzeVJnQ3pmWnFWMmpILTFhbEtQaDhhX3laM2dXZnMtLUEzWG1XTzlVTUZfOVRjcDEzREFtZWlfV1hzenBZSDlsUWRCWEVJWFZmcTN6dw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:43:00+00:00",
-    "score": 8.02,
+    "score": 7.98,
     "duplicates": 2
    },
    {
@@ -2996,7 +3012,7 @@
     "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-14T14:38:00+00:00",
-    "score": 7.84,
+    "score": 7.8,
     "duplicates": 0
    },
    {
@@ -3005,7 +3021,7 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-14T14:00:44+00:00",
-    "score": 7.74,
+    "score": 7.69,
     "duplicates": 1
    },
    {
@@ -3014,7 +3030,7 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-14T14:06:00+00:00",
-    "score": 7.25,
+    "score": 7.21,
     "duplicates": 1
    },
    {
@@ -3023,7 +3039,16 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONU9kQ193QWNWSzhabXd6RnNQTUlpVThEQ1V3WmExalExUS10MUFSMlBqelM1VjVUeGItWlRzeEwyTFEzTGUzNGFFTmRxOElBTkw1b1JuWDl5UElOUUM1MWxMS2dsbWdTU0tSTElrMVh0Z3RJZUwtLXlZemtoeU1DWjdEVzhKNlJ1SzF0Y0RLWjIxSVlFYjVRMXpPWWF5ekY0emZwRi11UjhMR2xNM2tNZUY1S3VJWFNK?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-14T13:56:00+00:00",
-    "score": 7.22,
+    "score": 7.18,
+    "duplicates": 0
+   },
+   {
+    "id": "19b78b6785",
+    "title": "Fed's Musalem: Economy strong enough to support rate hikes, core inflation near 3.5% and broad - investingLive",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPajE0SHFfSWJwMTFpZ1hkWGcxTGw2TkNyNzZMamdJMjZqMUNOWXV0enY4WkxZZmo1T0VUVVdWVDJqTXg0VHlSd2ZIMFljekFnTUFpQmFlSnNJM1pnSnN2VmY4R0lPcnlFNHVpQmxXZmhuWVhKNURnWWIzZ19ZRVVkbWVEWkc4clVMcVo5SDhrcC0zN2pNWUJFdXZudnZNbzdwVnpVT2xOTXIza0I1NjM5VU9EcU50aUxFV0EyeXhobmxiQU1Gcnh4WGFzNFA?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-14T13:48:51+00:00",
+    "score": 7.16,
     "duplicates": 0
    },
    {
@@ -3032,16 +3057,7 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYTNyaEF2SnRaOXpfMHpPc01mZnp5am80YmJUdkgxUFFSeE0yMkNOUXFmQWxVMEVsNU9lNHNTV2J3TWlGWENmX0tnYmpIekdNSThxWXAxVy1UMGVxWnVjb0RqRmthYkJqUC1uMlJJTVNXcDdjT2lsVDNtOUxqdmZZMGplbWZXSEQxNGJER0l30gGTAUFVX3lxTE9VSHU0ekZiVm5yN054RXRCOTQ2empDWXBYTWU4ZWpXeklJRmZEMnVvUE5NNFQ1WDBYOENoZmZkQ2lSbDZudmltcHFxSjduT29VWGtYMkR1RjdUaEdjd1NXQ3daZ1BvZHV3TTVMQ1ZkT1RLNkU1NlJMamJFTWVpSEhSYzl4YVBlcmZWejF3YXZac1hqbw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T13:25:27+00:00",
-    "score": 7.14,
-    "duplicates": 0
-   },
-   {
-    "id": "3d7b540c69",
-    "title": "NVIDIA May Need to Deliver Bad News Before Chip Stocks Can Rally Again - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS29obEZmNkNMV3NJXzd1cGZxTzBWV2dwNkVnV2Z2UVkyZVNUZ3RtcWtJX0FQOHhCZlJwVGx2S0xhTWVtejB0QmxjOTI2UmJkWWJOTWtxb2xKdENDaXg1dThrc2dxLURILUJsZG1MVmI3SzBWQ1RaSU5iVGhvNGhxa2tmbkg1ZWFKSGE1YWM0WW04ak1VV1NfWHNLNWRhZXpZMGx1eWZiYUJJNnh5UjV6Ti0walVwMU1Nbkd0TUhldkF5RVpybjk1dg?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T12:38:32+00:00",
-    "score": 7.01,
+    "score": 7.09,
     "duplicates": 0
    },
    {
@@ -3050,7 +3066,7 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDFHbFVxUGQyYnpzVXp6MVA2R1RfQ3J5RkxwQUN3dzg4Nms5eFI0a3FOWXJIbWdrWkxnTEZCaDhBbHR0ZEtCVGtRZjZDVU1yeUZpUVhyUjJZbTJlMlRrQkJnUHpMVXRYOHJNc1EwX2lhT0dTUS1kM3JYM0xwa1c3c0ZxVzBMQkUteGNtYUx5MjFqbEhHMU5qOVdTVHRuTHZ4VF9lZEtkUDZhMDJJRmtWYjAtUUY4UHJqZmZOMEhjNEY0cW95dHQ5anRvQ21uYWxZdG9mRk53?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:19:45+00:00",
-    "score": 6.95,
+    "score": 6.91,
     "duplicates": 0
    },
    {
@@ -3059,25 +3075,25 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-14T12:10:47+00:00",
-    "score": 6.93,
+    "score": 6.89,
     "duplicates": 0
    },
    {
-    "id": "a7427b7860",
-    "title": "US stock futures muted as AI stocks steady after selloff - Lexington Herald Leader",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wRjV2YnVpcmNydG1DX1VjN3RzS1d2eTAxZW16Rzh1bTBuTlU0UjFMOEJKcU14bDJYaDNoclYyU015NTA3YzNjZjRzTjhMeU5XMElZTFR2SEMyZVJyTlV4RXZCT2c0Z3E4RkU5ekxaTzZIRDh1VjNnalhaWDU5QQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T11:11:00+00:00",
-    "score": 6.76,
+    "id": "1c6494964f",
+    "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+    "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-14T15:39:00+00:00",
+    "score": 6.46,
     "duplicates": 0
    },
    {
-    "id": "c114185cc4",
-    "title": "US Stock Market Today: S&P 500 Futures Edge Up As Bond Yield Pressure Eases - Simply Wall St",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEllUFE1OHYwUVJLVnJFb3o1a2VkWFJwUUJLUF9KRkhYQXNER193WGE2aFMyU05rNDNRUGU5WHhKaUs1eEpqZVR6QnA3NUZYS1BUTF9Zd0FCdjJDTzlQUGo1RGRoSTBzcGduTjRtNEF1ckNyRDV5RmRqZHVMQ0l6QnRpWV9OS3JYQnlsdEIwTlpoM0JzcTFmbHZKUnZwX3RVSHR4WG5uOUdseHl0d2ZIb1hnNlcxSFZQTlR5RVdoZTJfUHdnUXY4Smx2R0FRd9IB0wFBVV95cUxNVFdWcFhnbElTb3ZWWlkzZmNHTmNYMHo1MHV2YS1ZOVd5cm9tdlotYlBESG1RbmlGZDI2bGZiVVNSX2VubHIyd29YVEFIeHBiamhXam5ybWZpRmhvMWQ5bTJWcjB2dVVsRmlVX2M5cUFKeEZEMnd1SFF5VEdXMDU1MXZWME9SWmNYaVJ0REtXNXJJb2FTUXduRXJKZXRZaGdsUVNCbzFodXl2Ym5jUHE0RjN0V21rX04yWUhETWM0VVpCUlYwcXZMc1RMcFYwT0R3d3lZ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-14T13:14:12+00:00",
-    "score": 6.61,
+    "id": "23cd318e13",
+    "title": "Microsoft: 18x Earnings Is Absurd (NASDAQ:MSFT) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DUkk0SUMwX0NOaGJ0T1FvUTdtcm9fTXRxV1d5bVdNQW9mSWpVNU4tekswVHFoY255c1ltbi1WdGRPZkdoUmNwbGJyN01EbkdtYzI4czFPUVpVaThyQklZbWgzQnc4X0VpeWVNY0NnV3p4SHZScDRuU1RkNTRwQQ?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-14T12:28:39+00:00",
+    "score": 6.44,
     "duplicates": 0
    }
   ],
