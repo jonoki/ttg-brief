@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-15T14:40:58.478745+00:00",
-  "generated_at_local": "Tue 15 Dec 2026 10:40 AST",
+  "generated_at_utc": "2026-12-15T14:56:12.757483+00:00",
+  "generated_at_local": "Tue 15 Dec 2026 10:56 AST",
   "trading_day": "2026-12-15",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -91,7 +91,7 @@
    "time_utc": "2026-12-16T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "22h 49m",
+   "in": "22h 33m",
    "consensus": "-0.1%",
    "prior": "0.6%"
   },
@@ -102,10 +102,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-15",
-   "as_of_utc": "2026-12-15T14:40:58.478745+00:00",
+   "as_of_utc": "2026-12-15T14:56:12.757483+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7090.0,
+   "last_price": 7071.25,
    "levels": [
     {
      "tag": "pwh",
@@ -194,22 +194,22 @@
     {
      "tag": "rtho",
      "label": "Today's RTH open",
-     "price": 7086.25,
+     "price": 7086.5,
      "group": "today",
      "note": "09:30 bar open"
     },
     {
-     "tag": "tdl",
-     "label": "Today's RTH low",
-     "price": 7083.25,
-     "group": "today",
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
+     "price": 7075.0,
+     "group": "round",
      "note": ""
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
-     "price": 7075.0,
-     "group": "round",
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 7066.75,
+     "group": "today",
      "note": ""
     },
     {
@@ -270,14 +270,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-15T14:30:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-15T14:46:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 1989643.0,
     "prior_day": "2026-12-14",
     "prior_day_rth_range": 145.25,
     "overnight_range": 67.25,
-    "gap_vs_prior_close": 36.5,
+    "gap_vs_prior_close": 36.75,
     "gap_basis": "RTH open",
     "atr14": 138.45,
     "atr_days": 14,
@@ -1520,21 +1520,29 @@
     },
     {
      "t": "2026-12-15T14:30:00+00:00",
-     "o": 7086.25,
+     "o": 7086.5,
      "h": 7094.5,
-     "l": 7083.25,
-     "c": 7090.0,
-     "v": 0.0
+     "l": 7070.75,
+     "c": 7081.25,
+     "v": 138529.0
+    },
+    {
+     "t": "2026-12-15T14:45:00+00:00",
+     "o": 7081.75,
+     "h": 7083.5,
+     "l": 7066.75,
+     "c": 7071.25,
+     "v": 12521.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-15",
-   "as_of_utc": "2026-12-15T14:40:58.478745+00:00",
+   "as_of_utc": "2026-12-15T14:56:12.757483+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26513.0,
+   "last_price": 26438.75,
    "levels": [
     {
      "tag": "pwh",
@@ -1572,13 +1580,6 @@
      "note": "70 % value area"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 26600.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 26579.0,
@@ -1586,11 +1587,11 @@
      "note": "since 18:00 ET, 918 bars"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 26550.0,
-     "group": "round",
-     "note": ""
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 26544.0,
+     "group": "today",
+     "note": "so far"
     },
     {
      "tag": "poc",
@@ -1600,15 +1601,8 @@
      "note": "2026-12-14 RTH, bin 1.0"
     },
     {
-     "tag": "tdh",
-     "label": "Today's RTH high",
-     "price": 26522.0,
-     "group": "today",
-     "note": "so far"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
      "price": 26500.0,
      "group": "round",
      "note": ""
@@ -1616,15 +1610,15 @@
     {
      "tag": "rtho",
      "label": "Today's RTH open",
-     "price": 26464.0,
+     "price": 26463.75,
      "group": "today",
      "note": "09:30 bar open"
     },
     {
-     "tag": "tdl",
-     "label": "Today's RTH low",
-     "price": 26462.75,
-     "group": "today",
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 26450.0,
+     "group": "round",
      "note": ""
     },
     {
@@ -1640,6 +1634,20 @@
      "price": 26421.45,
      "group": "overnight",
      "note": "typical-price VWAP"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 26400.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 26398.5,
+     "group": "today",
+     "note": ""
     },
     {
      "tag": "pdo",
@@ -1699,14 +1707,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-15T14:30:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-15T14:46:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 455881.0,
     "prior_day": "2026-12-14",
     "prior_day_rth_range": 533.75,
     "overnight_range": 332.0,
-    "gap_vs_prior_close": 225.5,
+    "gap_vs_prior_close": 225.25,
     "gap_basis": "RTH open",
     "atr14": 791.16,
     "atr_days": 14,
@@ -2949,11 +2957,19 @@
     },
     {
      "t": "2026-12-15T14:30:00+00:00",
-     "o": 26464.0,
-     "h": 26522.0,
-     "l": 26462.75,
-     "c": 26513.0,
-     "v": 0.0
+     "o": 26463.75,
+     "h": 26544.0,
+     "l": 26398.5,
+     "c": 26481.5,
+     "v": 64263.0
+    },
+    {
+     "t": "2026-12-15T14:45:00+00:00",
+     "o": 26481.0,
+     "h": 26494.5,
+     "l": 26412.0,
+     "c": 26438.75,
+     "v": 3589.0
     }
    ]
   }
@@ -2975,7 +2991,7 @@
     "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-15T13:43:57+00:00",
-    "score": 8.84,
+    "score": 8.8,
     "duplicates": 1
    },
    {
@@ -2984,17 +3000,8 @@
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaTg5NmtwQVBkVVZ5bkJHRTFEd0p1bHJES2hOaWk4VGJZZm00WmhsN2taQjZRRHRWVjhzTlB1UTFDZWZzUTVVNU5UQTlhTjAtVTk4OHEwMjVYZ0xLWXoteW1vU1oxWmgyaW5BaElreEJQN2pJVmh0M0t6NHYyTFhKWnVYeTFyVmxNUk5YLUJnQWs5TTFTeXBBVWN2dXFHLW1QTUxYc2ZzRUVkM3Y0M1dPUmNXR08tMWYwUWNvRjZNSmZNZDRnUnRCaG16ZEN5aGFH?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-15T09:17:48+00:00",
-    "score": 8.6,
+    "score": 8.56,
     "duplicates": 0
-   },
-   {
-    "id": "e9cfb6f1e1",
-    "title": "US Stock Market Today: S&P 500 Futures Rebound On Key PPI Inflation Test - Simply Wall St",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTVhLQmpBcGpEVk5CMXJSUHBrQ2xVdGxucWxHVzd5V2ZNZzRCYWkwUEM0NndzVEtJNmZPZ1ZXbWxtNWx3bjE5TUZTZFY5TjlSMUFyUE02cWE4ZTEydGFObjNiNmNEdktTWUZTeGZ3SkZXcVFDN0lGRmFNYzRnOVFRS3FsT1dkZlhEZVZkN2dRTFAxLXVoWjllOVd0VnBsR3UwRlQ1QU5XemV0ZlZKOFpsZFduajZWQjZqaFRoOEszM19MckNFREJnMlFxVGpVbWx3bjdaWlNRSjVqb2cxSlHSAeMBQVVfeXFMTllYMDBQVHQ0RmttVTYwNVk1eGhVRHgzNERDQ3FucjZWcGpMdi14bWpDTUZud3lLWUw4SnFJQ3pwOWhzWjJMSDBaMVJfVm9pNHhxOTJJOVVxZjRvNXRVNXZoRGd5TzVuYWU4WjljdmlZZlczeno5a1laTzBxVDBnVnZScGgyZEkzVC1sVF9wbF9xOEVZNGVXVjhKSm05U1BYUkRfMDRuUlpoeExqdF9sNkZ5UUVsQ0tVVjNTTjkwR0cxV09xVHVvNzM1REtUS3FhOE1UaVo0VGJ1eVl6MkxhOEZEWWM?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-15T13:10:35+00:00",
-    "score": 8.25,
-    "duplicates": 2
    },
    {
     "id": "d66f463195",
@@ -3002,7 +3009,7 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-15T10:02:15+00:00",
-    "score": 8.23,
+    "score": 8.18,
     "duplicates": 1
    },
    {
@@ -3011,7 +3018,7 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-15T03:26:00+00:00",
-    "score": 8.13,
+    "score": 8.08,
     "duplicates": 1
    },
    {
@@ -3020,8 +3027,26 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjJMSms5N1U2dGFUNGhscVNlbWl0dWU4X2hjcFprWkFrWHZLZWdtRWdidmpNRDR2bk1USUN1dks4YWNBRFliNll6V3Q1WUkybEk4S1VITjNTTHdMbDlIX1Qwaml3SHBIUTdGaG9HQkR2MHRLTVFMQ3BoeDdYODdQT21xbXQwbVNOT0VtTzJEaW8zckpmdVp2M0hiTjdxaVhiZmc?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-15T13:38:14+00:00",
-    "score": 7.83,
+    "score": 7.78,
     "duplicates": 1
+   },
+   {
+    "id": "346e0ef696",
+    "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1RvdHJlREE1Y1docHQ2SEJyMzJDVjJfLTZpSjEzdG9PQ2hJdHQxaFNSdUhlLW1lSF9ZSkg5WktkWVUtRF9RT2xJN2VENThPYnNPRzRoTDJ1UEdiREExRXhyUGRnck9KT3lFYkNEQ05wX3A4S01Ga0JpZEZoamgtUUFMUzNDT2RsajU2SzNCVHp6UQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-15T13:08:52+00:00",
+    "score": 7.7,
+    "duplicates": 1
+   },
+   {
+    "id": "4fc3a18435",
+    "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-15T14:34:50+00:00",
+    "score": 7.44,
+    "duplicates": 0
    },
    {
     "id": "92d22f311b",
@@ -3029,7 +3054,7 @@
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcC1mLXNWMU9tWEhkY0dMbU9hUmcyODNWTWpCU3AwR0UwN0xNTGpVTkdqZ2VZZS1zRUh5NnhZd2oybXRsdnRVc2k0dUE2NlFwZVBIOGNUcENhVmMxaXhjNWg2V3E3ZVM2X0E1QjZRMTFud3NIcDJzWG9kZjN4bnVsYXhCX3FXRTJheWxwTmlxS3dfUExRdVNYMnJkZU1EdDgzM3FUZkRSYzlOV3hPT3B3YjJBeV9lUWVTUi1yMURFOEdLS2IwUFE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-15T11:32:03+00:00",
-    "score": 7.48,
+    "score": 7.43,
     "duplicates": 0
    },
    {
@@ -3038,7 +3063,7 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkhucHZDcF9ZSkRUS3lkZ0ZvS2kwRXF2LTdNV04tZGRfcWtjdVVNeEVnb0hWMkxCcDhOYVA5OTZrU0E3RUg3Y0ZkdFJ4MzRhM1VIWXVpQW5KR2RqM3gza0pmY1FBeTRvN0Rwc3NJbjM4Q1pSTFMxV2dObEdlTkZtUnUyUHFnTU9YdzJzTmliRmQ1RV9OTlhvRmg1aGJzZXhPbTRWbFF3UFRKam9tMVd1SHAtLU1yWWtCYkpLMERsNDlQeENVX3VFS0x2ZzFRMzMyVDVv?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-15T13:11:40+00:00",
-    "score": 7.25,
+    "score": 7.21,
     "duplicates": 0
    },
    {
@@ -3047,25 +3072,16 @@
     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMUZmeUgzcFNFZ2xjZjBGQWdiTERRVEEtMEpiSnl2b3BwY3dFOURNaTdPR1RTZDB2N3dZTE5CU1R5MFBUNVFvU2llRXExbUFEVTBxV2E5djI0R3JIeEVWZjFVY19Ma29LbndkVXdLT1Y2LUZKUmFnTjVqYUJJWVVmTmhvODZrcTh6R0JuZzRRNnNvMlNQb1NzSk91TXgwZ3dHSktucktSOEZqR2hDWkt1ZUQzc0ZpcmpveDJTQk8xVmgtY2g2OUloRGt6a3JBUnN0NU8tWnBsZERDcEJTN3Z0d0p6LVlUU3NNUWJOTnR6eTF5Y2JKeXk3Y01BWUhnRFF2Z0J3Rzg1eUFpMFdUSkVKUUdVLU5tZzlF?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-15T10:01:35+00:00",
-    "score": 7.22,
+    "score": 7.18,
     "duplicates": 1
    },
    {
-    "id": "a8a3de4d28",
-    "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high - KRMG",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0t0WmNHaWtHVjVjZmpYdXlsb0tUdXdaeFFadjZSZ2ZkZVhPVFJOeHJHYTdFY3NzQlRONWRiN2NyU0k0S3N5dDNUc0R2eThsUmZZYWNEVVJoWE9sVmVrRFliWUNYZ0U0ZlhadDRpMUdZZlpGM0k1V1ZGVTNsV1BEQU54YkVaRGMyYmNwSy1oLUZDdzZCcUtHTUo3MGtmZXl2SUREcGtndTNqTVNGNUk2eDVRdmxqX1RjUnZRWXB3cw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-15T14:25:53+00:00",
-    "score": 6.96,
-    "duplicates": 5
-   },
-   {
-    "id": "aa6638946b",
-    "title": "US Stock Markets Today: Dow Jones, S&P 500, Nasdaq futures jump over 1% as investors await wholesale inflation data - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQd3h5R2pIM1JiYl9CVG9LbkhDdlYyTWZoZGNTenU5dUxTSGxGRlVvc3E2OTVqdUswMVZaUnhaTTk4MExIX1VOMDFURElBR2gydUNNa1pJeHF5OXpCbzRJNVlRYzlta0w0VE9ERVNYODJnNm1EVlo4S2tHeDJEaGhWV0Y5QjYxZFZ4Z2p5VTg4NDhINHFYSldQZmtMYVRXX1ZnV0d0aGJWMzRReWNwSkt3eWI0cGw1ZTVrVnZ5MXlXZzk0VnR3T01DOFlOQXA4QnlqQW91N0VwODJvSzJDS1NMVVFKa0U3V2lmZEVfa2lXMUpwVlFLalg4cmlveUlLNkI0RlJDbi1CU0lIU1hHMmfSAZMCQVVfeXFMT0wxT1JOcFdoOWhESndMekFKZFJGWlk3U2t1Ny1qRzhZVjkyX0xMUzBDNjV2TjBhbjM5SzNOMi1FaThmTUVmMDZqRFF0WkRiaVJ3NVFZOXE2YURMTG9NdFJ2UmtYTGItYmEwRHBvamluSXEtbG1RVU1EOWZzZTFUa3lGeFlYbjladnJuNTJnSEkza1k0ZWxjakxleHZEWTdUanh2ZVNJRjFTZm85N2k2Q3poLTJFZEZzazJiaGVIWllhQ3BrUDlqRmxuNlFtQ0ZxRFVNQzRpS0ljVzllcWUxd2k1ODhjQjNZeW1jTEN2T2lFTndWSHhpWTJuQ1RZanRyWnhOTDlaVVN2WDBOSXlWU05QbmM?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-15T11:12:32+00:00",
-    "score": 6.92,
+    "id": "42e3781a70",
+    "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+    "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-15T14:48:00+00:00",
+    "score": 6.98,
     "duplicates": 0
    }
   ],
@@ -3074,8 +3090,8 @@
     "Stock Futures Rise Monday After AI Selloff: Oracle, Nvidia and Inflation Data Ahead - Around Prague [1c1efeddbd]",
     "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now [5383a02a08]",
     "Global markets stay cautious over Fed hike bets, bond yield curve inversion amid US inflation fears - Anadolu Ajansı [002e292b5d]",
-    "US Stock Market Today: S&P 500 Futures Rebound On Key PPI Inflation Test - Simply Wall St [e9cfb6f1e1]",
-    "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [d66f463195]"
+    "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [d66f463195]",
+    "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily [f0a388fde7]"
    ],
    "backend": "none",
    "model": null,
