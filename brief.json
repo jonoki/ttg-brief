@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-15T16:42:57.486258+00:00",
-  "generated_at_local": "Tue 15 Dec 2026 12:42 AST",
+  "generated_at_utc": "2026-12-15T16:58:11.700950+00:00",
+  "generated_at_local": "Tue 15 Dec 2026 12:58 AST",
   "trading_day": "2026-12-15",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -91,7 +91,7 @@
    "time_utc": "2026-12-16T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "20h 47m",
+   "in": "20h 31m",
    "consensus": "-0.1%",
    "prior": "0.6%"
   },
@@ -102,10 +102,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-15",
-   "as_of_utc": "2026-12-15T16:42:57.486258+00:00",
+   "as_of_utc": "2026-12-15T16:58:11.700950+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7032.25,
+   "last_price": 7016.75,
    "levels": [
     {
      "tag": "pwh",
@@ -227,8 +227,8 @@
      "note": "full 18:00→17:00 session"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
      "price": 7025.0,
      "group": "round",
      "note": ""
@@ -270,8 +270,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-15T16:32:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-15T16:48:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 1989643.0,
     "prior_day": "2026-12-14",
@@ -1586,19 +1586,27 @@
      "t": "2026-12-15T16:30:00+00:00",
      "o": 7030.0,
      "h": 7037.0,
-     "l": 7029.75,
-     "c": 7032.25,
-     "v": 10098.0
+     "l": 7010.75,
+     "c": 7018.5,
+     "v": 70864.0
+    },
+    {
+     "t": "2026-12-15T16:45:00+00:00",
+     "o": 7018.75,
+     "h": 7021.0,
+     "l": 7012.5,
+     "c": 7016.75,
+     "v": 9037.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-15",
-   "as_of_utc": "2026-12-15T16:42:57.486258+00:00",
+   "as_of_utc": "2026-12-15T16:58:11.700950+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26357.0,
+   "last_price": 26303.25,
    "levels": [
     {
      "tag": "pwh",
@@ -1692,8 +1700,8 @@
      "note": "2026-12-14"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
      "price": 26350.0,
      "group": "round",
      "note": ""
@@ -1763,8 +1771,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-15T16:32:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-15T16:48:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 455881.0,
     "prior_day": "2026-12-14",
@@ -3079,9 +3087,17 @@
      "t": "2026-12-15T16:30:00+00:00",
      "o": 26349.5,
      "h": 26377.0,
-     "l": 26347.5,
-     "c": 26357.0,
-     "v": 2427.0
+     "l": 26268.5,
+     "c": 26308.5,
+     "v": 20091.0
+    },
+    {
+     "t": "2026-12-15T16:45:00+00:00",
+     "o": 26308.5,
+     "h": 26323.5,
+     "l": 26280.75,
+     "c": 26303.25,
+     "v": 3344.0
     }
    ]
   }
@@ -3089,22 +3105,13 @@
  "news": {
   "headlines": [
    {
-    "id": "4ad89feb54",
-    "title": "U.S. Outlook: Fed Tightening to Slow Both GDP and Inflation, Canada moving past the tariff shock - Continuum Economics",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSUphbVd1amRpOEQ4ekxLamc5WDBsZzZKd19kcGp4UGNEOUhiUy1WenF0dzQ5V3puOEJCZlpaRDZhdm1xNnNWUkV3OGNxVHNFeXp5cUY3T2lPeGpOaERDZVpQNnVFa1pOdTZoSzhFUU1yZktYa2Z0azlIcmhFdDRmUlZEUWVnWm1iSkNDUjZHWVp6aG43RjBsQjN5eUlnWFFIdXB3MjUwZnFaRHpSeUhhTVNrTGVmbUZHbDFvVWotZWs2alk4a0FCR3EzaE1fdjg?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-15T16:10:00+00:00",
-    "score": 10.91,
+    "id": "92d22f311b",
+    "title": "Nasdaq Futures Rally on Oracle Boost; U.S. PPI Data and Fed Speak in Focus - Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcC1mLXNWMU9tWEhkY0dMbU9hUmcyODNWTWpCU3AwR0UwN0xNTGpVTkdqZ2VZZS1zRUh5NnhZd2oybXRsdnRVc2k0dUE2NlFwZVBIOGNUcENhVmMxaXhjNWg2V3E3ZVM2X0E1QjZRMTFud3NIcDJzWG9kZjN4bnVsYXhCX3FXRTJheWxwTmlxS3dfUExRdVNYMnJkZU1EdDgzM3FUZkRSYzlOV3hPT3B3YjJBeV9lUWVTUi1yMURFOEdLS2IwUFE?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-15T11:32:03+00:00",
+    "score": 8.59,
     "duplicates": 0
-   },
-   {
-    "id": "5383a02a08",
-    "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
-    "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-15T13:43:57+00:00",
-    "score": 8.5,
-    "duplicates": 1
    },
    {
     "id": "f0a388fde7",
@@ -3116,30 +3123,21 @@
     "duplicates": 1
    },
    {
-    "id": "346e0ef696",
-    "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1RvdHJlREE1Y1docHQ2SEJyMzJDVjJfLTZpSjEzdG9PQ2hJdHQxaFNSdUhlLW1lSF9ZSkg5WktkWVUtRF9RT2xJN2VENThPYnNPRzRoTDJ1UEdiREExRXhyUGRnck9KT3lFYkNEQ05wX3A4S01Ga0JpZEZoamgtUUFMUzNDT2RsajU2SzNCVHp6UQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-15T13:08:52+00:00",
-    "score": 7.91,
-    "duplicates": 2
-   },
-   {
-    "id": "91d2ff1c84",
-    "title": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
-    "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+    "id": "5383a02a08",
+    "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+    "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
     "source": "cnbc_markets",
-    "published_utc": "2026-12-15T14:30:21+00:00",
-    "score": 7.63,
-    "duplicates": 1
+    "published_utc": "2026-12-15T13:43:57+00:00",
+    "score": 7.96,
+    "duplicates": 0
    },
    {
-    "id": "742a376113",
-    "title": "Inflation to ease, Boston Fed chief says after Maine business check-ins - Mainebiz",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjJMSms5N1U2dGFUNGhscVNlbWl0dWU4X2hjcFprWkFrWHZLZWdtRWdidmpNRDR2bk1USUN1dks4YWNBRFliNll6V3Q1WUkybEk4S1VITjNTTHdMbDlIX1Qwaml3SHBIUTdGaG9HQkR2MHRLTVFMQ3BoeDdYODdQT21xbXQwbVNOT0VtTzJEaW8zckpmdVp2M0hiTjdxaVhiZmc?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-15T13:38:14+00:00",
-    "score": 7.49,
+    "id": "e9cfb6f1e1",
+    "title": "US Stock Market Today: S&P 500 Futures Rebound On Key PPI Inflation Test - Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTVhLQmpBcGpEVk5CMXJSUHBrQ2xVdGxucWxHVzd5V2ZNZzRCYWkwUEM0NndzVEtJNmZPZ1ZXbWxtNWx3bjE5TUZTZFY5TjlSMUFyUE02cWE4ZTEydGFObjNiNmNEdktTWUZTeGZ3SkZXcVFDN0lGRmFNYzRnOVFRS3FsT1dkZlhEZVZkN2dRTFAxLXVoWjllOVd0VnBsR3UwRlQ1QU5XemV0ZlZKOFpsZFduajZWQjZqaFRoOEszM19MckNFREJnMlFxVGpVbWx3bjdaWlNRSjVqb2cxSlHSAeMBQVVfeXFMTllYMDBQVHQ0RmttVTYwNVk1eGhVRHgzNERDQ3FucjZWcGpMdi14bWpDTUZud3lLWUw4SnFJQ3pwOWhzWjJMSDBaMVJfVm9pNHhxOTJJOVVxZjRvNXRVNXZoRGd5TzVuYWU4WjljdmlZZlczeno5a1laTzBxVDBnVnZScGgyZEkzVC1sVF9wbF9xOEVZNGVXVjhKSm05U1BYUkRfMDRuUlpoeExqdF9sNkZ5UUVsQ0tVVjNTTjkwR0cxV09xVHVvNzM1REtUS3FhOE1UaVo0VGJ1eVl6MkxhOEZEWWM?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-15T13:10:35+00:00",
+    "score": 7.37,
     "duplicates": 1
    },
    {
@@ -3148,34 +3146,25 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-15T10:02:15+00:00",
-    "score": 7.39,
+    "score": 7.34,
     "duplicates": 0
    },
    {
-    "id": "92d22f311b",
-    "title": "Nasdaq Futures Climb as Oracle Provides a Boost; U.S. PPI Data and Fed Speak in Focus - Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcC1mLXNWMU9tWEhkY0dMbU9hUmcyODNWTWpCU3AwR0UwN0xNTGpVTkdqZ2VZZS1zRUh5NnhZd2oybXRsdnRVc2k0dUE2NlFwZVBIOGNUcENhVmMxaXhjNWg2V3E3ZVM2X0E1QjZRMTFud3NIcDJzWG9kZjN4bnVsYXhCX3FXRTJheWxwTmlxS3dfUExRdVNYMnJkZU1EdDgzM3FUZkRSYzlOV3hPT3B3YjJBeV9lUWVTUi1yMURFOEdLS2IwUFE?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-15T11:32:03+00:00",
-    "score": 7.14,
+    "id": "91d2ff1c84",
+    "title": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
+    "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-15T14:30:21+00:00",
+    "score": 7.09,
     "duplicates": 0
    },
    {
-    "id": "4fc3a18435",
-    "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-15T14:34:50+00:00",
-    "score": 7.14,
-    "duplicates": 0
-   },
-   {
-    "id": "3409e4feba",
-    "title": "Gold pares gains as inflation fears keep Fed hike bets alive - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-15T14:29:39+00:00",
-    "score": 7.13,
+    "id": "742a376113",
+    "title": "Inflation to ease, Boston Fed chief says after Maine business check-ins - Mainebiz",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjJMSms5N1U2dGFUNGhscVNlbWl0dWU4X2hjcFprWkFrWHZLZWdtRWdidmpNRDR2bk1USUN1dks4YWNBRFliNll6V3Q1WUkybEk4S1VITjNTTHdMbDlIX1Qwaml3SHBIUTdGaG9HQkR2MHRLTVFMQ3BoeDdYODdQT21xbXQwbVNOT0VtTzJEaW8zckpmdVp2M0hiTjdxaVhiZmc?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-15T13:38:14+00:00",
+    "score": 6.94,
     "duplicates": 0
    },
    {
@@ -3184,26 +3173,53 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkhucHZDcF9ZSkRUS3lkZ0ZvS2kwRXF2LTdNV04tZGRfcWtjdVVNeEVnb0hWMkxCcDhOYVA5OTZrU0E3RUg3Y0ZkdFJ4MzRhM1VIWXVpQW5KR2RqM3gza0pmY1FBeTRvN0Rwc3NJbjM4Q1pSTFMxV2dObEdlTkZtUnUyUHFnTU9YdzJzTmliRmQ1RV9OTlhvRmg1aGJzZXhPbTRWbFF3UFRKam9tMVd1SHAtLU1yWWtCYkpLMERsNDlQeENVX3VFS0x2ZzFRMzMyVDVv?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-15T13:11:40+00:00",
-    "score": 6.91,
+    "score": 6.87,
     "duplicates": 0
    },
    {
-    "id": "69154046ba",
-    "title": "High Core Inflation Driven Solely By Energy And Tariffs - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeUJwakRtNnNIMGxqZ21PQVZwdGFuVF9EVVdyemNfUUE5Y3Z6N3NlQW9MZGRKOFJ0YjBCZmd0VnFVbHN4aklXMGdXcTdkTUtDekVTRm43TjdobUZTVGNlbXNGWlIzX3NfeFZyelBmYnpVRXV0YUltX3dybk9UV2FLODBmMGpFMEpYRU9nNW5ZeUxJQW9nRC1v?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-15T14:45:00+00:00",
-    "score": 6.67,
+    "id": "8076f08e32",
+    "title": "U.S. stock futures rise as Oracle earnings calm AI spending fears - Quartz",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11Tlh6eUtpaGpya08tUHNnaTZvSDZpdHBPX0p4MWlJSUZKaFp0QmpyRE5XVWNKc2J4UUF4UEowRHVEbzBGZnVjWGJwSU9ITU5UVXNSZzY3anozd05fLXVUUHRlN0d2X05CVVdOYkFYSzFlM1JybGpFQkc3NEg?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-15T13:39:57+00:00",
+    "score": 6.45,
+    "duplicates": 0
+   },
+   {
+    "id": "5564d38df7",
+    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Mulls Sending American Crude to China for Refinement — ORCL, NET, HEI in Focus - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQOXBFZEJMZnJTVFdyWVVySzJQVm5Sa25Sb283T3RPMGpuRDFFY1ZQMHZ2SVdtZXV1VmxNaW5odHFCcGdMREQ4UVRJRzlxTTJtQjUxRU9OSk9BQkVGTTNKUlVVSlFxMTdONmNoYm5lb0UyR0FWUDR4SmFMeEJFc0VWcUdCVm51dUVkS09ZR1NsT1RYN3REU2hFSXBIdGRJM1NrcWtYNm52aWFDZFBySWpRX2RVa1hmM2tPblRwVHl2cFVpZ2duZnFLZngwSTh5NjhWWjZkazhKUV9mZGJfbDlnYUFFUWJiSllyNkZvdUVVVUZ0dUN5cUotVnNpbjZDQ00tU1I5YU5RTXFvZlFjZTVBMUpGRzZKQU55WnM0dA?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-15T10:01:35+00:00",
+    "score": 6.34,
+    "duplicates": 0
+   },
+   {
+    "id": "8f670f232d",
+    "title": "Oracle Beat Lifts US Stock Futures, but Fears of Further Fed Rate Hikes Persist - bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4WTVueE0xSW5mOTdqdTNVNVVQUjZtVkJOTVhwazJYWE9WWUhhOExhVm9ROGhUeEYydk5rZEt4VWlIY05hYUZ4ZnpjSHhCek1HMVJpNA?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-15T00:08:44+00:00",
+    "score": 6.0,
+    "duplicates": 0
+   },
+   {
+    "id": "f811fe5cf4",
+    "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed. - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1pPcnBiRE9KM3VheG1KQ3Y4Z0NBRmtiTlBSckloVmYxR08xTktuSzJ0Yno3YkNVbUpUZEptbDJNYTVUSFEzMUttcDlxN05ScTFVekZkYWxyUno2b3FnRVptSE90S25NUDdFaUVpV2FkcmtaeTd3aHRDaVNqVXdMVmdYZEhXZ19zZHlMMURBbnpYQ1d3Q29V?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-15T10:50:00+00:00",
+    "score": 5.98,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "U.S. Outlook: Fed Tightening to Slow Both GDP and Inflation, Canada moving past the tariff shock - Continuum Economics [4ad89feb54]",
-    "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now [5383a02a08]",
+    "Nasdaq Futures Rally on Oracle Boost; U.S. PPI Data and Fed Speak in Focus - Barchart.com [92d22f311b]",
     "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily [f0a388fde7]",
-    "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance [346e0ef696]",
-    "10-year Treasury yield ticks higher after November core producer prices were higher than expected [91d2ff1c84]"
+    "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now [5383a02a08]",
+    "US Stock Market Today: S&P 500 Futures Rebound On Key PPI Inflation Test - Simply Wall St [e9cfb6f1e1]",
+    "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [d66f463195]"
    ],
    "backend": "none",
    "model": null,
