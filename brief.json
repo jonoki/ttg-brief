@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-15T13:26:50.922295+00:00",
-  "generated_at_local": "Tue 15 Dec 2026 09:26 AST",
+  "generated_at_utc": "2026-12-15T13:30:51.108665+00:00",
+  "generated_at_local": "Tue 15 Dec 2026 09:30 AST",
   "trading_day": "2026-12-15",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "overnight",
+  "run": "post-data",
   "variant": "public"
  },
  "calendar": {
@@ -22,8 +22,8 @@
      "what": "Producer prices excluding food and energy.",
      "why": "Pipeline inflation; feeds into PCE forecasts, so a hot core PPI hardens the inflation narrative."
     },
-    "actual": null,
-    "note": null,
+    "actual": "0.4%",
+    "note": "actual via BLS API",
     "consensus": "0.2%",
     "prior": "0.3%",
     "source": "",
@@ -40,8 +40,8 @@
      "what": "Prices received by producers — inflation upstream of consumers (08:30 ET).",
      "why": "Second-tier inflation print; matters most the day before CPI or when it surprises by a lot."
     },
-    "actual": null,
-    "note": null,
+    "actual": "-0.1%",
+    "note": "actual via BLS API",
     "consensus": "-0.1%",
     "prior": "0.3%",
     "source": "",
@@ -86,14 +86,14 @@
    }
   ],
   "next_event": {
-   "name": "Core PPI m/m",
+   "name": "Core Retail Sales m/m",
    "impact": "high",
-   "time_utc": "2026-12-15T13:30:00+00:00",
+   "time_utc": "2026-12-16T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "3 min",
-   "consensus": "0.2%",
-   "prior": "0.3%"
+   "in": "23h 59m",
+   "consensus": "-0.1%",
+   "prior": "0.6%"
   },
   "sources": [],
   "warnings": []
@@ -2967,7 +2967,16 @@
  },
  "flags": [],
  "earnings": {
-  "reported": [],
+  "reported": [
+   {
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "timing": "unknown",
+    "date": "2026-12-14",
+    "reported_at": "12/14/2026",
+    "reported": true
+   }
+  ],
   "today": [
    {
     "symbol": "BHP",
