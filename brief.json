@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-16T14:10:32.048817+00:00",
-  "generated_at_local": "Wed 16 Dec 2026 10:10 AST",
+  "generated_at_utc": "2026-12-16T14:25:47.548636+00:00",
+  "generated_at_local": "Wed 16 Dec 2026 10:25 AST",
   "trading_day": "2026-12-16",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-17T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "23h 19m",
+   "in": "23h 04m",
    "consensus": "12.3",
    "prior": "6.3"
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-16",
-   "as_of_utc": "2026-12-16T14:10:32.048817+00:00",
+   "as_of_utc": "2026-12-16T14:25:47.548636+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7003.75,
+   "last_price": 7002.75,
    "levels": [
     {
      "tag": "pwh",
@@ -157,7 +157,7 @@
      "label": "Overnight high",
      "price": 7017.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 891 bars"
+     "note": "since 18:00 ET, 906 bars"
     },
     {
      "tag": "poc",
@@ -190,7 +190,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 6986.61,
+     "price": 6987.12,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -231,14 +231,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-16T14:00:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-16T14:15:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 1888674.0,
     "prior_day": "2026-12-15",
     "prior_day_rth_range": 137.0,
     "overnight_range": 95.5,
-    "gap_vs_prior_close": 45.5,
+    "gap_vs_prior_close": 44.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 139.38,
     "atr_days": 14,
@@ -1475,8 +1475,16 @@
      "t": "2026-12-16T14:00:00+00:00",
      "o": 7004.5,
      "h": 7004.5,
-     "l": 7002.25,
-     "c": 7003.75,
+     "l": 6995.75,
+     "c": 6998.25,
+     "v": 13939.0
+    },
+    {
+     "t": "2026-12-16T14:15:00+00:00",
+     "o": 6998.75,
+     "h": 7003.5,
+     "l": 6998.25,
+     "c": 7002.75,
      "v": 0.0
     }
    ]
@@ -1484,10 +1492,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-16",
-   "as_of_utc": "2026-12-16T14:10:32.048817+00:00",
+   "as_of_utc": "2026-12-16T14:25:47.548636+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26391.75,
+   "last_price": 26416.0,
    "levels": [
     {
      "tag": "pwh",
@@ -1525,6 +1533,13 @@
      "note": "2026-12-15"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 26500.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "pdo",
      "label": "Prior-day RTH open",
      "price": 26463.75,
@@ -1532,15 +1547,22 @@
      "note": "2026-12-15"
     },
     {
-     "tag": "onh",
-     "label": "Overnight high",
-     "price": 26402.5,
-     "group": "overnight",
-     "note": "since 18:00 ET, 891 bars"
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 26450.0,
+     "group": "round",
+     "note": ""
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
+     "tag": "onh",
+     "label": "Overnight high",
+     "price": 26424.25,
+     "group": "overnight",
+     "note": "since 18:00 ET, 906 bars"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
      "price": 26400.0,
      "group": "round",
      "note": ""
@@ -1551,20 +1573,6 @@
      "price": 26373.0,
      "group": "profile",
      "note": "70 % value area"
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 26350.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 26300.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "poc",
@@ -1583,7 +1591,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26169.82,
+     "price": 26175.43,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1631,14 +1639,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-16T14:00:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-16T14:15:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 566921.0,
     "prior_day": "2026-12-15",
     "prior_day_rth_range": 543.0,
-    "overnight_range": 591.0,
-    "gap_vs_prior_close": 388.25,
+    "overnight_range": 612.75,
+    "gap_vs_prior_close": 412.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 757.77,
     "atr_days": 14,
@@ -2873,10 +2881,18 @@
     },
     {
      "t": "2026-12-16T14:00:00+00:00",
-     "o": 26392.75,
-     "h": 26396.5,
-     "l": 26383.25,
-     "c": 26391.75,
+     "o": 26392.0,
+     "h": 26400.0,
+     "l": 26360.0,
+     "c": 26380.75,
+     "v": 4432.0
+    },
+    {
+     "t": "2026-12-16T14:15:00+00:00",
+     "o": 26380.25,
+     "h": 26424.25,
+     "l": 26379.25,
+     "c": 26416.0,
      "v": 0.0
     }
    ]
@@ -2890,16 +2906,16 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sSGxCTEVKaTVYYnk4YnFIc2w1VjBPaFliOXJjbDk0ODZTbUk4VlZXUkZRdE1RM1BnaTVCUWFUN0R3ZnlYWmlDdEZITUg5QmdsX3lmUzJsTFJZQ1JDMm56WkRBbk9fc3doRThQVFlRNkoyLW5nQ1E?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T13:35:00+00:00",
-    "score": 9.9,
+    "score": 9.86,
     "duplicates": 0
    },
    {
-    "id": "d6cb2ee053",
-    "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - Ottumwa Courier",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZHJyY3p5SGFNamh2VGFEUVJHUTJnUDhtMEpBWmY1cjk0cFdOWTg2X0R0NE51Nl9IOXRfOWhSTEVlNkg2T3lNNHhJYTZzWDBhMUY4QTVWOE1wWjEzSkptZDUtU0VpZDZNeEFIVFExU0V6TW9LM1RmTVl2ejQtNExyNVBuNjZxWFV2QmFfZTZYZ094VVFHWVktOUlyY0ZSNG1pZW1UZVBOZ0FpVzlYVURXWkVnejlWWXJlWVZuS29oMTRCR2FBVzVCOEFlVVVVd3lLNldSSUgzd0V1enljRzdoUTZwYVd0MWd1azZxUjU2NFRvQk81NExxNWRzVHV5QQ?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-16T12:15:57+00:00",
-    "score": 9.18,
+    "id": "c6db86ba4f",
+    "title": "Fed's Bowman says closely watching inflation for clues for next rate move - Bradenton Herald",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kMHlwS1cyTGlqRTBzOUJLYldwODAyZjdCMWV5X3VhdU0zVlhoOS1pT2Z4VzQyUGRmdllYQTNJRXNqOVhrS294Wm5uREdjdXllV2cyblUxRG5iMUpRMnhTNmMyQkVHbkJzbEdaZkhVOGotV1dMc2h4NFpoUWVUNjQ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-16T14:15:10+00:00",
+    "score": 9.47,
     "duplicates": 4
    },
    {
@@ -2908,7 +2924,7 @@
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjlIVWRKdXBSdV8tbVhteUJaaHQ5M0Y2cUxnMFMwVURMWHdWLUVteFJOOVk2NjNBTDZQNDEwelVvQkhiaEkxMEZFTE5yUWhtd0ZWcVoxNGpBMjZjUVlBMkk5bE50TTV6U0VRb0FtS2lCMUYwLUZZTW1ndDN3NkI3VW5JbV9lZVVEbk1jRnBNMndqS3lsZl9LQy1KcVJkb0xtdkNKLUdOZnJla1hLWk9NSzA4aUhBLWM?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-16T08:00:22+00:00",
-    "score": 8.97,
+    "score": 8.93,
     "duplicates": 0
    },
    {
@@ -2917,8 +2933,17 @@
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVUhreGQ3bHZ5MGJMM3dNdDUwWE95bGZOQURNZUhnXzhDS1FtTVgwRi1ING9WSXh5Wng0U2RRTDh4WV8yX2w4MEZ3enkzd1pmZ05JTWlxUC1QblBXZEJ1RE5wNGo2akdScWtua29vZTBVbmtEWVV6cVVKbk1nOWsxVnNLb2tXZy10RDZKQTRRcVBUcXBXRXh2LWVNVWNHMEJFcE5aZzJnaTNhVzVmZmVBcWcxUk5xQ21kUDlTZ01tTWd2UlRpbzJqbkxaVmxDZUU?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T12:36:47+00:00",
-    "score": 8.74,
+    "score": 8.7,
     "duplicates": 0
+   },
+   {
+    "id": "d6cb2ee053",
+    "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - Ottumwa Courier",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZHJyY3p5SGFNamh2VGFEUVJHUTJnUDhtMEpBWmY1cjk0cFdOWTg2X0R0NE51Nl9IOXRfOWhSTEVlNkg2T3lNNHhJYTZzWDBhMUY4QTVWOE1wWjEzSkptZDUtU0VpZDZNeEFIVFExU0V6TW9LM1RmTVl2ejQtNExyNVBuNjZxWFV2QmFfZTZYZ094VVFHWVktOUlyY0ZSNG1pZW1UZVBOZ0FpVzlYVURXWkVnejlWWXJlWVZuS29oMTRCR2FBVzVCOEFlVVVVd3lLNldSSUgzd0V1enljRzdoUTZwYVd0MWd1azZxUjU2NFRvQk81NExxNWRzVHV5QQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-16T12:15:57+00:00",
+    "score": 8.64,
+    "duplicates": 3
    },
    {
     "id": "f16c0d08ae",
@@ -2926,7 +2951,7 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTY3emtxamRPMUg3cV91ZlZWOFppSS0xWTU5dkZGQ0dMaTRkTHkybFptTU5QeHduNjBOWFZ4S1BPMGVwYnF4ajdmQlYwcnFPUmpTdEhWRjYyR285WGNfU2tZX3JnTXl0S1kyYmNCRk9ieEdhU1d1dkZWbVRpaEJJaWJCYU0wYWhkbzlBdGtSdlNoZklGRWNiXzdwdw?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-16T12:38:37+00:00",
-    "score": 8.24,
+    "score": 8.2,
     "duplicates": 2
    },
    {
@@ -2935,7 +2960,7 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeG1jeW1tQUMwOFdOX3lQX1d1TWpCSWgwNDVHV1RSd2t2NmRtM0tscE9KWWRRVlU4YnZkalpOTmdDV1FKU0trVEFRS29SMTZQSnRVTU5RRkRsVnZhc0dTSklLMklVZVM5ZXNvVGdNTEtUeWN5dTFUQWRqalRBMVdYS2JRZlhMZjIwNVpFSThIdkVjOUt1VmotdHdMVVh2TWFFSlBDeW9yV2YzZlYyQzh4THJSbVNNWkVvbTcyYW5IVTUtejl3QzhDaVF2bkRRUnliS2o5akpPSHFqblg5?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T11:01:24+00:00",
-    "score": 7.97,
+    "score": 7.93,
     "duplicates": 1
    },
    {
@@ -2944,7 +2969,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZTQ3UWRhUXZjaUlQejZvWXJxV2FmLVJPbG5Pc0FuZ1ZGbWJ6NjB4MjRKWDFSRDh5blpTb09odDFoNzl0VF81WVZkM2dDd29yZlBBTC1TY3pEeWMwTjQ3dzE0MThLZnVYTXRkbHlhTmdJLVRLRnc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T13:35:00+00:00",
-    "score": 7.9,
+    "score": 7.86,
     "duplicates": 0
    },
    {
@@ -2953,7 +2978,7 @@
     "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-16T10:12:03+00:00",
-    "score": 7.84,
+    "score": 7.8,
     "duplicates": 0
    },
    {
@@ -2962,7 +2987,7 @@
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREh2WDNEbkQ2U09qM0JwUlVfRm9YZ3ZVbk1MT3JiZnYtcHUxR3dkLW9iQ0tfVkNabi01MjJ5TzdtTWoyUmliMGE1bU5LTkR5ZzF4NWViVXNlTmVCbWVrYlQ0dEZtbU96d2dpOFo2c1VzUmFIVHFwUWd0ZG0wR0hiSVNwbWhaVnM2RzBjaERTdURjUQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T13:12:47+00:00",
-    "score": 7.84,
+    "score": 7.8,
     "duplicates": 0
    },
    {
@@ -2971,7 +2996,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTUzQVhKWVdSYmZwYkdGMG9MOTY0MjlCR2JDZEltZEloVjhyeF80YzUyR1lQVVkyUDJNVEl6ZVV2SGxOQ3U5Z0JNcmxzYlRhT0hkeTFabjUySnBqWEo3TURnang1bHB4b01SX0c2UEdFMkpHRXI5MVJEUW83b1pDdjBlR3Z0ODJlNllnYVhaNUhyOVVxT0xmWnVaOXBiLUlQNmwxVXZhcDVnOHFHWnF5aUxXN0RjZw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-16T12:51:42+00:00",
-    "score": 7.78,
+    "score": 7.74,
     "duplicates": 1
    },
    {
@@ -2982,24 +3007,15 @@
     "published_utc": "2026-12-15T20:34:26+00:00",
     "score": 7.5,
     "duplicates": 0
-   },
-   {
-    "id": "b063778fd2",
-    "title": "S&P 500 Futures Rebound Ahead of Retail Sales Report - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcWpYdlMxWXluS3dFaXRNeC1tR2k4VVVUN0M3NGN5UHRnd3YwQ2lLNzJMTlNlZ25wUUJsZmNuTnptVlVZNXplc184MWxZTzltUG5LWnE2bVNfN3F3QVZoMUhlcU02VUkwSVBZVk5FQkVIdWRNUXJZZVZ1TERxaHRaemlnNFBxTGg2RVVNUFE4bm15X0lEY0NBVTlMcWswT0pzMTRDRw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-16T13:23:41+00:00",
-    "score": 7.37,
-    "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
     "Nasdaq Futures Climb 1% as Chip Stocks Rally Ahead of Retail Sales, PMI Data - BigGo Finance [e4bb56a034]",
-    "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - Ottumwa Courier [d6cb2ee053]",
+    "Fed's Bowman says closely watching inflation for clues for next rate move - Bradenton Herald [c6db86ba4f]",
     "Stock Market Sleigh Ride: Inflation, Fed Uncertainty, and AI Volatility Close Out 2026 - Advisor Perspectives [dcc5aad348]",
     "Stock Futures Rise Following Broad Market Selloff; Traders Await Retail Sales Data - marketscreener.com [11e54962d4]",
-    "Fed survey shows CFOs expect higher inflation in 2027 - Reuters [f16c0d08ae]"
+    "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - Ottumwa Courier [d6cb2ee053]"
    ],
    "backend": "none",
    "model": null,
