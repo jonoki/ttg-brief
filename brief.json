@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-16T12:26:00.725138+00:00",
-  "generated_at_local": "Wed 16 Dec 2026 08:26 AST",
+  "generated_at_utc": "2026-12-16T12:41:14.516336+00:00",
+  "generated_at_local": "Wed 16 Dec 2026 08:41 AST",
   "trading_day": "2026-12-16",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-16T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "1h 03m",
+   "in": "48 min",
    "consensus": "-0.1%",
    "prior": "0.6%"
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-16",
-   "as_of_utc": "2026-12-16T12:26:00.725138+00:00",
+   "as_of_utc": "2026-12-16T12:41:14.516336+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 6997.75,
+   "last_price": 7001.0,
    "levels": [
     {
      "tag": "pwh",
@@ -132,6 +132,13 @@
      "note": "2026-12-15"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 50 above",
+     "price": 7050.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "vah",
      "label": "Prior-day VAH",
      "price": 7040.25,
@@ -139,11 +146,18 @@
      "note": "70 % value area"
     },
     {
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
+     "price": 7025.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 7017.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 786 bars"
+     "note": "since 18:00 ET, 802 bars"
     },
     {
      "tag": "poc",
@@ -153,8 +167,8 @@
      "note": "2026-12-15 RTH, bin 0.25"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 50 above",
+     "tag": "rn_major_dn",
+     "label": "Round 50 below",
      "price": 7000.0,
      "group": "round",
      "note": ""
@@ -176,16 +190,9 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 6982.85,
+     "price": 6983.35,
      "group": "overnight",
      "note": "typical-price VWAP"
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
-     "price": 6975.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "pdc",
@@ -200,13 +207,6 @@
      "price": 6957.5,
      "group": "prior_day",
      "note": "2026-12-15"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 50 below",
-     "price": 6950.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onl",
@@ -231,14 +231,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-16T12:15:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-16T12:31:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 1888674.0,
     "prior_day": "2026-12-15",
     "prior_day_rth_range": 137.0,
     "overnight_range": 95.5,
-    "gap_vs_prior_close": 39.5,
+    "gap_vs_prior_close": 42.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 139.38,
     "atr_days": 14,
@@ -1418,20 +1418,28 @@
     {
      "t": "2026-12-16T12:15:00+00:00",
      "o": 7000.75,
-     "h": 7001.0,
-     "l": 6997.5,
-     "c": 6997.75,
-     "v": 463.0
+     "h": 7003.0,
+     "l": 6991.25,
+     "c": 7000.75,
+     "v": 8413.0
+    },
+    {
+     "t": "2026-12-16T12:30:00+00:00",
+     "o": 7000.5,
+     "h": 7006.25,
+     "l": 6999.5,
+     "c": 7001.0,
+     "v": 960.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-16",
-   "as_of_utc": "2026-12-16T12:26:00.725138+00:00",
+   "as_of_utc": "2026-12-16T12:41:14.516336+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26302.5,
+   "last_price": 26330.75,
    "levels": [
     {
      "tag": "pwh",
@@ -1494,7 +1502,7 @@
      "label": "Overnight high",
      "price": 26363.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 787 bars"
+     "note": "since 18:00 ET, 802 bars"
     },
     {
      "tag": "rn_minor_up",
@@ -1527,7 +1535,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26134.57,
+     "price": 26138.14,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1575,14 +1583,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-16T12:16:00+00:00",
-    "last_bar_age_min": 10.0,
+    "last_bar_utc": "2026-12-16T12:31:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 566921.0,
     "prior_day": "2026-12-15",
     "prior_day_rth_range": 543.0,
     "overnight_range": 551.5,
-    "gap_vs_prior_close": 299.0,
+    "gap_vs_prior_close": 327.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 757.77,
     "atr_days": 14,
@@ -2762,10 +2770,18 @@
     {
      "t": "2026-12-16T12:15:00+00:00",
      "o": 26324.75,
-     "h": 26326.75,
-     "l": 26302.25,
-     "c": 26302.5,
-     "v": 153.0
+     "h": 26331.5,
+     "l": 26270.0,
+     "c": 26318.75,
+     "v": 2844.0
+    },
+    {
+     "t": "2026-12-16T12:30:00+00:00",
+     "o": 26324.5,
+     "h": 26356.75,
+     "l": 26314.25,
+     "c": 26330.75,
+     "v": 154.0
     }
    ]
   }
@@ -2773,22 +2789,13 @@
  "news": {
   "headlines": [
    {
-    "id": "008ea5ab14",
-    "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOE5wZ1pfZ0FXQlVVNnlwa3N6QVFha19KZndiUXVUUThmMjdpc0xQTEpURGhGV2RDamI1UXZIWHgzYV9NUjU3Uno3OTBUSzdVQVBscnJ0QklvTzJvXzhNbDJEN3VMaXlobVRLdWZVeTNEaFZ3YWZMd2JRUG5oXzdwc3pHNG00VHlHYktLT2UzbWRJUXRrZEtvR195bExJMnY5LVA1RmhJS2RkQ3B0dVNSd0Fwcmg2bEFUNlJWQW9CZzhTRmdzbmxLblhRSi1iNzJKNE8tY0NYYlltMVdLWDJhYlcwSE9DSGk0STI3UDVMZ1p3RnlwaEN1cFNDbTBhX1lNeXBheVFmOTB5bFJBYnfSAZMCQVVfeXFMTzhUQTZaZzA2TTBCcnpsYkxxVlptbEhuNjFSbEcxb3lsVllyLUxrRlRLaTh6X1p5amVOclE0RU13THJ6QW0xZ09oR0ItczFmOGJMOHpwSzFXYlVUUElidXNNSlVoVnJuNWJ5Unlua0Q0bTBxcWRwSEVlUUhaR21RQm1pWk1ZQ2hwNktVQ3lYMU5nSk5VdXczMF9CN0JqZzZoWEcxM3c3eFJfYVhuZnFudnRhcWVqVE5rTVpnaTYybWh5YndfZVVtTUp1bXkwN1hwbUlwNWJrUGRnQmx5V1R6WVg4SVFtcnBVYWpuTWxQN3dwQjRLYmg2dFVXZGUtQnBOQnNjblF6T0w0Q043cUdhSnpLQkE?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-16T12:19:23+00:00",
-    "score": 11.98,
-    "duplicates": 0
-   },
-   {
-    "id": "b1901521db",
-    "title": "Nasdaq Futures Rally as AI Stocks Rebound; U.S. Retail Sales Data on Deck - Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcHl4TkdKS1V1V2hxczJ5LTlVWGZVX2dILVFPWTZXZ2ZlTkM1WXUzeXc0U0lKR2ExLWxjMXlicWdSMTdUbUpuLTA4WWxEWFVmbmtmVkxzSi16OE1NNmprQXZBb0pERy05dk5FWjVac003NHhEN1dLQm5WcjlMZUZpLUZtTjBtV0FhSjk3NzRuNVRPdlJkZHAyQzlacUp0azhzSkc5dlQ1S3lMaTdoQ3VhVkJMbjVuUQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-16T11:38:43+00:00",
-    "score": 9.87,
-    "duplicates": 0
+    "id": "d1237f7169",
+    "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - 95.5 WSB",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNDJxWmEwR0ZuZXNIUmpqQUtHSlZhMWZpM25IN3pxVWJBa2FtYXROYUFqX3dzb1B3VHdDT3dTMm14VzVwQXhTWnlRQ0ZpNkRXbkNMMVI2emZxR0dTT1Y2aXdrM3pNMTFoNk9iS296M1laNFliSGZScWZrR1FkZmw5ZnpfdDJGZUlMYnl3bF9n0gGiAUFVX3lxTE5Wb0NTdnc3WVRsTy1FMEVLTExWbGRINHJYbVRvVG1fLXh2UEdvZFVMTEprNWxqMFVRNmJqd3ZHNnc5ZUZXNzRJUko5WUVLcXZKNlFBa1ZNNlNfRi1XRkllRE96ZUkxTV8yQTd4VDhpWmRRLWF5d3MwZ0NQcWZ5X21jYXdyVUJ0cWl0SXZQSS1BcXJmV1BkLUhBZ0FrRDRWeHd6UQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-16T12:15:57+00:00",
+    "score": 8.93,
+    "duplicates": 3
    },
    {
     "id": "367cff1ca4",
@@ -2796,35 +2803,8 @@
     "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-16T10:28:00+00:00",
-    "score": 8.67,
+    "score": 8.63,
     "duplicates": 0
-   },
-   {
-    "id": "a7a6553225",
-    "title": "Nasdaq futures jump over 1% amid recovery in AI shares; Anthropic, Meta rise up to 3% - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeG1jeW1tQUMwOFdOX3lQX1d1TWpCSWgwNDVHV1RSd2t2NmRtM0tscE9KWWRRVlU4YnZkalpOTmdDV1FKU0trVEFRS29SMTZQSnRVTU5RRkRsVnZhc0dTSklLMklVZVM5ZXNvVGdNTEtUeWN5dTFUQWRqalRBMVdYS2JRZlhMZjIwNVpFSThIdkVjOUt1VmotdHdMVVh2TWFFSlBDeW9yV2YzZlYyQzh4THJSbVNNWkVvbTcyYW5IVTUtejl3QzhDaVF2bkRRUnliS2o5akpPSHFqblg5?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-16T11:01:24+00:00",
-    "score": 8.26,
-    "duplicates": 1
-   },
-   {
-    "id": "bb82e3cdfc",
-    "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Stocktwits",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZlZmdXZVQUhHMnlOb01ucnhscEpNRHFXekZ3MFJpVXpVbFI5MTE0MnlackdPRkgtaGI5ZWh3cmJ6STdfdm8wSmdVTFg4TzM2ZDV1YmFiY053ZFRzQnkzbVU3MVFSX1JxOWk3WVpRMzNTWDFla3NtLXNESEtodW9LYW9aMlUwOHhGYlIwMVZZdk1IeWhUTTM3am02VXladHMzTWxrclFxN1dKMUhkSklNaGtLSjVqSXhpaHFzdDJrbFROMHEtWm81ZmRtLTdzeUZjbDA0akFzMnRtM2FuLV9Kdzd6VkxDVFBsYXB5VGFBdjFPSEtiUVZfWXE3STA2YmRFeFdTNA?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-16T04:37:00+00:00",
-    "score": 8.2,
-    "duplicates": 0
-   },
-   {
-    "id": "3ab12382c8",
-    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Backs Jensen Huang Amid China Chip Probe — H - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFlYYUIxbzh1RHhWQVdDaEZ3Wk40eXBzY2RBdDYzNGFMN2c5UGtmb1hmbWFXU1pXa0N6SUtxQ3dRbDJ3TnpydmhXS2stbDlweE1vWS14VW1DMEZacG5LdmpUNjNuT2lJak5JMDctOXlWN0tHcXJBUWZ1X09OT3Vwb3ZqcUdFbkRQMFJBVFZwMk9GQ21HbkpKcUx5T3o0ekRmRWVYa09tQ2k5bUhnU2VSNmY3ZUJFaFpBbHdleFB5YkN4ZExPRlBoNGtuaWF4YXFjd3U2RFZEUkJJcFIxcTJVLTJFOTYtazlzMUlVR1lCelRrdUZyQkN3ZUNiMThyb2VpTGV0dWxpbzJOdw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-16T10:00:12+00:00",
-    "score": 7.59,
-    "duplicates": 1
    },
    {
     "id": "40b82ff912",
@@ -2836,20 +2816,11 @@
     "duplicates": 0
    },
    {
-    "id": "dd01d90d8a",
-    "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5",
+    "id": "199faa200b",
+    "title": "Fed survey shows CFOs expect higher inflation in 2027 - StreetInsider",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmM5dHA3OFdJX1lKdUYyRy1xMVRjSEVSSGFMYWs4eTdsOFBBTXJGbDhBQ05jOXY1LUF2UWJvNi12Nk0wa1pWTnI0YkhZdklaOVBweklNenI4WG13RTdKMUJfWTU0VVk5REEwbTRLOGY5eXo3UTk0THhScWlqQVlJNm11MG5iZjRnLUI1YWcyUkNmVFVKNU1pbmo4YjZqRGdyUnNGakl1b2Q?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-15T22:02:00+00:00",
-    "score": 7.5,
-    "duplicates": 0
-   },
-   {
-    "id": "933074c046",
-    "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - WRAL",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVhjZlh1S2xuMkFmNjZMTXR0QW51b2dYUFpETGl6V2J3VU5DZXctSWpXbkZhMTJyQUlaeWRGb0Rxbmo5c25wMjh3MmZaZ05uVDZUUTdnVFlrTWZmMWpNR2x5Qm5xUDR2ZHltTE50aFlzN0ZsSDR0MVRaX0tZdGlpTEp5cXlZNmpsTW1hQllqLUE3Wlpla2xCYjh1Q2tGdFhCbmdBMGhZT2VIUFkycGdtdlBFUVhUbWVGSmNUbTVPaHVGZ3BBMkVGWFNoc0M4QQ?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-16T12:21:25+00:00",
+    "published_utc": "2026-12-16T12:36:04+00:00",
     "score": 7.49,
     "duplicates": 0
    },
@@ -2859,7 +2830,7 @@
     "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-16T09:23:00+00:00",
-    "score": 7.49,
+    "score": 7.45,
     "duplicates": 1
    },
    {
@@ -2868,7 +2839,7 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFFRMmJrLU9zVHNvUHZaaG5yZndBR1hvaXBEYk1KODRDc3pKQWpRX2taU0s5TERKc0ZqTGlTd01Ea1BUU3pKRENBN2pabGF6OUhkWVMxNl9vT2VzWWItTmZTMHNhQXN3Z1VhU1hHejJtekFGTHNvSjg1SDhjSXNRMlZFQVk0TFc1Z0k4U1k5T25uWXhUYmM4elpRWVlRaFoxWXZCeHNkWmtLUDJBaVE?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-16T11:05:01+00:00",
-    "score": 7.28,
+    "score": 7.23,
     "duplicates": 0
    },
    {
@@ -2877,17 +2848,62 @@
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-16T07:34:44+00:00",
-    "score": 7.19,
+    "score": 7.15,
+    "duplicates": 0
+   },
+   {
+    "id": "1ef73ef9e2",
+    "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-16T09:38:58+00:00",
+    "score": 6.99,
+    "duplicates": 0
+   },
+   {
+    "id": "6217a51c3b",
+    "title": "Forget Nvidia: analysts say shares in this S&P 500 chip rival can rise 71% in 2027 - Yahoo Finance UK",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUDN5WWNZcEhfckhaWE9BRlhWaXVVTGFOQWdPTS1pZUhXSXI4VllKUWpzVHFiVjhzNjNuTWF3U0llNkR6V21sWV9SVEE3eEZDcjhGbnJ6NkdiNzAyN05aX0hvdlJQWFlRS2ZINVBCMndvcXhzRU9sZ0hLMF94UDZrSzhXVEUtdFk?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-16T12:18:20+00:00",
+    "score": 6.94,
+    "duplicates": 0
+   },
+   {
+    "id": "ee45367d1c",
+    "title": "Watch Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm1udFRwVjl0eXNMS21oWUMzN2oydmYzMXVId2JzUlNYajB0S2J5X2w2YTlEQ1JDQ3JyTGt0S3Z2TmpoYmVRUzhzS1cxd1RFY0pLdTZHejhZcW9GNFRLTVgyOXlsZHpUWHpqR1pnRk9URnI3S1pOYkxyZmM3TndOLWYzOGVHN2VrXzhYWi0zUXc0Yy1fdjIzeGkyQ0EtSGlieEhxd2dDR0MxRWJCV0E?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-16T08:02:36+00:00",
+    "score": 6.73,
+    "duplicates": 0
+   },
+   {
+    "id": "3b647ad5c4",
+    "title": "Nasdaq futures jump over 1% amid recovery in AI shares; Anthropic, Meta rise up to 3% - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeG1jeW1tQUMwOFdOX3lQX1d1TWpCSWgwNDVHV1RSd2t2NmRtM0tscE9KWWRRVlU4YnZkalpOTmdDV1FKU0trVEFRS29SMTZQSnRVTU5RRkRsVnZhc0dTSklLMklVZVM5ZXNvVGdNTEtUeWN5dTFUQWRqalRBMVdYS2JRZlhMZjIwNVpFSThIdkVjOUt1VmotdHdMVVh2TWFFSlBDeW9yV2YzZlYyQzh4THJSbVNNWkVvbTcyYW5IVTUtejl3QzhDaVF2bkRRUnliS2o5akpPSHFqblg5?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-16T11:01:24+00:00",
+    "score": 6.72,
+    "duplicates": 0
+   },
+   {
+    "id": "3b176b25ce",
+    "title": "Wall Street falls as Nvidia, AI stocks lead market selloff - The Journal Record",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-15T19:52:56+00:00",
+    "score": 6.5,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data - Livemint [008ea5ab14]",
-    "Nasdaq Futures Rally as AI Stocks Rebound; U.S. Retail Sales Data on Deck - Barchart.com [b1901521db]",
+    "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - 95.5 WSB [d1237f7169]",
     "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist [367cff1ca4]",
-    "Nasdaq futures jump over 1% amid recovery in AI shares; Anthropic, Meta rise up to 3% - TradingView [a7a6553225]",
-    "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Stocktwits [bb82e3cdfc]"
+    "New York Fed President Williams points to more rate hikes, cites AI's impact [40b82ff912]",
+    "Fed survey shows CFOs expect higher inflation in 2027 - StreetInsider [199faa200b]",
+    "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so. [9683a762ce]"
    ],
    "backend": "none",
    "model": null,
