@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-16T13:26:56.488108+00:00",
-  "generated_at_local": "Wed 16 Dec 2026 09:26 AST",
+  "generated_at_utc": "2026-12-16T13:40:04.959450+00:00",
+  "generated_at_local": "Wed 16 Dec 2026 09:40 AST",
   "trading_day": "2026-12-16",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "overnight",
+  "run": "post-data",
   "variant": "public"
  },
  "calendar": {
@@ -68,14 +68,14 @@
    }
   ],
   "next_event": {
-   "name": "Core Retail Sales m/m",
-   "impact": "high",
-   "time_utc": "2026-12-16T13:30:00+00:00",
+   "name": "Philly Fed Manufacturing Index",
+   "impact": "medium",
+   "time_utc": "2026-12-17T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "3 min",
-   "consensus": "-0.1%",
-   "prior": "0.6%"
+   "in": "23h 49m",
+   "consensus": "12.3",
+   "prior": "6.3"
   },
   "sources": [],
   "warnings": []
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-16",
-   "as_of_utc": "2026-12-16T13:26:56.488108+00:00",
+   "as_of_utc": "2026-12-16T13:40:04.959450+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 6993.25,
+   "last_price": 7003.5,
    "levels": [
     {
      "tag": "pwh",
@@ -132,6 +132,13 @@
      "note": "2026-12-15"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 50 above",
+     "price": 7050.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "vah",
      "label": "Prior-day VAH",
      "price": 7040.25,
@@ -139,11 +146,18 @@
      "note": "70 % value area"
     },
     {
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
+     "price": 7025.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 7017.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 847 bars"
+     "note": "since 18:00 ET, 861 bars"
     },
     {
      "tag": "poc",
@@ -153,8 +167,8 @@
      "note": "2026-12-15 RTH, bin 0.25"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 50 above",
+     "tag": "rn_major_dn",
+     "label": "Round 50 below",
      "price": 7000.0,
      "group": "round",
      "note": ""
@@ -176,16 +190,9 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 6985.21,
+     "price": 6985.66,
      "group": "overnight",
      "note": "typical-price VWAP"
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
-     "price": 6975.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "pdc",
@@ -200,13 +207,6 @@
      "price": 6957.5,
      "group": "prior_day",
      "note": "2026-12-15"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 50 below",
-     "price": 6950.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onl",
@@ -231,14 +231,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-16T13:16:00+00:00",
-    "last_bar_age_min": 10.9,
+    "last_bar_utc": "2026-12-16T13:30:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 1888674.0,
     "prior_day": "2026-12-15",
     "prior_day_rth_range": 137.0,
     "overnight_range": 95.5,
-    "gap_vs_prior_close": 35.0,
+    "gap_vs_prior_close": 45.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 139.38,
     "atr_days": 14,
@@ -1450,20 +1450,28 @@
     {
      "t": "2026-12-16T13:15:00+00:00",
      "o": 6997.25,
-     "h": 6997.5,
-     "l": 6991.75,
-     "c": 6993.25,
-     "v": 973.0
+     "h": 7007.0,
+     "l": 6991.0,
+     "c": 7004.75,
+     "v": 11710.0
+    },
+    {
+     "t": "2026-12-16T13:30:00+00:00",
+     "o": 7004.5,
+     "h": 7006.0,
+     "l": 6998.5,
+     "c": 7003.5,
+     "v": 0.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-16",
-   "as_of_utc": "2026-12-16T13:26:56.488108+00:00",
+   "as_of_utc": "2026-12-16T13:40:04.959450+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26336.5,
+   "last_price": 26395.0,
    "levels": [
     {
      "tag": "pwh",
@@ -1512,7 +1520,7 @@
      "label": "Overnight high",
      "price": 26402.5,
      "group": "overnight",
-     "note": "since 18:00 ET, 847 bars"
+     "note": "since 18:00 ET, 861 bars"
     },
     {
      "tag": "rn_major_up",
@@ -1529,8 +1537,8 @@
      "note": "70 % value area"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
      "price": 26350.0,
      "group": "round",
      "note": ""
@@ -1559,7 +1567,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26154.96,
+     "price": 26160.27,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1607,14 +1615,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-16T13:16:00+00:00",
-    "last_bar_age_min": 10.9,
+    "last_bar_utc": "2026-12-16T13:30:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 566921.0,
     "prior_day": "2026-12-15",
     "prior_day_rth_range": 543.0,
     "overnight_range": 591.0,
-    "gap_vs_prior_close": 333.0,
+    "gap_vs_prior_close": 391.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 757.77,
     "atr_days": 14,
@@ -2826,10 +2834,18 @@
     {
      "t": "2026-12-16T13:15:00+00:00",
      "o": 26347.25,
-     "h": 26347.5,
+     "h": 26397.0,
      "l": 26325.5,
-     "c": 26336.5,
-     "v": 411.0
+     "c": 26395.0,
+     "v": 4227.0
+    },
+    {
+     "t": "2026-12-16T13:30:00+00:00",
+     "o": 26392.0,
+     "h": 26401.5,
+     "l": 26362.0,
+     "c": 26395.0,
+     "v": 0.0
     }
    ]
   }
