@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-16T12:10:46.511831+00:00",
-  "generated_at_local": "Wed 16 Dec 2026 08:10 AST",
+  "generated_at_utc": "2026-12-16T12:26:00.725138+00:00",
+  "generated_at_local": "Wed 16 Dec 2026 08:26 AST",
   "trading_day": "2026-12-16",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-16T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "1h 19m",
+   "in": "1h 03m",
    "consensus": "-0.1%",
    "prior": "0.6%"
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-16",
-   "as_of_utc": "2026-12-16T12:10:46.511831+00:00",
+   "as_of_utc": "2026-12-16T12:26:00.725138+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 6995.5,
+   "last_price": 6997.75,
    "levels": [
     {
      "tag": "pwh",
@@ -143,7 +143,7 @@
      "label": "Overnight high",
      "price": 7017.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 771 bars"
+     "note": "since 18:00 ET, 786 bars"
     },
     {
      "tag": "poc",
@@ -176,7 +176,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 6982.52,
+     "price": 6982.85,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -231,14 +231,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-16T12:00:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-16T12:15:00+00:00",
+    "last_bar_age_min": 11.0,
     "market_state": "open",
     "profile_volume": 1888674.0,
     "prior_day": "2026-12-15",
     "prior_day_rth_range": 137.0,
     "overnight_range": 95.5,
-    "gap_vs_prior_close": 37.25,
+    "gap_vs_prior_close": 39.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 139.38,
     "atr_days": 14,
@@ -1410,20 +1410,28 @@
     {
      "t": "2026-12-16T12:00:00+00:00",
      "o": 6996.5,
-     "h": 6997.25,
-     "l": 6993.75,
-     "c": 6995.5,
-     "v": 0.0
+     "h": 7001.75,
+     "l": 6992.25,
+     "c": 7000.75,
+     "v": 6065.0
+    },
+    {
+     "t": "2026-12-16T12:15:00+00:00",
+     "o": 7000.75,
+     "h": 7001.0,
+     "l": 6997.5,
+     "c": 6997.75,
+     "v": 463.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-16",
-   "as_of_utc": "2026-12-16T12:10:46.511831+00:00",
+   "as_of_utc": "2026-12-16T12:26:00.725138+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26284.25,
+   "last_price": 26302.5,
    "levels": [
     {
      "tag": "pwh",
@@ -1468,6 +1476,13 @@
      "note": "2026-12-15"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 26400.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "vah",
      "label": "Prior-day VAH",
      "price": 26373.0,
@@ -1479,11 +1494,18 @@
      "label": "Overnight high",
      "price": 26363.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 771 bars"
+     "note": "since 18:00 ET, 787 bars"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 26350.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
      "price": 26300.0,
      "group": "round",
      "note": ""
@@ -1496,20 +1518,6 @@
      "note": "2026-12-15 RTH, bin 1.0"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 26250.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 26200.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "val",
      "label": "Prior-day VAL",
      "price": 26189.0,
@@ -1519,7 +1527,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26131.42,
+     "price": 26134.57,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1567,14 +1575,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-16T12:00:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-16T12:16:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 566921.0,
     "prior_day": "2026-12-15",
     "prior_day_rth_range": 543.0,
     "overnight_range": 551.5,
-    "gap_vs_prior_close": 280.75,
+    "gap_vs_prior_close": 299.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 757.77,
     "atr_days": 14,
@@ -2746,10 +2754,18 @@
     {
      "t": "2026-12-16T12:00:00+00:00",
      "o": 26293.75,
-     "h": 26297.75,
+     "h": 26326.75,
      "l": 26268.75,
-     "c": 26284.25,
-     "v": 0.0
+     "c": 26326.5,
+     "v": 2437.0
+    },
+    {
+     "t": "2026-12-16T12:15:00+00:00",
+     "o": 26324.75,
+     "h": 26326.75,
+     "l": 26302.25,
+     "c": 26302.5,
+     "v": 153.0
     }
    ]
   }
@@ -2757,12 +2773,21 @@
  "news": {
   "headlines": [
    {
+    "id": "008ea5ab14",
+    "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOE5wZ1pfZ0FXQlVVNnlwa3N6QVFha19KZndiUXVUUThmMjdpc0xQTEpURGhGV2RDamI1UXZIWHgzYV9NUjU3Uno3OTBUSzdVQVBscnJ0QklvTzJvXzhNbDJEN3VMaXlobVRLdWZVeTNEaFZ3YWZMd2JRUG5oXzdwc3pHNG00VHlHYktLT2UzbWRJUXRrZEtvR195bExJMnY5LVA1RmhJS2RkQ3B0dVNSd0Fwcmg2bEFUNlJWQW9CZzhTRmdzbmxLblhRSi1iNzJKNE8tY0NYYlltMVdLWDJhYlcwSE9DSGk0STI3UDVMZ1p3RnlwaEN1cFNDbTBhX1lNeXBheVFmOTB5bFJBYnfSAZMCQVVfeXFMTzhUQTZaZzA2TTBCcnpsYkxxVlptbEhuNjFSbEcxb3lsVllyLUxrRlRLaTh6X1p5amVOclE0RU13THJ6QW0xZ09oR0ItczFmOGJMOHpwSzFXYlVUUElidXNNSlVoVnJuNWJ5Unlua0Q0bTBxcWRwSEVlUUhaR21RQm1pWk1ZQ2hwNktVQ3lYMU5nSk5VdXczMF9CN0JqZzZoWEcxM3c3eFJfYVhuZnFudnRhcWVqVE5rTVpnaTYybWh5YndfZVVtTUp1bXkwN1hwbUlwNWJrUGRnQmx5V1R6WVg4SVFtcnBVYWpuTWxQN3dwQjRLYmg2dFVXZGUtQnBOQnNjblF6T0w0Q043cUdhSnpLQkE?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-16T12:19:23+00:00",
+    "score": 11.98,
+    "duplicates": 0
+   },
+   {
     "id": "b1901521db",
     "title": "Nasdaq Futures Rally as AI Stocks Rebound; U.S. Retail Sales Data on Deck - Barchart.com",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcHl4TkdKS1V1V2hxczJ5LTlVWGZVX2dILVFPWTZXZ2ZlTkM1WXUzeXc0U0lKR2ExLWxjMXlicWdSMTdUbUpuLTA4WWxEWFVmbmtmVkxzSi16OE1NNmprQXZBb0pERy05dk5FWjVac003NHhEN1dLQm5WcjlMZUZpLUZtTjBtV0FhSjk3NzRuNVRPdlJkZHAyQzlacUp0azhzSkc5dlQ1S3lMaTdoQ3VhVkJMbjVuUQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T11:38:43+00:00",
-    "score": 9.91,
+    "score": 9.87,
     "duplicates": 0
    },
    {
@@ -2771,17 +2796,8 @@
     "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-16T10:28:00+00:00",
-    "score": 8.71,
+    "score": 8.67,
     "duplicates": 0
-   },
-   {
-    "id": "40b82ff912",
-    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-15T20:34:26+00:00",
-    "score": 8.5,
-    "duplicates": 2
    },
    {
     "id": "a7a6553225",
@@ -2789,7 +2805,7 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeG1jeW1tQUMwOFdOX3lQX1d1TWpCSWgwNDVHV1RSd2t2NmRtM0tscE9KWWRRVlU4YnZkalpOTmdDV1FKU0trVEFRS29SMTZQSnRVTU5RRkRsVnZhc0dTSklLMklVZVM5ZXNvVGdNTEtUeWN5dTFUQWRqalRBMVdYS2JRZlhMZjIwNVpFSThIdkVjOUt1VmotdHdMVVh2TWFFSlBDeW9yV2YzZlYyQzh4THJSbVNNWkVvbTcyYW5IVTUtejl3QzhDaVF2bkRRUnliS2o5akpPSHFqblg5?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T11:01:24+00:00",
-    "score": 8.31,
+    "score": 8.26,
     "duplicates": 1
    },
    {
@@ -2798,16 +2814,7 @@
     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZlZmdXZVQUhHMnlOb01ucnhscEpNRHFXekZ3MFJpVXpVbFI5MTE0MnlackdPRkgtaGI5ZWh3cmJ6STdfdm8wSmdVTFg4TzM2ZDV1YmFiY053ZFRzQnkzbVU3MVFSX1JxOWk3WVpRMzNTWDFla3NtLXNESEtodW9LYW9aMlUwOHhGYlIwMVZZdk1IeWhUTTM3am02VXladHMzTWxrclFxN1dKMUhkSklNaGtLSjVqSXhpaHFzdDJrbFROMHEtWm81ZmRtLTdzeUZjbDA0akFzMnRtM2FuLV9Kdzd6VkxDVFBsYXB5VGFBdjFPSEtiUVZfWXE3STA2YmRFeFdTNA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T04:37:00+00:00",
-    "score": 8.24,
-    "duplicates": 0
-   },
-   {
-    "id": "228f030226",
-    "title": "The View From the Valley | Citadel Securities’ Nohshad Shah on AI, Inflation and the Federal Reserve - The Dark Side Of The Boom",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjVfSDY2cVU1djFNT1BmYTUyWlJzRVRZYmlyNmxUQTdDWjljN0pLdFBTU1o2MjdhWDVIUEhkbkNxc20xZEotNjFlSktubkhjMVhFc21tZ194Q3h5Z21tdF8xTXRKSkU5UURObm9pcFdGbWhpcHV1eDNzbUMweWRmenFB?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-16T07:31:03+00:00",
-    "score": 7.72,
+    "score": 8.2,
     "duplicates": 0
    },
    {
@@ -2816,17 +2823,17 @@
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFlYYUIxbzh1RHhWQVdDaEZ3Wk40eXBzY2RBdDYzNGFMN2c5UGtmb1hmbWFXU1pXa0N6SUtxQ3dRbDJ3TnpydmhXS2stbDlweE1vWS14VW1DMEZacG5LdmpUNjNuT2lJak5JMDctOXlWN0tHcXJBUWZ1X09OT3Vwb3ZqcUdFbkRQMFJBVFZwMk9GQ21HbkpKcUx5T3o0ekRmRWVYa09tQ2k5bUhnU2VSNmY3ZUJFaFpBbHdleFB5YkN4ZExPRlBoNGtuaWF4YXFjd3U2RFZEUkJJcFIxcTJVLTJFOTYtazlzMUlVR1lCelRrdUZyQkN3ZUNiMThyb2VpTGV0dWxpbzJOdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-16T10:00:12+00:00",
-    "score": 7.64,
+    "score": 7.59,
     "duplicates": 1
    },
    {
-    "id": "9683a762ce",
-    "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-    "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-    "source": "marketwatch_top",
-    "published_utc": "2026-12-16T09:23:00+00:00",
-    "score": 7.53,
-    "duplicates": 1
+    "id": "40b82ff912",
+    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-15T20:34:26+00:00",
+    "score": 7.5,
+    "duplicates": 0
    },
    {
     "id": "dd01d90d8a",
@@ -2838,13 +2845,22 @@
     "duplicates": 0
    },
    {
-    "id": "41d33cacf0",
-    "title": "This Red-Hot Core Goods PPI Inflation, Powered by Corporate AI Mania, Is Exactly What the Fed Is Fretting About - Wolf Street",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd1JCQ1VVeU8xN1BxYjF5NkZEdnRHNkpzbW1TY2JpZklPclg4MjFDckk0ODdSaVdpSm11TkkxQVpRcTVDT3NnUDZkSkJVNW1CSm5BOGZ1RXBkdm1EV19wcURrbEF5R182dEg1V3Z1NVVPQzEya01lNUVYZk5feWFJU2VJRUpXSlBfSXFUSmNOVFUzZFR1SFdmWE9NbVZXUGw0OTNZUUNEdDdtMGNESWROWkRFejd6MGxpam5iZXJ6TFlHSEFHbW50Z0lDbExTWGF2T3ktZm5OWGlJcXR5?oc=5",
+    "id": "933074c046",
+    "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - WRAL",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVhjZlh1S2xuMkFmNjZMTXR0QW51b2dYUFpETGl6V2J3VU5DZXctSWpXbkZhMTJyQUlaeWRGb0Rxbmo5c25wMjh3MmZaZ05uVDZUUTdnVFlrTWZmMWpNR2x5Qm5xUDR2ZHltTE50aFlzN0ZsSDR0MVRaX0tZdGlpTEp5cXlZNmpsTW1hQllqLUE3Wlpla2xCYjh1Q2tGdFhCbmdBMGhZT2VIUFkycGdtdlBFUVhUbWVGSmNUbTVPaHVGZ3BBMkVGWFNoc0M4QQ?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-16T05:07:57+00:00",
-    "score": 7.33,
+    "published_utc": "2026-12-16T12:21:25+00:00",
+    "score": 7.49,
     "duplicates": 0
+   },
+   {
+    "id": "9683a762ce",
+    "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+    "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-16T09:23:00+00:00",
+    "score": 7.49,
+    "duplicates": 1
    },
    {
     "id": "003a87ec87",
@@ -2852,7 +2868,7 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFFRMmJrLU9zVHNvUHZaaG5yZndBR1hvaXBEYk1KODRDc3pKQWpRX2taU0s5TERKc0ZqTGlTd01Ea1BUU3pKRENBN2pabGF6OUhkWVMxNl9vT2VzWWItTmZTMHNhQXN3Z1VhU1hHejJtekFGTHNvSjg1SDhjSXNRMlZFQVk0TFc1Z0k4U1k5T25uWXhUYmM4elpRWVlRaFoxWXZCeHNkWmtLUDJBaVE?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-16T11:05:01+00:00",
-    "score": 7.32,
+    "score": 7.28,
     "duplicates": 0
    },
    {
@@ -2861,15 +2877,15 @@
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-16T07:34:44+00:00",
-    "score": 7.23,
+    "score": 7.19,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
+    "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data - Livemint [008ea5ab14]",
     "Nasdaq Futures Rally as AI Stocks Rebound; U.S. Retail Sales Data on Deck - Barchart.com [b1901521db]",
     "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist [367cff1ca4]",
-    "New York Fed President Williams points to more rate hikes, cites AI's impact [40b82ff912]",
     "Nasdaq futures jump over 1% amid recovery in AI shares; Anthropic, Meta rise up to 3% - TradingView [a7a6553225]",
     "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Stocktwits [bb82e3cdfc]"
    ],
