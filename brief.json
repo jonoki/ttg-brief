@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-17T15:11:29.652320+00:00",
-  "generated_at_local": "Thu 17 Dec 2026 11:11 AST",
+  "generated_at_utc": "2026-12-17T15:26:44.909953+00:00",
+  "generated_at_local": "Thu 17 Dec 2026 11:26 AST",
   "trading_day": "2026-12-17",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -91,7 +91,7 @@
    "time_utc": "2026-12-18T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "23h 48m",
+   "in": "23h 33m",
    "consensus": "55.8",
    "prior": "55.7"
   },
@@ -102,31 +102,31 @@
   {
    "root": "ES",
    "trading_day": "2026-12-17",
-   "as_of_utc": "2026-12-17T15:11:29.652320+00:00",
+   "as_of_utc": "2026-12-17T15:26:44.909953+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7180.75,
+   "last_price": 7196.5,
    "levels": [
+    {
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 7202.75,
+     "group": "today",
+     "note": "so far"
+    },
+    {
+     "tag": "wh",
+     "label": "Week high",
+     "price": 7202.75,
+     "group": "week",
+     "note": "since 2026-12-14"
+    },
     {
      "tag": "rn_major_up",
      "label": "Round 50 above",
      "price": 7200.0,
      "group": "round",
      "note": ""
-    },
-    {
-     "tag": "wh",
-     "label": "Week high",
-     "price": 7194.25,
-     "group": "week",
-     "note": "since 2026-12-14"
-    },
-    {
-     "tag": "tdh",
-     "label": "Today's RTH high",
-     "price": 7185.5,
-     "group": "today",
-     "note": "so far"
     },
     {
      "tag": "rn_minor_dn",
@@ -185,6 +185,13 @@
      "note": "typical-price VWAP"
     },
     {
+     "tag": "pwl",
+     "label": "Prior-week low",
+     "price": 7061.5,
+     "group": "week",
+     "note": "1 session(s) of data — PARTIAL"
+    },
+    {
      "tag": "pdh",
      "label": "Prior-day high (RTH)",
      "price": 7058.5,
@@ -204,13 +211,6 @@
      "price": 7045.38,
      "group": "profile",
      "note": "2026-12-16 RTH, bin 0.25"
-    },
-    {
-     "tag": "pwl",
-     "label": "Prior-week low",
-     "price": 7042.0,
-     "group": "week",
-     "note": "1 session(s) of data — PARTIAL"
     },
     {
      "tag": "pdc",
@@ -270,8 +270,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-17T15:01:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-17T15:16:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 1574422.0,
     "prior_day": "2026-12-16",
@@ -1537,46 +1537,61 @@
     {
      "t": "2026-12-17T15:00:00+00:00",
      "o": 7181.25,
-     "h": 7185.5,
+     "h": 7202.75,
      "l": 7174.25,
-     "c": 7180.75,
-     "v": 6781.0
+     "c": 7200.0,
+     "v": 79694.0
+    },
+    {
+     "t": "2026-12-17T15:15:00+00:00",
+     "o": 7200.25,
+     "h": 7201.5,
+     "l": 7194.0,
+     "c": 7196.5,
+     "v": 6295.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-17",
-   "as_of_utc": "2026-12-17T15:11:29.652320+00:00",
+   "as_of_utc": "2026-12-17T15:26:44.909953+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27279.75,
+   "last_price": 27373.0,
    "levels": [
+    {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 27400.0,
+     "group": "round",
+     "note": ""
+    },
     {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 27309.5,
+     "price": 27396.25,
      "group": "today",
      "note": "so far"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 27309.5,
+     "price": 27396.25,
      "group": "week",
      "note": "since 2026-12-14"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 27300.0,
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 27350.0,
      "group": "round",
      "note": ""
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 27250.0,
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 27300.0,
      "group": "round",
      "note": ""
     },
@@ -1586,13 +1601,6 @@
      "price": 27235.62,
      "group": "range",
      "note": "ATR over 14 days"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 27200.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onh",
@@ -1672,6 +1680,13 @@
      "note": "2026-12-16 RTH, bin 1.0"
     },
     {
+     "tag": "pwl",
+     "label": "Prior-week low",
+     "price": 26148.0,
+     "group": "week",
+     "note": "1 session(s) of data — PARTIAL"
+    },
+    {
      "tag": "pdl",
      "label": "Prior-day low (RTH)",
      "price": 26062.0,
@@ -1684,13 +1699,6 @@
      "price": 26062.0,
      "group": "profile",
      "note": "70 % value area"
-    },
-    {
-     "tag": "pwl",
-     "label": "Prior-week low",
-     "price": 26024.0,
-     "group": "week",
-     "note": "1 session(s) of data — PARTIAL"
     },
     {
      "tag": "pgl",
@@ -1715,8 +1723,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-17T15:01:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-17T15:16:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 534681.0,
     "prior_day": "2026-12-16",
@@ -2982,10 +2990,18 @@
     {
      "t": "2026-12-17T15:00:00+00:00",
      "o": 27286.5,
-     "h": 27301.5,
+     "h": 27396.25,
      "l": 27242.75,
-     "c": 27279.75,
-     "v": 3154.0
+     "c": 27385.0,
+     "v": 30506.0
+    },
+    {
+     "t": "2026-12-17T15:15:00+00:00",
+     "o": 27384.5,
+     "h": 27390.75,
+     "l": 27352.25,
+     "c": 27373.0,
+     "v": 2425.0
     }
    ]
   }
@@ -2998,17 +3014,8 @@
     "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-17T14:32:08+00:00",
-    "score": 12.89,
+    "score": 12.85,
     "duplicates": 2
-   },
-   {
-    "id": "66c7603992",
-    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-17T15:09:51+00:00",
-    "score": 10.0,
-    "duplicates": 1
    },
    {
     "id": "5a3211effb",
@@ -3016,8 +3023,17 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnBPdjRpdXFpOXFZVGw2bktGTVhER0tpeWR1UDBuRFBNMEZCdG1KX2F3WEZkazFXNTZGRF9MMHZTQmZhZEZ3S1dVeDB4NF9zeTM2X09NMmVfM081VFNwdEkzbUVxSUxIazZiZEdLYWl2SW4xV0dxWGJNZFBsMXllZ2VtbjhoNHVHempqSGVKRTJBU2N6Q3lIUEV0MmxCcUxrUEJn?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-17T09:22:00+00:00",
-    "score": 9.53,
-    "duplicates": 2
+    "score": 10.49,
+    "duplicates": 4
+   },
+   {
+    "id": "66c7603992",
+    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-17T15:09:51+00:00",
+    "score": 9.95,
+    "duplicates": 1
    },
    {
     "id": "5dcc9e7449",
@@ -3025,7 +3041,7 @@
     "link": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-17T14:45:00+00:00",
-    "score": 9.43,
+    "score": 9.38,
     "duplicates": 0
    },
    {
@@ -3034,7 +3050,16 @@
     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPczZLWlNoZTV3S2JKdDRpbFBEOVpMX3FNbFFtWmJmSTl4UWpmM1o4QS11dFBqSDRQbldzeDdrUmNFNGY1b1hrbWVFOEVwRVVidjMxa0ZUcnMtVW9kaE9JUnNRMVNRWWZqd3FrTmJfVjBPTWlKVVFTbUtXc0plZE5MLVpKZXBrSU1xUzNtZ1pHRnU1c2p3Ul9OMV9LQzdkak1BdFlKcVhkVlpBUlFmMmVaSEJBVmZWamg5Qy05Zmt4VUJDYTRxNkxMeGkzUFVwYnB1NklaZm9XOFhhbUF1S2syQjlpa00tZTRCeDhiSGlYc1NIU1pNXzAwUk93RGhmWWtQUXhmU0Q0Y2dNWWdh0gGSAkFVX3lxTE5LTHkxWkE5eGZLakR6V3hmb2h0WWRHRFplWmc2UmpLM1N1WVZYZUd3eFZuQkhxeUUtRTFCMmlscTV3Nkh6dTdhZmg2QjMzc2ZZRGg0b0w2RF8tSllpVld5OWxDRGprWHBNelg3RVZteHFsLVN1aHc1WVJzbFRtOFRYVDM5cGFGVXNvVlBwUnpkRGQyeExhMFJueWt2WEpld2lDbUtlQmlUUUNHbl9MYzJBWDM5eDJaQnhoMnl2ZjlIdWNYV1NhZUQ0eDcyYTY0YzF1VE9RMnpNYk9vTzNDVW9Gbm5JeUxjejlBelFkRlR6TWdHcDZpS1FKT3RfNHdJeFRZdVE1WFdFTHctNkNGMHhpaEE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-17T10:34:12+00:00",
-    "score": 8.73,
+    "score": 8.69,
+    "duplicates": 0
+   },
+   {
+    "id": "98fc6aa016",
+    "title": "Chicago Fed's Goolsbee warns AI spending fuels persistent inflation - qz.com",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByeVhtaDBpSGVwVFZOa1ZTYU1oWjh4QUVENkdmUmJXTnc4VDBhVTlINFdGM0ZxY2FWT2tocDF0TmVQbVYxdURLWXBHellRWnRWM09fOXZpc1dtRTg3OE5xaW5qdmtZNXpXX21Z?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-17T15:14:00+00:00",
+    "score": 8.46,
     "duplicates": 0
    },
    {
@@ -3043,16 +3068,7 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHJyeUtaX2FLTjM5R0FaV2NpNTRYVm1NeEVoRjV0eGloUzR3ZE8wYUtNdDdfN2lSRzRMUk13U0F2TGdvcXRaa2t1Mm5UMVgyMHFZWG1CV2VkV21ibklkbmU3Nl9ucGFnT29FZkprNXlRdzJRbjFFOXBud0FQYjBJMmpzZldhMHpoMGJHVkxNRFRzbUhTWEV3N0JObTAyekg1aGhBLVczcVVfTFU2NHVQOUxzVmp1TzZaajBzQkJ5ZUgyYURmUTdza2pR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-17T10:27:04+00:00",
-    "score": 8.21,
-    "duplicates": 0
-   },
-   {
-    "id": "df85497c13",
-    "title": "US stocks to watch today, December 17: Nvidia jumps over 5% as Dow, S&P 500 and Nasdaq futures rally, Nasd - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVG95ak9wa2lnajhuYnhfVkVHWDM2WFJ1UHVUd2Q0Tzl4LWo2b1RrUWpQay0zczJ3c1N0U3h5bEpZdXhPbkwyOGx1UTdFV3MyVFFrRVc2YWg0ZjU4WnZKQk1FSWZjWC02alp6V3dPUU5NYWFYdXI2bVZTNE9IUVdlSUVBaG1zdURBSzJiNW9DNGRrZkxGelF3N0VHcWlLTFNkeVNsMEc2X3dGendtVTZ0emFpZGpQeDYtX3ROemZYcENrWjlaV0dFb3RqNU9VTFBYSkxCbGJMbDgzdVllYmRkSkhRLUdic0dkQVZYTHltcERvS1dJYVBxQ19IXzNpNU9Fa0FNYW5xeWd6RDVhTUNPd242cDJzV0VVTV9ka3lmM0o1X2U3d01Zdk9GbTJMVVl6UHVYRTRDMGVLdmZabVk2c0ctaVd2UdIBywJBVV95cUxNSjdPM2dEUG9Xa1h6M2RKcV9rV0lkMzljQV9EXzc2cWoxaHAwR1lPanVoc1pub3QtZkJGSGhHdTYwc3B5UFo0bmVYM1I0ckhuX2lYZUFKb0lzVUNnNFg0cmNnVmVMczhxVmRZYTVMTWpEQmtyUk1iNnJ4UzZVZFg2c1dzSUVVZVcyMHJ2TGg2VFkybl9oaUN6NjJMOTlFeVJZUUFQS1NaQnFidU1ZQ01pSXVlZGJaVTBudmt5T2VNcDBoN1VmaUQyOFhPTmUyMGNYZi1XTTc2WjVtRkZUNTJCM2xoYmZTR0NNUkF4RmQwdXBFQmd2UG5Ld1kzRWNtc3djVFN3NlFoaXJIWHRyVmxZVjBDRDBHRjJUVEszRVliUlloYzBGY2xSb1pFUVA3eC0wcTBTNGFFMThHams0VDNBWjVHV1pPclRMR2RB?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-17T11:50:14+00:00",
-    "score": 7.94,
+    "score": 8.17,
     "duplicates": 0
    },
    {
@@ -3061,7 +3077,7 @@
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05N2RxTDBra040V1NfeG9GXzFndHloNkJPS0phRUNvYUFtUlBRRFpHT0I2Um9EbU1wNFc1bFVtaHBWNEJEQ2Z2eFdoVDc2VDlleWxMd3hSWk45akJfQzd0MGZVR0Y?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-17T14:01:20+00:00",
-    "score": 7.81,
+    "score": 7.76,
     "duplicates": 0
    },
    {
@@ -3070,16 +3086,16 @@
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMHV3YmxVZ29tSVpLbVlDZm42YzQxa3lpWUtHU3dPdnN2SFU4b196b0RBUXBFNkhJR1BKTnYyU29Wdk91TXNQUFdKeERWRG5rRVAxODhyU2lyTTljdmNIOG9YNVUzQ0ZqMkZEazFtQ0tOWVNkcTdzTmMyTkh6alpZRk1xYllheXpRaHdieXZ3Z2Yzb1lhRUZLSzNfdmZRQW5ab21LblZCVy0zbHJzd1d6d0xnc2FobU8yLTgyb0NUcjdhVU1RQU9XXzVnbzJDTThBLUcwM3FWSjY1STDSAeABQVVfeXFMTmtuMU5CYi0ySTY0SnB2enhmdGJPRjBzWmJhc0dOVmt3TVNla1Bmbi1GT0FabFFCMThZZkNMOEk3V3ZYSFFpV2htcjU4YVF6a2FmMGNOOC1BQ1EtOE9CV2N0VkxGaTVHd244eUN3NENQbzdFcXRFWmRjV2FORjVmODBpVkk1Y3hkamdWemxIWVp4YnNnVHBVSDFiTUppeEt3bXZ5bFBKX2VhajVYUDhLanhyT0t6Q2d1SjZjTlRzQXp4TGtKOWh2SENzNXBDTjJCZGh4X2pEVEFmZDh4T2pxbFo?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-17T14:48:07+00:00",
-    "score": 7.44,
+    "score": 7.39,
     "duplicates": 3
    },
    {
-    "id": "8870710ed0",
-    "title": "Stock Futures in Rally-Mode as Semiconductors Bounce Back - Finviz",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXhGZS1HTGdOSlZMWTdqRFp3c3cyVlNPOGxBWHJud1dXWkhuN2lXT0R5RjhZUzVEclVpZGY2cjdlcU13emI5YmtpWWFHdjJUTUVSNDNaQVg2Z0hPeTBFMThHdkRPSENSZmxOdXBoZThkMHkyc0J4SUZCaWI3c19ONDdmVXNGSFptS2FXMlJQNWZKdw?oc=5",
+    "id": "43d7ca98fe",
+    "title": "Stock Futures in Rally-Mode as Semiconductors Bounce Back - Schaeffer's Investment Research",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSFVpWUxMSHVuVUY1VjNKMVpESGJWaWI5bmNTa01Zb2NPZzRVOVpPazBjb1JuNHIxS0o2UFJ0akMtTUhpMlEyUGFIYlMzRWZuVk9mVFlFRU1PVjJ6Z3Vjd09ndTVtWUcyZ0RHRG1sSXdyd0FocTFrR0R1Q0NZX3VHV01mcGxOT3FJVEE3dXcyMklVZVRXQzc2XzZvQVA2emFuWTB1cFJiNmxWbGJSR0xuMjJkOVRycHhPN1E?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-17T14:30:37+00:00",
-    "score": 7.39,
+    "published_utc": "2026-12-17T14:10:23+00:00",
+    "score": 7.29,
     "duplicates": 0
    },
    {
@@ -3088,7 +3104,7 @@
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM05TQXhuQXJ3VnRHVWlHdlRScDMzSnM2WFhoZy1oMl9hNDhCLWlHdHJtQXV0SWVZVlpFWVNfZmxESVVJSG02emljdzlSOENYRDdKemRnVGtXUklaM19GT09pRUZueVh5ZmhpV04xcEJyRG1YcFpJWGpIdmlYNUNJQWFaWmdlaUEtZXU3NmlIVFE1Z012ZVNsSlBrNVBJUlhJdVpXVlF0Q3RfMV9LWTluYzZaSjRTRE9HNFdQQTMzWDQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-17T13:51:29+00:00",
-    "score": 7.28,
+    "score": 7.24,
     "duplicates": 0
    },
    {
@@ -3097,15 +3113,15 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWZWaFBhV0JkekFXTTczZDItaFpiaFJJQ296RmRtM3cwRlpsa09mWVJYTjBsQWFNcTFhbDM5aF9LM0pfR1NEOElfUDlPUkxYcllGWFEtVGR1Y3dmUXExMThiRnJsaERlN3BfR3BmeDIwUGRwWS1STUxkcWdWSFV3aVRKT3F0Y2RkRjVEeE9LOThDbXp2TkU2bHVOeHdhNDA?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-17T13:33:21+00:00",
-    "score": 7.23,
+    "score": 7.19,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
     "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat [9bd8af9214]",
-    "European Central Bank follows Fed with rate hike after surprise UK hold [66c7603992]",
     "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - Nasdaq [5a3211effb]",
+    "European Central Bank follows Fed with rate hike after surprise UK hold [66c7603992]",
     "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too. [5dcc9e7449]",
     "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus - Livemint [246dd1d2ef]"
    ],
