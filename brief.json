@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-17T11:55:32.854144+00:00",
-  "generated_at_local": "Thu 17 Dec 2026 07:55 AST",
+  "generated_at_utc": "2026-12-17T12:10:46.633256+00:00",
+  "generated_at_local": "Thu 17 Dec 2026 08:10 AST",
   "trading_day": "2026-12-17",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -91,7 +91,7 @@
    "time_utc": "2026-12-17T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "1h 34m",
+   "in": "1h 19m",
    "consensus": "12.3",
    "prior": "6.3"
   },
@@ -102,10 +102,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-17",
-   "as_of_utc": "2026-12-17T11:55:32.854144+00:00",
+   "as_of_utc": "2026-12-17T12:10:46.633256+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7109.5,
+   "last_price": 7121.25,
    "levels": [
     {
      "tag": "wh",
@@ -136,18 +136,18 @@
      "note": "1 session(s) of data — PARTIAL"
     },
     {
+     "tag": "onh",
+     "label": "Overnight high",
+     "price": 7125.5,
+     "group": "overnight",
+     "note": "since 18:00 ET, 761 bars"
+    },
+    {
      "tag": "rn_minor_up",
      "label": "Round 25 above",
      "price": 7125.0,
      "group": "round",
      "note": ""
-    },
-    {
-     "tag": "onh",
-     "label": "Overnight high",
-     "price": 7124.5,
-     "group": "overnight",
-     "note": "since 18:00 ET, 746 bars"
     },
     {
      "tag": "rn_major_dn",
@@ -159,7 +159,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7082.55,
+     "price": 7083.49,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -249,14 +249,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-17T11:45:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-17T12:00:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 1574422.0,
     "prior_day": "2026-12-16",
     "prior_day_rth_range": 109.75,
-    "overnight_range": 95.25,
-    "gap_vs_prior_close": 78.25,
+    "overnight_range": 96.25,
+    "gap_vs_prior_close": 90.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 131.8,
     "atr_days": 14,
@@ -1412,9 +1412,17 @@
     {
      "t": "2026-12-17T11:45:00+00:00",
      "o": 7109.75,
-     "h": 7111.5,
+     "h": 7124.75,
      "l": 7109.5,
-     "c": 7109.5,
+     "c": 7123.0,
+     "v": 4887.0
+    },
+    {
+     "t": "2026-12-17T12:00:00+00:00",
+     "o": 7123.0,
+     "h": 7125.5,
+     "l": 7119.5,
+     "c": 7121.25,
      "v": 0.0
     }
    ]
@@ -1422,10 +1430,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-17",
-   "as_of_utc": "2026-12-17T11:55:32.854144+00:00",
+   "as_of_utc": "2026-12-17T12:10:46.633256+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 26966.75,
+   "last_price": 27019.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1435,11 +1443,18 @@
      "note": "ATR over 14 days"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 27100.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onh",
      "label": "Overnight high",
      "price": 27054.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 746 bars"
+     "note": "since 18:00 ET, 761 bars"
     },
     {
      "tag": "wh",
@@ -1449,30 +1464,23 @@
      "note": "since 2026-12-14"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 27000.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 26950.0,
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 27050.0,
      "group": "round",
      "note": ""
     },
     {
      "tag": "rn_major_dn",
      "label": "Round 100 below",
-     "price": 26900.0,
+     "price": 27000.0,
      "group": "round",
      "note": ""
     },
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26787.46,
+     "price": 26792.28,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1569,14 +1577,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-17T11:45:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-17T12:00:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 534681.0,
     "prior_day": "2026-12-16",
     "prior_day_rth_range": 584.25,
     "overnight_range": 553.5,
-    "gap_vs_prior_close": 453.25,
+    "gap_vs_prior_close": 506.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 722.12,
     "atr_days": 14,
@@ -2732,9 +2740,17 @@
     {
      "t": "2026-12-17T11:45:00+00:00",
      "o": 26967.0,
-     "h": 26975.5,
+     "h": 27039.0,
      "l": 26966.0,
-     "c": 26966.75,
+     "c": 27030.0,
+     "v": 2478.0
+    },
+    {
+     "t": "2026-12-17T12:00:00+00:00",
+     "o": 27029.5,
+     "h": 27042.0,
+     "l": 27003.0,
+     "c": 27019.5,
      "v": 0.0
     }
    ]
@@ -2748,7 +2764,7 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnBPdjRpdXFpOXFZVGw2bktGTVhER0tpeWR1UDBuRFBNMEZCdG1KX2F3WEZkazFXNTZGRF9MMHZTQmZhZEZ3S1dVeDB4NF9zeTM2X09NMmVfM081VFNwdEkzbUVxSUxIazZiZEdLYWl2SW4xV0dxWGJNZFBsMXllZ2VtbjhoNHVHempqSGVKRTJBU2N6Q3lIUEV0MmxCcUxrUEJn?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-17T09:22:00+00:00",
-    "score": 9.57,
+    "score": 9.53,
     "duplicates": 1
    },
    {
@@ -2757,7 +2773,7 @@
     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPczZLWlNoZTV3S2JKdDRpbFBEOVpMX3FNbFFtWmJmSTl4UWpmM1o4QS11dFBqSDRQbldzeDdrUmNFNGY1b1hrbWVFOEVwRVVidjMxa0ZUcnMtVW9kaE9JUnNRMVNRWWZqd3FrTmJfVjBPTWlKVVFTbUtXc0plZE5MLVpKZXBrSU1xUzNtZ1pHRnU1c2p3Ul9OMV9LQzdkak1BdFlKcVhkVlpBUlFmMmVaSEJBVmZWamg5Qy05Zmt4VUJDYTRxNkxMeGkzUFVwYnB1NklaZm9XOFhhbUF1S2syQjlpa00tZTRCeDhiSGlYc1NIU1pNXzAwUk93RGhmWWtQUXhmU0Q0Y2dNWWdh0gGSAkFVX3lxTE5LTHkxWkE5eGZLakR6V3hmb2h0WWRHRFplWmc2UmpLM1N1WVZYZUd3eFZuQkhxeUUtRTFCMmlscTV3Nkh6dTdhZmg2QjMzc2ZZRGg0b0w2RF8tSllpVld5OWxDRGprWHBNelg3RVZteHFsLVN1aHc1WVJzbFRtOFRYVDM5cGFGVXNvVlBwUnpkRGQyeExhMFJueWt2WEpld2lDbUtlQmlUUUNHbl9MYzJBWDM5eDJaQnhoMnl2ZjlIdWNYV1NhZUQ0eDcyYTY0YzF1VE9RMnpNYk9vTzNDVW9Gbm5JeUxjejlBelFkRlR6TWdHcDZpS1FKT3RfNHdJeFRZdVE1WFdFTHctNkNGMHhpaEE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-17T10:34:12+00:00",
-    "score": 9.27,
+    "score": 9.23,
     "duplicates": 0
    },
    {
@@ -2766,7 +2782,16 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHJyeUtaX2FLTjM5R0FaV2NpNTRYVm1NeEVoRjV0eGloUzR3ZE8wYUtNdDdfN2lSRzRMUk13U0F2TGdvcXRaa2t1Mm5UMVgyMHFZWG1CV2VkV21ibklkbmU3Nl9ucGFnT29FZkprNXlRdzJRbjFFOXBud0FQYjBJMmpzZldhMHpoMGJHVkxNRFRzbUhTWEV3N0JObTAyekg1aGhBLVczcVVfTFU2NHVQOUxzVmp1TzZaajBzQkJ5ZUgyYURmUTdza2pR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-17T10:27:04+00:00",
-    "score": 8.75,
+    "score": 8.71,
+    "duplicates": 0
+   },
+   {
+    "id": "d63a7374f8",
+    "title": "US stocks to watch today, December 17: Nvidia jumps over 5% as Dow, S&P 500 and Nasdaq futures rally, Nasdaq-100 leads with 1.88% gain ahead of Lutnick testimony - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVG95ak9wa2lnajhuYnhfVkVHWDM2WFJ1UHVUd2Q0Tzl4LWo2b1RrUWpQay0zczJ3c1N0U3h5bEpZdXhPbkwyOGx1UTdFV3MyVFFrRVc2YWg0ZjU4WnZKQk1FSWZjWC02alp6V3dPUU5NYWFYdXI2bVZTNE9IUVdlSUVBaG1zdURBSzJiNW9DNGRrZkxGelF3N0VHcWlLTFNkeVNsMEc2X3dGendtVTZ0emFpZGpQeDYtX3ROemZYcENrWjlaV0dFb3RqNU9VTFBYSkxCbGJMbDgzdVllYmRkSkhRLUdic0dkQVZYTHltcERvS1dJYVBxQ19IXzNpNU9Fa0FNYW5xeWd6RDVhTUNPd242cDJzV0VVTV9ka3lmM0o1X2U3d01Zdk9GbTJMVVl6UHVYRTRDMGVLdmZabVk2c0ctaVd2UQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-17T11:50:14+00:00",
+    "score": 8.44,
     "duplicates": 0
    },
    {
@@ -2775,17 +2800,8 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWUZmTTFWUG1hN2NaMUdLcHhubXFfdjBhQWU2MVpBNHVBTldyMUFCNWF1bFVWN1N3eVB1eUVpX2oydWF5SnJTV3FJdDMzNWU3dWI5b1QtYm1DVXV4NzV0QnB2d1I4M2hBSm01Mnp4MTkwRS0tNmdjLUhVa2J2b2xod3dodDBIQm5vZmMwcVpfblVLSnFKZ2FkTXRjRTNPTWpnU1VrVW5BeVlWUWtzSUpfbXVqVkJYWmszUUpXRG1pUjh5TmtrMXhRV3l3VkdmcVE4WUdaZDBR?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-17T08:21:11+00:00",
-    "score": 7.4,
+    "score": 7.36,
     "duplicates": 1
-   },
-   {
-    "id": "acd4999f98",
-    "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-    "link": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-17T10:57:12+00:00",
-    "score": 7.34,
-    "duplicates": 0
    },
    {
     "id": "1ce0e8f3c1",
@@ -2793,7 +2809,7 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-17T10:30:00+00:00",
-    "score": 7.26,
+    "score": 7.22,
     "duplicates": 0
    },
    {
@@ -2802,7 +2818,7 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDVGMERNYjdldExJN2hESGR6LWFDWWxNb0xMX3BDb0hubG9hS0xJbDFfRFlZTDlmR3JRUW5Pbml5NDR6UzFTYmFPM0VLVHkzQVA3NTFYYXlZMHZjYUptaUtpRjdzVzlpZUlhbkZZaWdMMXVfYUxhOUYyS00zcmU2R2t2RlBUdWVXNFBzRm4zY1FCUlVkUDFRa05NYkU3UQ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-17T10:11:21+00:00",
-    "score": 7.21,
+    "score": 7.17,
     "duplicates": 0
    },
    {
@@ -2811,7 +2827,16 @@
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPV0E4X3lURkNsSnFFR1BsTldoLWpRcE9FYjhQbGpGa2Vwd216MzlXbGtvLTlRbWxYVlRMd0NVck1jUUQzTWJIQnFERzNMcV81dXI4aTdjTXJ0S2wwb3pjZWZWUVdkQUYxWUpmWEJyY1dRRnZ2amRxbTR3Ukk2YjdyRGQ2Tm82QkJwSG9hTmRMUzBlYTgzai1TSHBFcjREcEJQSGtNNzNwR3VNZkszd3JmVHZDT1AxVHRSNk5nR1RYVEdQUHdVa2U3Nk5KazMxODI4Z1hROTRBNlhkd1V0V3pMTThycG0wMW5nNV9JbUJmTVVhN291djgwdWFkMA?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-17T10:00:00+00:00",
-    "score": 7.18,
+    "score": 7.14,
+    "duplicates": 0
+   },
+   {
+    "id": "7c8a913f09",
+    "title": "Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive rally, pushing the U.S. dollar to its highest level since Trump announced tariffs. - 富途牛牛",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWkV1SVQ5THRSZVI1b2liVFA4a2Vrbkk1bEQ3Y0NRLUEtZFhjaUhaSURyRjI1MjFFWHFxc19vZDhldzJqQWo3b0dZVXJsTjVLeWtGNGtQUXFKWk9JVTNnWjQwS2RKQ1Jjb2FfX3hKWURwbUtaRGNaVzRlN0ktcGRwaDNubGhkWDdmTGlLV05QaG9Sd2ZYRW5ER3ppQlA0eC1fWlhSMEhlOTc2UQ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-16T22:00:00+00:00",
+    "score": 7.0,
     "duplicates": 0
    },
    {
@@ -2820,7 +2845,7 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYThZdVhDTzdpTkZPSG9GdGhRT0x3QVBwU2JZYWVqeHQ2MmswYzdwaUxSTWh3Z2VIUDAyYXFEZnE4cXQ3bWNwZU1Sam1ROUFseUlNVENtWFBuYlVEU05Zbzd2R05GcERvcTY0WEZCSVZ1WWhvMHpabjVSWjhNdjZMTXAzdVVQRElnTDNlbUNqZDdoUXk4aWc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-17T10:09:12+00:00",
-    "score": 6.7,
+    "score": 6.66,
     "duplicates": 0
    },
    {
@@ -2829,7 +2854,7 @@
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN0ZaYldwZWlVQWZIdVFQZzB0ZVlBZTJZQ21nejJlUFJIeHN2SWVrSl9XRHFYNkU0ZHlWSmRNSjlPUlh6UldCVnRZSUR0NHFSLU5adE92QWdwZkNtYVRtU0ViczFjUnBZU3JqSjlqazQ2emFWb1RscnJEMV9jZGtKWGppTmhuRk0telBabWY4eGxsYjR5Z0JBbk5JU2ktcU8xN25sWkhhTGdqc25ydUpKZ2RwOXF3Ykp0T0M1NEhkeTlWcElzTERDZXRKNmFMUjNBemFxam91Mk8yY01qS3BR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-17T06:26:00+00:00",
-    "score": 6.58,
+    "score": 6.54,
     "duplicates": 0
    },
    {
@@ -2838,17 +2863,8 @@
     "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-17T11:40:02+00:00",
-    "score": 6.46,
+    "score": 6.41,
     "duplicates": 0
-   },
-   {
-    "id": "8d76c49741",
-    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Expands White House AI Accord — MU, LEN, NKE, XOM in Focus - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNDJvTFhlTEtCYy11ZVhGSElhQ2RNblI2dnZVLWRxV1BpTkQ5U3R6REJzR1FJN3JDOGRSaTR3WTZFbE9fbUlEOUNySHYwZ0FvSy1XM3lzbzV2YmlYTVctNzNrUUp3bVB0NjRGeHVrYjFVMjVTd3VaenF4RnlUWnRVWXIyOGNEdnM0XzJoUDM3bkswN2dDY3RfUDkxUzJPMWIzMFRpUXgzNTNhQXp1c0duemppaktVaUVZNFBudmwxdkJSV0EtWWxkaG84QUhzOXpnRWd1Slc1MGpvMTQxUS1uZEVGaXFVMkloaDhvdllMLXlTNkhyTXVuV3M3RFdDRWpN?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-17T10:09:44+00:00",
-    "score": 6.21,
-    "duplicates": 1
    }
   ],
   "summary": {
@@ -2856,8 +2872,8 @@
     "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - Nasdaq [5a3211effb]",
     "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus - Livemint [246dd1d2ef]",
     "Stock Futures Rise Ahead of ECB Rate Hike, but Lagarde’s Outlook Is the Real Test - FXEmpire [496c35431e]",
-    "Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS [c27677a4eb]",
-    "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China [acd4999f98]"
+    "US stocks to watch today, December 17: Nvidia jumps over 5% as Dow, S&P 500 and Nasdaq futures rally, Nasdaq-100 leads with 1.88% gain ahead of Lutnick testimony - The Economic Times [d63a7374f8]",
+    "Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS [c27677a4eb]"
    ],
    "backend": "none",
    "model": null,
