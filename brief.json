@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-17T12:26:00.934791+00:00",
-  "generated_at_local": "Thu 17 Dec 2026 08:26 AST",
+  "generated_at_utc": "2026-12-17T12:41:14.630973+00:00",
+  "generated_at_local": "Thu 17 Dec 2026 08:41 AST",
   "trading_day": "2026-12-17",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -91,7 +91,7 @@
    "time_utc": "2026-12-17T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "1h 03m",
+   "in": "48 min",
    "consensus": "12.3",
    "prior": "6.3"
   },
@@ -102,10 +102,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-17",
-   "as_of_utc": "2026-12-17T12:26:00.934791+00:00",
+   "as_of_utc": "2026-12-17T12:41:14.630973+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7124.25,
+   "last_price": 7121.5,
    "levels": [
     {
      "tag": "wh",
@@ -129,18 +129,18 @@
      "note": ""
     },
     {
+     "tag": "onh",
+     "label": "Overnight high",
+     "price": 7129.5,
+     "group": "overnight",
+     "note": "since 18:00 ET, 792 bars"
+    },
+    {
      "tag": "pwh",
      "label": "Prior-week high",
      "price": 7128.75,
      "group": "week",
      "note": "1 session(s) of data — PARTIAL"
-    },
-    {
-     "tag": "onh",
-     "label": "Overnight high",
-     "price": 7125.5,
-     "group": "overnight",
-     "note": "since 18:00 ET, 776 bars"
     },
     {
      "tag": "rn_minor_up",
@@ -159,7 +159,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7084.6,
+     "price": 7085.78,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -249,14 +249,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-17T12:15:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-17T12:31:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 1574422.0,
     "prior_day": "2026-12-16",
     "prior_day_rth_range": 109.75,
-    "overnight_range": 96.25,
-    "gap_vs_prior_close": 93.0,
+    "overnight_range": 100.25,
+    "gap_vs_prior_close": 90.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 131.8,
     "atr_days": 14,
@@ -1428,20 +1428,28 @@
     {
      "t": "2026-12-17T12:15:00+00:00",
      "o": 7121.5,
-     "h": 7125.0,
+     "h": 7129.5,
      "l": 7121.25,
-     "c": 7124.25,
-     "v": 295.0
+     "c": 7122.75,
+     "v": 5469.0
+    },
+    {
+     "t": "2026-12-17T12:30:00+00:00",
+     "o": 7122.75,
+     "h": 7123.25,
+     "l": 7120.25,
+     "c": 7121.5,
+     "v": 666.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-17",
-   "as_of_utc": "2026-12-17T12:26:00.934791+00:00",
+   "as_of_utc": "2026-12-17T12:41:14.630973+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27046.0,
+   "last_price": 27019.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1460,14 +1468,14 @@
     {
      "tag": "onh",
      "label": "Overnight high",
-     "price": 27054.0,
+     "price": 27064.5,
      "group": "overnight",
-     "note": "since 18:00 ET, 777 bars"
+     "note": "since 18:00 ET, 792 bars"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 27054.0,
+     "price": 27064.5,
      "group": "week",
      "note": "since 2026-12-14"
     },
@@ -1488,7 +1496,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 26797.96,
+     "price": 26802.44,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1585,14 +1593,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-17T12:16:00+00:00",
-    "last_bar_age_min": 10.0,
+    "last_bar_utc": "2026-12-17T12:31:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 534681.0,
     "prior_day": "2026-12-16",
     "prior_day_rth_range": 584.25,
-    "overnight_range": 553.5,
-    "gap_vs_prior_close": 532.5,
+    "overnight_range": 564.0,
+    "gap_vs_prior_close": 506.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 722.12,
     "atr_days": 14,
@@ -2764,10 +2772,18 @@
     {
      "t": "2026-12-17T12:15:00+00:00",
      "o": 27030.75,
-     "h": 27049.25,
-     "l": 27029.0,
-     "c": 27046.0,
-     "v": 304.0
+     "h": 27064.5,
+     "l": 27024.75,
+     "c": 27025.5,
+     "v": 2330.0
+    },
+    {
+     "t": "2026-12-17T12:30:00+00:00",
+     "o": 27026.75,
+     "h": 27028.5,
+     "l": 27013.25,
+     "c": 27019.75,
+     "v": 218.0
     }
    ]
   }
@@ -2775,12 +2791,30 @@
  "news": {
   "headlines": [
    {
-    "id": "5a3211effb",
+    "id": "246dd1d2ef",
+    "title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPczZLWlNoZTV3S2JKdDRpbFBEOVpMX3FNbFFtWmJmSTl4UWpmM1o4QS11dFBqSDRQbldzeDdrUmNFNGY1b1hrbWVFOEVwRVVidjMxa0ZUcnMtVW9kaE9JUnNRMVNRWWZqd3FrTmJfVjBPTWlKVVFTbUtXc0plZE5MLVpKZXBrSU1xUzNtZ1pHRnU1c2p3Ul9OMV9LQzdkak1BdFlKcVhkVlpBUlFmMmVaSEJBVmZWamg5Qy05Zmt4VUJDYTRxNkxMeGkzUFVwYnB1NklaZm9XOFhhbUF1S2syQjlpa00tZTRCeDhiSGlYc1NIU1pNXzAwUk93RGhmWWtQUXhmU0Q0Y2dNWWdh0gGSAkFVX3lxTE5LTHkxWkE5eGZLakR6V3hmb2h0WWRHRFplWmc2UmpLM1N1WVZYZUd3eFZuQkhxeUUtRTFCMmlscTV3Nkh6dTdhZmg2QjMzc2ZZRGg0b0w2RF8tSllpVld5OWxDRGprWHBNelg3RVZteHFsLVN1aHc1WVJzbFRtOFRYVDM5cGFGVXNvVlBwUnpkRGQyeExhMFJueWt2WEpld2lDbUtlQmlUUUNHbl9MYzJBWDM5eDJaQnhoMnl2ZjlIdWNYV1NhZUQ0eDcyYTY0YzF1VE9RMnpNYk9vTzNDVW9Gbm5JeUxjejlBelFkRlR6TWdHcDZpS1FKT3RfNHdJeFRZdVE1WFdFTHctNkNGMHhpaEE?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-17T10:34:12+00:00",
+    "score": 9.15,
+    "duplicates": 0
+   },
+   {
+    "id": "5f98438747",
     "title": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - Nasdaq",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnBPdjRpdXFpOXFZVGw2bktGTVhER0tpeWR1UDBuRFBNMEZCdG1KX2F3WEZkazFXNTZGRF9MMHZTQmZhZEZ3S1dVeDB4NF9zeTM2X09NMmVfM081VFNwdEkzbUVxSUxIazZiZEdLYWl2SW4xV0dxWGJNZFBsMXllZ2VtbjhoNHVHempqSGVKRTJBU2N6Q3lIUEV0MmxCcUxrUEJn?oc=5",
-    "source": "gnews_fed",
+    "source": "gnews_macro",
     "published_utc": "2026-12-17T09:22:00+00:00",
-    "score": 8.99,
+    "score": 8.95,
+    "duplicates": 0
+   },
+   {
+    "id": "496c35431e",
+    "title": "Stock Futures Rise Ahead of ECB Rate Hike, but Lagarde’s Outlook Is the Real Test - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHJyeUtaX2FLTjM5R0FaV2NpNTRYVm1NeEVoRjV0eGloUzR3ZE8wYUtNdDdfN2lSRzRMUk13U0F2TGdvcXRaa2t1Mm5UMVgyMHFZWG1CV2VkV21ibklkbmU3Nl9ucGFnT29FZkprNXlRdzJRbjFFOXBud0FQYjBJMmpzZldhMHpoMGJHVkxNRFRzbUhTWEV3N0JObTAyekg1aGhBLVczcVVfTFU2NHVQOUxzVmp1TzZaajBzQkJ5ZUgyYURmUTdza2pR?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-17T10:27:04+00:00",
+    "score": 8.63,
     "duplicates": 0
    },
    {
@@ -2789,7 +2823,52 @@
     "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-17T12:15:00+00:00",
-    "score": 8.47,
+    "score": 8.43,
+    "duplicates": 0
+   },
+   {
+    "id": "df85497c13",
+    "title": "US stocks to watch today, December 17: Nvidia jumps over 5% as Dow, S&P 500 and Nasdaq futures rally, Nasd - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVG95ak9wa2lnajhuYnhfVkVHWDM2WFJ1UHVUd2Q0Tzl4LWo2b1RrUWpQay0zczJ3c1N0U3h5bEpZdXhPbkwyOGx1UTdFV3MyVFFrRVc2YWg0ZjU4WnZKQk1FSWZjWC02alp6V3dPUU5NYWFYdXI2bVZTNE9IUVdlSUVBaG1zdURBSzJiNW9DNGRrZkxGelF3N0VHcWlLTFNkeVNsMEc2X3dGendtVTZ0emFpZGpQeDYtX3ROemZYcENrWjlaV0dFb3RqNU9VTFBYSkxCbGJMbDgzdVllYmRkSkhRLUdic0dkQVZYTHltcERvS1dJYVBxQ19IXzNpNU9Fa0FNYW5xeWd6RDVhTUNPd242cDJzV0VVTV9ka3lmM0o1X2U3d01Zdk9GbTJMVVl6UHVYRTRDMGVLdmZabVk2c0ctaVd2UdIBywJBVV95cUxNSjdPM2dEUG9Xa1h6M2RKcV9rV0lkMzljQV9EXzc2cWoxaHAwR1lPanVoc1pub3QtZkJGSGhHdTYwc3B5UFo0bmVYM1I0ckhuX2lYZUFKb0lzVUNnNFg0cmNnVmVMczhxVmRZYTVMTWpEQmtyUk1iNnJ4UzZVZFg2c1dzSUVVZVcyMHJ2TGg2VFkybl9oaUN6NjJMOTlFeVJZUUFQS1NaQnFidU1ZQ01pSXVlZGJaVTBudmt5T2VNcDBoN1VmaUQyOFhPTmUyMGNYZi1XTTc2WjVtRkZUNTJCM2xoYmZTR0NNUkF4RmQwdXBFQmd2UG5Ld1kzRWNtc3djVFN3NlFoaXJIWHRyVmxZVjBDRDBHRjJUVEszRVliUlloYzBGY2xSb1pFUVA3eC0wcTBTNGFFMThHams0VDNBWjVHV1pPclRMR2RB?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-17T11:50:14+00:00",
+    "score": 8.36,
+    "duplicates": 0
+   },
+   {
+    "id": "1e02d5c07d",
+    "title": "U.S. Stock Futures Surge as Chip Rally Resumes Amid Rate Hikes - Eurasia Business News",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeGliVVY5NFNoZVpBNXZGS3dIckpGUkhTcXRlVkxCVkM0X2ZsMmtPd2lVVXdiaGp0djd5QlBOX3pLQXgtRlJMRTFtY2JKM28xLW5IRDVrY1V0dVN3ZmdxX1ZwV1lJbXNxN0NUcDZWUEpYT2dBNnpsS1Q3MnJibmNkRVhoVllTUV9oWXpvOWJqRVNGZFNnNXZKUG5QSGtEanFYVl9IbHVQR1RVbmdIMlkyajdWMWw3bkJoTHhsa0hFU1lGMkhjQ3lkRkwxVWdzblV0OUxGZTNOMk9Hbm1QMjNtNFZ5RU0?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-17T12:40:36+00:00",
+    "score": 7.5,
+    "duplicates": 0
+   },
+   {
+    "id": "1ce0e8f3c1",
+    "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-17T10:30:00+00:00",
+    "score": 7.14,
+    "duplicates": 0
+   },
+   {
+    "id": "7ac1db33c3",
+    "title": "The Fed’s Real Target May Not Be Inflation - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDVGMERNYjdldExJN2hESGR6LWFDWWxNb0xMX3BDb0hubG9hS0xJbDFfRFlZTDlmR3JRUW5Pbml5NDR6UzFTYmFPM0VLVHkzQVA3NTFYYXlZMHZjYUptaUtpRjdzVzlpZUlhbkZZaWdMMXVfYUxhOUYyS00zcmU2R2t2RlBUdWVXNFBzRm4zY1FCUlVkUDFRa05NYkU3UQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-17T10:11:21+00:00",
+    "score": 7.08,
+    "duplicates": 0
+   },
+   {
+    "id": "01f3454ad7",
+    "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike - Bedford Gazette",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPV0E4X3lURkNsSnFFR1BsTldoLWpRcE9FYjhQbGpGa2Vwd216MzlXbGtvLTlRbWxYVlRMd0NVck1jUUQzTWJIQnFERzNMcV81dXI4aTdjTXJ0S2wwb3pjZWZWUVdkQUYxWUpmWEJyY1dRRnZ2amRxbTR3Ukk2YjdyRGQ2Tm82QkJwSG9hTmRMUzBlYTgzai1TSHBFcjREcEJQSGtNNzNwR3VNZkszd3JmVHZDT1AxVHRSNk5nR1RYVEdQUHdVa2U3Nk5KazMxODI4Z1hROTRBNlhkd1V0V3pMTThycG0wMW5nNV9JbUJmTVVhN291djgwdWFkMA?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-17T10:00:00+00:00",
+    "score": 7.05,
     "duplicates": 0
    },
    {
@@ -2798,98 +2877,35 @@
     "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-17T12:00:01+00:00",
-    "score": 7.43,
-    "duplicates": 1
-   },
-   {
-    "id": "7c8a913f09",
-    "title": "Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive rally, pushing the U.S. dollar to its highest level since Trump announced tariffs. - 富途牛牛",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWkV1SVQ5THRSZVI1b2liVFA4a2Vrbkk1bEQ3Y0NRLUEtZFhjaUhaSURyRjI1MjFFWHFxc19vZDhldzJqQWo3b0dZVXJsTjVLeWtGNGtQUXFKWk9JVTNnWjQwS2RKQ1Jjb2FfX3hKWURwbUtaRGNaVzRlN0ktcGRwaDNubGhkWDdmTGlLV05QaG9Sd2ZYRW5ER3ppQlA0eC1fWlhSMEhlOTc2UQ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-16T22:00:00+00:00",
-    "score": 7.0,
+    "score": 6.89,
     "duplicates": 0
    },
    {
-    "id": "c27677a4eb",
+    "id": "f154174f1e",
     "title": "Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWUZmTTFWUG1hN2NaMUdLcHhubXFfdjBhQWU2MVpBNHVBTldyMUFCNWF1bFVWN1N3eVB1eUVpX2oydWF5SnJTV3FJdDMzNWU3dWI5b1QtYm1DVXV4NzV0QnB2d1I4M2hBSm01Mnp4MTkwRS0tNmdjLUhVa2J2b2xod3dodDBIQm5vZmMwcVpfblVLSnFKZ2FkTXRjRTNPTWpnU1VrVW5BeVlWUWtzSUpfbXVqVkJYWmszUUpXRG1pUjh5TmtrMXhRV3l3VkdmcVE4WUdaZDBR?oc=5",
-    "source": "gnews_fed",
+    "source": "gnews_macro",
     "published_utc": "2026-12-17T08:21:11+00:00",
-    "score": 6.82,
+    "score": 6.78,
     "duplicates": 0
    },
    {
-    "id": "a4a6f4f59b",
-    "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-17T11:40:02+00:00",
-    "score": 6.37,
-    "duplicates": 0
-   },
-   {
-    "id": "6cfc4b44c6",
-    "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
-    "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-    "source": "marketwatch_top",
-    "published_utc": "2026-12-17T11:26:00+00:00",
-    "score": 5.83,
-    "duplicates": 0
-   },
-   {
-    "id": "45a4132428",
-    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-    "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-17T10:07:29+00:00",
-    "score": 5.62,
-    "duplicates": 0
-   },
-   {
-    "id": "f88a264c6b",
-    "title": "The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results (SPY) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1HdlQ4ZTVvNmxJVnlma0JWdlRqNXR6QzJYS2xpSkZxd1Jla1pFaXNXaDVsN1Q4RzJ6TllJejNwNm1KSzJHUkpRY1hsMGhIT01Ebnk3a1pTbHhaU3VuakVpYlpFbzZmSnJ1Z3FMUmYxTW1VdGJ3bmk1eFRzdHBhbGZHOWFTWTVuS2VjcFJWcEF4SnVjdXNmc2phVkpaS2Q1NHVhaVQ0N2pKS0tTT0p1aU1iQ283SGt2S0p6ZkRRT3o2QQ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-17T00:46:31+00:00",
-    "score": 5.56,
-    "duplicates": 1
-   },
-   {
-    "id": "54656ee528",
-    "title": "Dow Erases 2026 Gains, Falling 1.62% as Hot Core PPI Fuels Fed Rate-Hike Bets - Latin Times",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDFNQnBRY2tSSXhVTi02bUVBNWhhQUg1ODVSVDNKZzBHUkV2Y29BcWtMeGw4TWxzcU10bHJ2OHU1dWVkNEVXMlZ4OV9ZcEF3OEdHQ0M0Vk5HdUpkVGoxLWh4MVhIRnktTmtFdGJTZ3Rwc2JmUDlpTDJBa0R6cTA3NlY5ZmlXbEJzT254dGxoV2U?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-17T03:38:29+00:00",
-    "score": 5.53,
-    "duplicates": 0
-   },
-   {
-    "id": "5502f178c2",
-    "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
-    "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
-    "source": "marketwatch_top",
-    "published_utc": "2026-12-17T11:26:00+00:00",
-    "score": 5.33,
-    "duplicates": 0
-   },
-   {
-    "id": "f277884e2e",
-    "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-16T19:54:35+00:00",
-    "score": 5.0,
+    "id": "239a247f08",
+    "title": "US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYThZdVhDTzdpTkZPSG9GdGhRT0x3QVBwU2JZYWVqeHQ2MmswYzdwaUxSTWh3Z2VIUDAyYXFEZnE4cXQ3bWNwZU1Sam1ROUFseUlNVENtWFBuYlVEU05Zbzd2R05GcERvcTY0WEZCSVZ1WWhvMHpabjVSWjhNdjZMTXAzdVVQRElnTDNlbUNqZDdoUXk4aWc?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-17T10:09:12+00:00",
+    "score": 6.58,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - Nasdaq [5a3211effb]",
+    "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus - Livemint [246dd1d2ef]",
+    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - Nasdaq [5f98438747]",
+    "Stock Futures Rise Ahead of ECB Rate Hike, but Lagarde’s Outlook Is the Real Test - FXEmpire [496c35431e]",
     "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters. [d22244f663]",
-    "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears [8b21856a00]",
-    "Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive rally, pushing the U.S. dollar to its highest level since Trump announced tariffs. - 富途牛牛 [7c8a913f09]",
-    "Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS [c27677a4eb]"
+    "US stocks to watch today, December 17: Nvidia jumps over 5% as Dow, S&P 500 and Nasdaq futures rally, Nasd - The Economic Times [df85497c13]"
    ],
    "backend": "none",
    "model": null,
