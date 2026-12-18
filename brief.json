@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-18T14:43:07.424269+00:00",
-  "generated_at_local": "Fri 18 Dec 2026 10:43 AST",
+  "generated_at_utc": "2026-12-18T14:58:22.297521+00:00",
+  "generated_at_local": "Fri 18 Dec 2026 10:58 AST",
   "trading_day": "2026-12-18",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-18T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "16 min",
+   "in": "1 min",
    "consensus": "55.8",
    "prior": "55.7"
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T14:43:07.424269+00:00",
+   "as_of_utc": "2026-12-18T14:58:22.297521+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7252.0,
+   "last_price": 7284.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -104,6 +104,20 @@
      "note": ""
     },
     {
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 7287.25,
+     "group": "today",
+     "note": "so far"
+    },
+    {
+     "tag": "wh",
+     "label": "Week high",
+     "price": 7287.25,
+     "group": "week",
+     "note": "since 2026-12-14"
+    },
+    {
      "tag": "pgh",
      "label": "Prior Globex-session high",
      "price": 7276.75,
@@ -111,15 +125,8 @@
      "note": "full 18:00→17:00 session"
     },
     {
-     "tag": "wh",
-     "label": "Week high",
-     "price": 7276.75,
-     "group": "week",
-     "note": "since 2026-12-14"
-    },
-    {
-     "tag": "rn_minor_up",
-     "label": "Round 25 above",
+     "tag": "rn_minor_dn",
+     "label": "Round 25 below",
      "price": 7275.0,
      "group": "round",
      "note": ""
@@ -130,13 +137,6 @@
      "price": 7273.75,
      "group": "overnight",
      "note": "since 18:00 ET, 919 bars"
-    },
-    {
-     "tag": "tdh",
-     "label": "Today's RTH high",
-     "price": 7273.75,
-     "group": "today",
-     "note": "so far"
     },
     {
      "tag": "pdh",
@@ -181,18 +181,18 @@
      "note": ""
     },
     {
-     "tag": "tdl",
-     "label": "Today's RTH low",
-     "price": 7249.75,
-     "group": "today",
-     "note": ""
-    },
-    {
      "tag": "onvwap",
      "label": "Overnight VWAP",
      "price": 7242.97,
      "group": "overnight",
      "note": "typical-price VWAP"
+    },
+    {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 7242.25,
+     "group": "today",
+     "note": ""
     },
     {
      "tag": "onl",
@@ -245,8 +245,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T14:33:00+00:00",
-    "last_bar_age_min": 10.1,
+    "last_bar_utc": "2026-12-18T14:48:00+00:00",
+    "last_bar_age_min": 10.4,
     "market_state": "open",
     "profile_volume": 1419890.0,
     "prior_day": "2026-12-17",
@@ -1496,20 +1496,28 @@
     {
      "t": "2026-12-18T14:30:00+00:00",
      "o": 7265.75,
-     "h": 7273.75,
-     "l": 7249.75,
-     "c": 7252.0,
-     "v": 50403.0
+     "h": 7277.25,
+     "l": 7242.25,
+     "c": 7277.25,
+     "v": 126261.0
+    },
+    {
+     "t": "2026-12-18T14:45:00+00:00",
+     "o": 7277.25,
+     "h": 7287.25,
+     "l": 7272.5,
+     "c": 7284.0,
+     "v": 18682.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T14:43:07.424269+00:00",
+   "as_of_utc": "2026-12-18T14:58:22.297521+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27567.25,
+   "last_price": 27724.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1519,18 +1527,39 @@
      "note": "ATR over 14 days"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 27800.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 27750.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 27732.25,
+     "group": "today",
+     "note": "so far"
+    },
+    {
+     "tag": "wh",
+     "label": "Week high",
+     "price": 27732.25,
+     "group": "week",
+     "note": "since 2026-12-14"
+    },
+    {
      "tag": "pgh",
      "label": "Prior Globex-session high",
      "price": 27724.25,
      "group": "prior_day",
      "note": "full 18:00→17:00 session"
-    },
-    {
-     "tag": "wh",
-     "label": "Week high",
-     "price": 27724.25,
-     "group": "week",
-     "note": "since 2026-12-14"
     },
     {
      "tag": "pdh",
@@ -1547,6 +1576,13 @@
      "note": "70 % value area"
     },
     {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 27700.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "pdc",
      "label": "Prior-day close (16:00 bar)",
      "price": 27697.5,
@@ -1561,25 +1597,11 @@
      "note": "since 18:00 ET, 919 bars"
     },
     {
-     "tag": "tdh",
-     "label": "Today's RTH high",
-     "price": 27642.0,
-     "group": "today",
-     "note": "so far"
-    },
-    {
      "tag": "poc",
      "label": "Prior-day POC",
      "price": 27606.5,
      "group": "profile",
      "note": "2026-12-17 RTH, bin 1.0"
-    },
-    {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 27600.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "rtho",
@@ -1589,24 +1611,10 @@
      "note": "09:30 bar open"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 27550.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "tdl",
      "label": "Today's RTH low",
-     "price": 27547.75,
+     "price": 27519.25,
      "group": "today",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 27500.0,
-     "group": "round",
      "note": ""
     },
     {
@@ -1667,8 +1675,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T14:33:00+00:00",
-    "last_bar_age_min": 10.1,
+    "last_bar_utc": "2026-12-18T14:48:00+00:00",
+    "last_bar_age_min": 10.4,
     "market_state": "open",
     "profile_volume": 456864.0,
     "prior_day": "2026-12-17",
@@ -2918,10 +2926,18 @@
     {
      "t": "2026-12-18T14:30:00+00:00",
      "o": 27584.75,
-     "h": 27642.0,
-     "l": 27547.75,
-     "c": 27567.25,
-     "v": 16524.0
+     "h": 27706.5,
+     "l": 27519.25,
+     "c": 27705.5,
+     "v": 50402.0
+    },
+    {
+     "t": "2026-12-18T14:45:00+00:00",
+     "o": 27706.0,
+     "h": 27732.25,
+     "l": 27667.25,
+     "c": 27724.5,
+     "v": 7182.0
     }
    ]
   }
@@ -2933,7 +2949,7 @@
     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
     "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
     "source": "cnbc_markets",
-    "published_utc": "2026-12-18T14:32:22+00:00",
+    "published_utc": "2026-12-18T14:48:16+00:00",
     "score": 10.47,
     "duplicates": 2
    },
@@ -2943,7 +2959,7 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTER4WXM5RDFGR05IN2JtWjU1NVZFVlRZMmlRcVpzR0NHZkRnLXNNZ2ZCbjBUWmpSb2lQdEpBWGF2OVJkM3pKQ1h5dWVLT3R4ai0tTzd5YUhzV1k3a3ZzcVZvdWZ2cHRkYVhXQWI0Y3IxSk9iV29IUi1LUlRTM3lseUVZcmx3c3hPNS1hXzFPRXE0Y3lISkNJMlVpMDdwcC1EOVFNRjlXVWxHTUVrWVlJNG9Pem9VcFUzTUc3UVFDWTA0VlJrX2JadW9XVnFxeVdfV3c?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T13:53:12+00:00",
-    "score": 9.86,
+    "score": 9.82,
     "duplicates": 0
    },
    {
@@ -2952,7 +2968,7 @@
     "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-18T12:13:00+00:00",
-    "score": 8.58,
+    "score": 8.54,
     "duplicates": 0
    },
    {
@@ -2961,7 +2977,7 @@
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZEtvRkc3OFRPbEZNNkdwX0xWWDJqREhDMnktWTRzZXRKOVFfUWJRdkprRHRqV2tRZE9UTGNDOXdvaGQ5MHRrX1EzRm45QnNxT3BTdm5DRnoyNl9KdWc4anRteGVfSXRsU2g1NEhHM0NqLVE1WWhXWTJXZV9JaEgxSUpYczFodDRrSGFKVFVDYnROYWdPUTJoVkdOUjJwU1Mxck1jUjlkOHJMajVRV0dsSkFsR2NMb2s3dUtlMy1DclBqeVd2Rkp4dEd3RHN2TWxmdkV5b0Z2Y29QVmpDc1RmNHJwUC15SlBfWWNjbDh0aGg4cURQSGsyQmZfVDZFZmk5Umgwb1V1NU5wdw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T14:06:01+00:00",
-    "score": 8.4,
+    "score": 8.35,
     "duplicates": 0
    },
    {
@@ -2970,7 +2986,7 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRXFpR0FBMnA1Y0t3SjZUT3hkajlzMExNQ2VCMm1vcjZUR1oxa0hDZV82aHgwV3BlRHJMaVFKYzYyWE94NmpvcVgzQ0JyRmJ6SkJacnBVUXNWMFB1SzlDR3hZNXVOWWYwRzZtUkRyQ3RsOUw3VFVWR3BHM2FnQnRYdEg5Wk9tdDhrLUhzcDYyRV9mTVdzZC02XzkwRG1rQVltWms4Nlh6Xy10aldJU3JZbGJ0QWlzY1diSkhsY2p5ZEhFUWhieko2T1BNRUJPSXByZkE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T13:11:28+00:00",
-    "score": 8.25,
+    "score": 8.2,
     "duplicates": 0
    },
    {
@@ -2979,7 +2995,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFloYzlQdlJjSmJkR2lZVE9aeHhnTXN1eFlJWXdRSVBOYWd5TVRQVXo4cGZjTzZiM1RUWGpaMXVEcW16SksxcGVUcDd0V2VZd2hqX1QxWjQzQjd2ZWVFVnlTZUY2R19UVHR4TTVGZktYazFWWjJERDIzX2ZJSUFOMWhDM0FhRl9sYWFFSDd6NGNTbFF0eHp4SUNZZ2pnSzZBUDBhSHlpRHE5OTg?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T09:45:46+00:00",
-    "score": 8.17,
+    "score": 8.13,
     "duplicates": 0
    },
    {
@@ -2988,7 +3004,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDRUU2ZDY2xuRGd2OHlXdDJmdVJHUFB1R0NqYzhuV21CTFpzbVhaUjUzT0s0QXZPYUdURUxjbFY0ZVd2R1MxZjNyeTZucGlWSndFRW5OUkdjSUV2ZmMwXzliSVZhLVBWUXJmM3dQZFIyYzFSZFM1NHdJaXVEME1QeGVhcXFRdUpWOGpnbUVDS1BsWVY5dVBJU29FbWJHSUx4LWU4cUpVbV9lNUZCQ2o4amtxVkxMMThn?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:34:11+00:00",
-    "score": 7.98,
+    "score": 7.93,
     "duplicates": 0
    },
    {
@@ -2997,7 +3013,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T12:58:00+00:00",
-    "score": 7.71,
+    "score": 7.67,
     "duplicates": 1
    },
    {
@@ -3015,7 +3031,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObnhGalNQc2N3SFNSTWpOaTJwcjdfODNGdEVPdHFmMzVjOVpNdGk0RkRwYTMwalFtMFhxdFNGemF5U2ZfV2p1eHB3M0ZqOFl2NDFpQlNmVkhRcXl6V3FoWm5faVRRN01PWmJrcnpFOTA4VHNHMmF5bUxHNUV6N04tT0k0YTRDbTBxMVpXbEJJdDlaeVU3WC05SFVoX2lIRUpLRVczSWlhQUFyRlprUWM0aXRfNWd1SWhq?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T14:11:35+00:00",
-    "score": 7.41,
+    "score": 7.37,
     "duplicates": 0
    },
    {
@@ -3024,16 +3040,16 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-18T11:00:12+00:00",
-    "score": 7.38,
+    "score": 7.34,
     "duplicates": 1
    },
    {
-    "id": "6a4f4e988d",
-    "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORzVLV2JDeHgxQ21HbG1VT3hVWkN3SHVCMmhONlFpTURHaklmVWdXRGwydy1abUZXcW1jRTVUc1E4VzFnSE9MeTJWX1RmUlBBemVUaUtwdjIteENnc19LdElCVDc3dlhxVkRtVGpralhNLTIwQkZHc29KbUFjWlI1US1kMncyNEh2Y25MTTRaVEdKZDZUR1BFMFl4OWU3WUlVdXZuMnp3U2pBNHpPOGlJa2E0QlhVNWIwcEZOTnVHZGI2ejM1SjVXM2dRbmFka2NhSWYtN0M2eE1Sekk?oc=5",
+    "id": "294703bf35",
+    "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results - The Daily News | Texas' Oldest Newspaper",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbnp0aWsxakRVV0M3aGIyLXVXcW92RE45bExHVUthRGpEWlNjSmhOczVMVUZjNFBfYmhFcm1KSjlUeDFoc1Y5eFZJb0xPYzViNURrX3gwWVg5Nkh4SXpHeVdNcXdTWFNRUzB3ZmR0TXVtdXFmM3g1b2V3dnB6cWdSZGtTS0RTMm5lNWNFYlF3WHBKbGU1UEp3azVCbFdyejZwYnR4WVF0LVJ5aVcydlY5RDlRcWkzY245bEV3RS1Bdm5xei1Nc05yODRSTUNZUUhhSzdMOHNtMW1PSzU3Zmo3VVFHODdfakRSc1F2d0lvZ0lwaTdmem1zVG1FeDY0RUk?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-18T10:51:06+00:00",
-    "score": 7.36,
+    "published_utc": "2026-12-18T10:53:39+00:00",
+    "score": 7.32,
     "duplicates": 1
    }
   ],
