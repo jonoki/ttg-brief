@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-18T14:27:52.637094+00:00",
-  "generated_at_local": "Fri 18 Dec 2026 10:27 AST",
+  "generated_at_utc": "2026-12-18T14:43:07.424269+00:00",
+  "generated_at_local": "Fri 18 Dec 2026 10:43 AST",
   "trading_day": "2026-12-18",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "post-data",
+  "run": "intraday",
   "variant": "public"
  },
  "calendar": {
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-18T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "32 min",
+   "in": "16 min",
    "consensus": "55.8",
    "prior": "55.7"
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T14:27:52.637094+00:00",
+   "as_of_utc": "2026-12-18T14:43:07.424269+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7253.0,
+   "last_price": 7252.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -125,6 +125,20 @@
      "note": ""
     },
     {
+     "tag": "onh",
+     "label": "Overnight high",
+     "price": 7273.75,
+     "group": "overnight",
+     "note": "since 18:00 ET, 919 bars"
+    },
+    {
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 7273.75,
+     "group": "today",
+     "note": "so far"
+    },
+    {
      "tag": "pdh",
      "label": "Prior-day high (RTH)",
      "price": 7270.0,
@@ -146,18 +160,18 @@
      "note": "2026-12-17"
     },
     {
+     "tag": "rtho",
+     "label": "Today's RTH open",
+     "price": 7265.75,
+     "group": "today",
+     "note": "09:30 bar open"
+    },
+    {
      "tag": "poc",
      "label": "Prior-day POC",
      "price": 7258.38,
      "group": "profile",
      "note": "2026-12-17 RTH, bin 0.25"
-    },
-    {
-     "tag": "onh",
-     "label": "Overnight high",
-     "price": 7256.75,
-     "group": "overnight",
-     "note": "since 18:00 ET, 907 bars"
     },
     {
      "tag": "rn_major_dn",
@@ -167,9 +181,16 @@
      "note": ""
     },
     {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 7249.75,
+     "group": "today",
+     "note": ""
+    },
+    {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7238.88,
+     "price": 7242.97,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -224,15 +245,15 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T14:17:00+00:00",
-    "last_bar_age_min": 10.9,
+    "last_bar_utc": "2026-12-18T14:33:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 1419890.0,
     "prior_day": "2026-12-17",
     "prior_day_rth_range": 150.0,
-    "overnight_range": 38.25,
-    "gap_vs_prior_close": -14.75,
-    "gap_basis": "last price (pre-market)",
+    "overnight_range": 55.25,
+    "gap_vs_prior_close": -2.0,
+    "gap_basis": "RTH open",
     "atr14": 138.04,
     "atr_days": 14,
     "avg_daily_range": 139.17,
@@ -1467,20 +1488,28 @@
     {
      "t": "2026-12-18T14:15:00+00:00",
      "o": 7248.25,
-     "h": 7253.5,
+     "h": 7273.75,
      "l": 7245.5,
-     "c": 7253.0,
-     "v": 3256.0
+     "c": 7265.75,
+     "v": 46641.0
+    },
+    {
+     "t": "2026-12-18T14:30:00+00:00",
+     "o": 7265.75,
+     "h": 7273.75,
+     "l": 7249.75,
+     "c": 7252.0,
+     "v": 50403.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T14:27:52.637094+00:00",
+   "as_of_utc": "2026-12-18T14:43:07.424269+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27563.0,
+   "last_price": 27567.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1527,9 +1556,16 @@
     {
      "tag": "onh",
      "label": "Overnight high",
-     "price": 27608.75,
+     "price": 27644.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 907 bars"
+     "note": "since 18:00 ET, 919 bars"
+    },
+    {
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 27642.0,
+     "group": "today",
+     "note": "so far"
     },
     {
      "tag": "poc",
@@ -1546,10 +1582,24 @@
      "note": ""
     },
     {
+     "tag": "rtho",
+     "label": "Today's RTH open",
+     "price": 27584.75,
+     "group": "today",
+     "note": "09:30 bar open"
+    },
+    {
      "tag": "rn_minor_dn",
      "label": "Round 50 below",
      "price": 27550.0,
      "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 27547.75,
+     "group": "today",
      "note": ""
     },
     {
@@ -1562,7 +1612,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 27477.46,
+     "price": 27487.07,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1617,15 +1667,15 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T14:17:00+00:00",
-    "last_bar_age_min": 10.9,
+    "last_bar_utc": "2026-12-18T14:33:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 456864.0,
     "prior_day": "2026-12-17",
     "prior_day_rth_range": 727.0,
-    "overnight_range": 237.75,
-    "gap_vs_prior_close": -134.5,
-    "gap_basis": "last price (pre-market)",
+    "overnight_range": 273.0,
+    "gap_vs_prior_close": -112.75,
+    "gap_basis": "RTH open",
     "atr14": 746.25,
     "atr_days": 14,
     "avg_daily_range": 753.68,
@@ -2860,10 +2910,18 @@
     {
      "t": "2026-12-18T14:15:00+00:00",
      "o": 27540.5,
-     "h": 27564.75,
+     "h": 27644.0,
      "l": 27528.5,
-     "c": 27563.0,
-     "v": 738.0
+     "c": 27586.5,
+     "v": 12656.0
+    },
+    {
+     "t": "2026-12-18T14:30:00+00:00",
+     "o": 27584.75,
+     "h": 27642.0,
+     "l": 27547.75,
+     "c": 27567.25,
+     "v": 16524.0
     }
    ]
   }
@@ -2871,12 +2929,21 @@
  "news": {
   "headlines": [
    {
+    "id": "439f94df48",
+    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-18T14:32:22+00:00",
+    "score": 10.47,
+    "duplicates": 2
+   },
+   {
     "id": "113874a32f",
     "title": "New York Fed Pres. John Williams: Expect easing energy, tariffs factors will help cool inflation - CNBC",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTER4WXM5RDFGR05IN2JtWjU1NVZFVlRZMmlRcVpzR0NHZkRnLXNNZ2ZCbjBUWmpSb2lQdEpBWGF2OVJkM3pKQ1h5dWVLT3R4ai0tTzd5YUhzV1k3a3ZzcVZvdWZ2cHRkYVhXQWI0Y3IxSk9iV29IUi1LUlRTM3lseUVZcmx3c3hPNS1hXzFPRXE0Y3lISkNJMlVpMDdwcC1EOVFNRjlXVWxHTUVrWVlJNG9Pem9VcFUzTUc3UVFDWTA0VlJrX2JadW9XVnFxeVdfV3c?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T13:53:12+00:00",
-    "score": 9.9,
+    "score": 9.86,
     "duplicates": 0
    },
    {
@@ -2885,7 +2952,7 @@
     "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-18T12:13:00+00:00",
-    "score": 8.63,
+    "score": 8.58,
     "duplicates": 0
    },
    {
@@ -2894,7 +2961,7 @@
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZEtvRkc3OFRPbEZNNkdwX0xWWDJqREhDMnktWTRzZXRKOVFfUWJRdkprRHRqV2tRZE9UTGNDOXdvaGQ5MHRrX1EzRm45QnNxT3BTdm5DRnoyNl9KdWc4anRteGVfSXRsU2g1NEhHM0NqLVE1WWhXWTJXZV9JaEgxSUpYczFodDRrSGFKVFVDYnROYWdPUTJoVkdOUjJwU1Mxck1jUjlkOHJMajVRV0dsSkFsR2NMb2s3dUtlMy1DclBqeVd2Rkp4dEd3RHN2TWxmdkV5b0Z2Y29QVmpDc1RmNHJwUC15SlBfWWNjbDh0aGg4cURQSGsyQmZfVDZFZmk5Umgwb1V1NU5wdw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T14:06:01+00:00",
-    "score": 8.44,
+    "score": 8.4,
     "duplicates": 0
    },
    {
@@ -2903,7 +2970,7 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRXFpR0FBMnA1Y0t3SjZUT3hkajlzMExNQ2VCMm1vcjZUR1oxa0hDZV82aHgwV3BlRHJMaVFKYzYyWE94NmpvcVgzQ0JyRmJ6SkJacnBVUXNWMFB1SzlDR3hZNXVOWWYwRzZtUkRyQ3RsOUw3VFVWR3BHM2FnQnRYdEg5Wk9tdDhrLUhzcDYyRV9mTVdzZC02XzkwRG1rQVltWms4Nlh6Xy10aldJU3JZbGJ0QWlzY1diSkhsY2p5ZEhFUWhieko2T1BNRUJPSXByZkE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T13:11:28+00:00",
-    "score": 8.29,
+    "score": 8.25,
     "duplicates": 0
    },
    {
@@ -2912,7 +2979,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFloYzlQdlJjSmJkR2lZVE9aeHhnTXN1eFlJWXdRSVBOYWd5TVRQVXo4cGZjTzZiM1RUWGpaMXVEcW16SksxcGVUcDd0V2VZd2hqX1QxWjQzQjd2ZWVFVnlTZUY2R19UVHR4TTVGZktYazFWWjJERDIzX2ZJSUFOMWhDM0FhRl9sYWFFSDd6NGNTbFF0eHp4SUNZZ2pnSzZBUDBhSHlpRHE5OTg?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T09:45:46+00:00",
-    "score": 8.22,
+    "score": 8.17,
     "duplicates": 0
    },
    {
@@ -2921,17 +2988,8 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDRUU2ZDY2xuRGd2OHlXdDJmdVJHUFB1R0NqYzhuV21CTFpzbVhaUjUzT0s0QXZPYUdURUxjbFY0ZVd2R1MxZjNyeTZucGlWSndFRW5OUkdjSUV2ZmMwXzliSVZhLVBWUXJmM3dQZFIyYzFSZFM1NHdJaXVEME1QeGVhcXFRdUpWOGpnbUVDS1BsWVY5dVBJU29FbWJHSUx4LWU4cUpVbV9lNUZCQ2o4amtxVkxMMThn?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:34:11+00:00",
-    "score": 8.02,
+    "score": 7.98,
     "duplicates": 0
-   },
-   {
-    "id": "d6f361f902",
-    "title": "'Exhausting' inflation is stuck at elevated levels, says Fed official - Modern Ghana",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sOVBaeEcwQm0ydVJ0eVoxZ0pVSFNoSUZTOEpPNW9ucjBiNXktZkI2dTUxSGsxcFRFQy1YVDRiclgzeGlxbFZkaEZOZVJ0OVoxcWp3RGVxZG1vQjN4QVdZ0gFcQVVfeXFMTzRpd21oQzUxakFUc185UndZczVPS25RaUVlVlhBb1FDYTIyYUVrQmdmd2U1Z0lPMDQwWmR2d0hVZ1I2VU54M2t0OFZyV0hfUjhielZyQ1JzTEhRV3Q?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-18T13:40:00+00:00",
-    "score": 7.87,
-    "duplicates": 1
    },
    {
     "id": "ecd8cd426c",
@@ -2939,7 +2997,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T12:58:00+00:00",
-    "score": 7.75,
+    "score": 7.71,
     "duplicates": 1
    },
    {
@@ -2957,7 +3015,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObnhGalNQc2N3SFNSTWpOaTJwcjdfODNGdEVPdHFmMzVjOVpNdGk0RkRwYTMwalFtMFhxdFNGemF5U2ZfV2p1eHB3M0ZqOFl2NDFpQlNmVkhRcXl6V3FoWm5faVRRN01PWmJrcnpFOTA4VHNHMmF5bUxHNUV6N04tT0k0YTRDbTBxMVpXbEJJdDlaeVU3WC05SFVoX2lIRUpLRVczSWlhQUFyRlprUWM0aXRfNWd1SWhq?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T14:11:35+00:00",
-    "score": 7.45,
+    "score": 7.41,
     "duplicates": 0
    },
    {
@@ -2966,7 +3024,7 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-18T11:00:12+00:00",
-    "score": 7.42,
+    "score": 7.38,
     "duplicates": 1
    },
    {
@@ -2975,17 +3033,17 @@
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORzVLV2JDeHgxQ21HbG1VT3hVWkN3SHVCMmhONlFpTURHaklmVWdXRGwydy1abUZXcW1jRTVUc1E4VzFnSE9MeTJWX1RmUlBBemVUaUtwdjIteENnc19LdElCVDc3dlhxVkRtVGpralhNLTIwQkZHc29KbUFjWlI1US1kMncyNEh2Y25MTTRaVEdKZDZUR1BFMFl4OWU3WUlVdXZuMnp3U2pBNHpPOGlJa2E0QlhVNWIwcEZOTnVHZGI2ejM1SjVXM2dRbmFka2NhSWYtN0M2eE1Sekk?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T10:51:06+00:00",
-    "score": 7.4,
+    "score": 7.36,
     "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
+    "New York Fed President Williams says AI-driven inflation likely will require higher interest rates [439f94df48]",
     "New York Fed Pres. John Williams: Expect easing energy, tariffs factors will help cool inflation - CNBC [113874a32f]",
     "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead. [c18f30604c]",
     "Kevin Hassett Says Fed May Be ‘Overplaying Their Hand’ On Rates — Sees AI Growth Challenging Traditional Inflation Models - TradingView [5dd96aa3cb]",
-    "US Stock Market Today: S&P 500 Futures Slip As Rising Yields Challenge Rally - Simply Wall St [923fefb191]",
-    "Russia: Inflation pressures keep rate hike risk alive - Commerzbank - FXStreet [932bd571a8]"
+    "US Stock Market Today: S&P 500 Futures Slip As Rising Yields Challenge Rally - Simply Wall St [923fefb191]"
    ],
    "backend": "none",
    "model": null,
