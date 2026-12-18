@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-18T13:11:41.770641+00:00",
-  "generated_at_local": "Fri 18 Dec 2026 09:11 AST",
+  "generated_at_utc": "2026-12-18T13:26:55.192712+00:00",
+  "generated_at_local": "Fri 18 Dec 2026 09:26 AST",
   "trading_day": "2026-12-18",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-18T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "1h 48m",
+   "in": "1h 33m",
    "consensus": "55.8",
    "prior": "55.7"
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T13:11:41.770641+00:00",
+   "as_of_utc": "2026-12-18T13:26:55.192712+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7244.75,
+   "last_price": 7240.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -143,7 +143,7 @@
      "label": "Overnight high",
      "price": 7256.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 831 bars"
+     "note": "since 18:00 ET, 846 bars"
     },
     {
      "tag": "rn_major_up",
@@ -155,7 +155,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7237.32,
+     "price": 7237.56,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -224,14 +224,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T13:01:00+00:00",
-    "last_bar_age_min": 10.7,
+    "last_bar_utc": "2026-12-18T13:16:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 1419890.0,
     "prior_day": "2026-12-17",
     "prior_day_rth_range": 150.0,
     "overnight_range": 38.25,
-    "gap_vs_prior_close": -23.0,
+    "gap_vs_prior_close": -27.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 138.04,
     "atr_days": 14,
@@ -1428,19 +1428,27 @@
      "t": "2026-12-18T13:00:00+00:00",
      "o": 7244.25,
      "h": 7246.5,
-     "l": 7243.25,
-     "c": 7244.75,
-     "v": 677.0
+     "l": 7239.25,
+     "c": 7240.25,
+     "v": 7783.0
+    },
+    {
+     "t": "2026-12-18T13:15:00+00:00",
+     "o": 7240.5,
+     "h": 7241.5,
+     "l": 7238.75,
+     "c": 7240.5,
+     "v": 702.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T13:11:41.770641+00:00",
+   "as_of_utc": "2026-12-18T13:26:55.192712+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27525.5,
+   "last_price": 27514.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1489,7 +1497,7 @@
      "label": "Overnight high",
      "price": 27608.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 831 bars"
+     "note": "since 18:00 ET, 846 bars"
     },
     {
      "tag": "poc",
@@ -1522,7 +1530,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 27471.85,
+     "price": 27473.06,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1577,14 +1585,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T13:01:00+00:00",
-    "last_bar_age_min": 10.7,
+    "last_bar_utc": "2026-12-18T13:16:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 456864.0,
     "prior_day": "2026-12-17",
     "prior_day_rth_range": 727.0,
     "overnight_range": 237.75,
-    "gap_vs_prior_close": -172.0,
+    "gap_vs_prior_close": -183.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 746.25,
     "atr_days": 14,
@@ -2780,10 +2788,18 @@
     {
      "t": "2026-12-18T13:00:00+00:00",
      "o": 27531.5,
-     "h": 27540.0,
-     "l": 27512.0,
-     "c": 27525.5,
-     "v": 191.0
+     "h": 27547.25,
+     "l": 27508.25,
+     "c": 27515.25,
+     "v": 2665.0
+    },
+    {
+     "t": "2026-12-18T13:15:00+00:00",
+     "o": 27516.75,
+     "h": 27522.25,
+     "l": 27511.25,
+     "c": 27514.0,
+     "v": 131.0
     }
    ]
   }
@@ -2800,12 +2816,21 @@
     "duplicates": 0
    },
    {
+    "id": "1f7640373f",
+    "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys - Investor's Business Daily",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-18T13:04:00+00:00",
+    "score": 9.44,
+    "duplicates": 0
+   },
+   {
     "id": "c18f30604c",
     "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
     "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-18T12:13:00+00:00",
-    "score": 8.84,
+    "score": 8.79,
     "duplicates": 0
    },
    {
@@ -2814,8 +2839,17 @@
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnFta0ZNYlMwVVBDbkR4eF9vMzVEM2QxV2ZWdFY1WVhjVG5LUnRYeDRLVXh2d2dfU0JFX2kzWXRKV3RUd3cwWFpRYkE5dVl3RjNUajRTRHU4aXBRbGh3STI0NDBKZ0VuajM3WkdrVEsxbS1BZXlxMW1Cb3dnTzUxQnhkUThjTTlBa2FoUXdab0VNVUw3VTFjN1lUN2tRRFo1NWIzdDFYNFZySVZJcnZCN203c01tbnlPcXU1bThmbUpiUms?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:22:30+00:00",
-    "score": 8.7,
+    "score": 8.65,
     "duplicates": 3
+   },
+   {
+    "id": "923fefb191",
+    "title": "US Stock Market Today: S&P 500 Futures Slip As Rising Yields Challenge Rally - Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRXFpR0FBMnA1Y0t3SjZUT3hkajlzMExNQ2VCMm1vcjZUR1oxa0hDZV82aHgwV3BlRHJMaVFKYzYyWE94NmpvcVgzQ0JyRmJ6SkJacnBVUXNWMFB1SzlDR3hZNXVOWWYwRzZtUkRyQ3RsOUw3VFVWR3BHM2FnQnRYdEg5Wk9tdDhrLUhzcDYyRV9mTVdzZC02XzkwRG1rQVltWms4Nlh6Xy10aldJU3JZbGJ0QWlzY1diSkhsY2p5ZEhFUWhieko2T1BNRUJPSXByZkE?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-18T13:11:28+00:00",
+    "score": 8.46,
+    "duplicates": 0
    },
    {
     "id": "932bd571a8",
@@ -2823,7 +2857,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFloYzlQdlJjSmJkR2lZVE9aeHhnTXN1eFlJWXdRSVBOYWd5TVRQVXo4cGZjTzZiM1RUWGpaMXVEcW16SksxcGVUcDd0V2VZd2hqX1QxWjQzQjd2ZWVFVnlTZUY2R19UVHR4TTVGZktYazFWWjJERDIzX2ZJSUFOMWhDM0FhRl9sYWFFSDd6NGNTbFF0eHp4SUNZZ2pnSzZBUDBhSHlpRHE5OTg?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T09:45:46+00:00",
-    "score": 8.43,
+    "score": 8.39,
     "duplicates": 0
    },
    {
@@ -2832,7 +2866,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDRUU2ZDY2xuRGd2OHlXdDJmdVJHUFB1R0NqYzhuV21CTFpzbVhaUjUzT0s0QXZPYUdURUxjbFY0ZVd2R1MxZjNyeTZucGlWSndFRW5OUkdjSUV2ZmMwXzliSVZhLVBWUXJmM3dQZFIyYzFSZFM1NHdJaXVEME1QeGVhcXFRdUpWOGpnbUVDS1BsWVY5dVBJU29FbWJHSUx4LWU4cUpVbV9lNUZCQ2o4amtxVkxMMThn?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:34:11+00:00",
-    "score": 8.23,
+    "score": 8.19,
     "duplicates": 0
    },
    {
@@ -2841,7 +2875,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T12:58:00+00:00",
-    "score": 7.96,
+    "score": 7.92,
     "duplicates": 1
    },
    {
@@ -2850,7 +2884,7 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-18T11:00:12+00:00",
-    "score": 7.63,
+    "score": 7.59,
     "duplicates": 1
    },
    {
@@ -2863,49 +2897,31 @@
     "duplicates": 0
    },
    {
+    "id": "02d4b00052",
+    "title": "‘Exhausting’ inflation is stuck at elevated levels, says Fed official | CNN Business - CNN",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZFZFN2llNm9uMF9oTTFQeE5HV1dYQ2RyS0YtWXlQVFV5SDlBYzlFcS15MVNGOV9tWmFGOVh1T1B5bGo4WjFzcGx6MUI3eHhCRWw2cVVfdEs2ZXlSWktPSmZVdWFndENYUzN3?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-18T13:00:00+00:00",
+    "score": 7.43,
+    "duplicates": 0
+   },
+   {
     "id": "9c76bdd996",
     "title": "Wall Street's Tech Rally Hits A Triple Drag As Micron Leads Chip Rout; What Nasdaq Futures Are Flashing - NDTV Profit",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2hIMFhleDJhTmpzdS1XQ3ZTdEhzUXd0QXZxWUlRY0loSkU0cG9EdUVyTnVaelV1dDdYUG9tMUh5RlZIUjRKVnNuOUFDc2MzZFYxZlhadWp4NEpaN3NtZ3lkWEg1dlAtaEpZQ3BaQzg1YXdPbVVjQVRpTEdfNkszSEV1cXBlclNGSnM1bGJsNVVZM2NHMEkyREFzaTJXbXZjTUR5WEl1Q1BPYk9wOEZRbHQ2eEdIWjJVYmNmMjZqZHpiWkRTbTVySTAySTVPQ00tbFdxejlQbENUWlVSSmfSAeYBQVVfeXFMTkFCRXV4STVoYk1aQ1NtUWxNMkhvU1ppSTByZWV2TnI2NVJna3JJcERrMkVWOGx6ejM0YkpCUngtdWUzcm5ENUNTc2lDaEtsdW5jUmlhMDRTUGYwaDNLaUphbWl3REU5UTJwOHBIc3BrcGFfamhiZTdTZ1hXTk92bHVhQ0xrWEtTMWxzSFFocEhheTdRV0hNSnh1S0lZUm13dVhIcDdNNXBKWV9ILVBLR0pLbTk2SXpUVGk5LWtDQ1QyNVFzaGhsMHk3dnROOE00U2I2N0gySktTTndYYTdiamxqUGhGUGc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T12:35:02+00:00",
-    "score": 7.4,
-    "duplicates": 0
-   },
-   {
-    "id": "c053de3625",
-    "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Micron Earnings Knock AI Trade Off Course - CoinCodex",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGFzRnp3YkpiUjFVenBYSm44bmVDaWlkM2ZDcHBzX1NhcVlEME9zZTVKa0FqdFpBZ2hDZDlKSWJlZ2tYZDAxWkxyVkVsQko2a2tPVmQyeEJtWDBhXzVvTHRaRG1WWTlJdFYyaGdnM1dwZXhadENuZVdvMlBnQndVRmNkUkFGMk9zTjR2RFZVUkwzWkYzVjEzZ2RCeXVvc21pUUxLMnRPOE02RVJxcm85WG1TaWdzbG5YNG4zbGtwSG9IR3htdFZRQUhlVQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-18T11:52:00+00:00",
-    "score": 7.28,
-    "duplicates": 1
-   },
-   {
-    "id": "68be2943da",
-    "title": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say - investingLive",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQalFZZ0h0ckNFYXlRVTJuVUlad3dvalVjM01aTEJmLU8xZFFfOFdWRXFPUmZpTmkzOGxPc25vdlRlS015NGpVeGU0VGRnUWZkdVNmdFdjVEtXbnRXelotMW94STBOSUhZNnh4VTRUckc4YTVFa1pJN1pZcEdOc0tfWlcyTnRyazdxN2NKUVVaRjAweFZOV2phS28yZHRBR1l6bkN4RGNvaTVoQXJvRzJ0WnlKMFAxdDZCOXdHdVpqejlyeTBDX2JtWnpwY3UydUVmUnZDdkJDTDNmLVQtVlJKRA?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-18T10:55:10+00:00",
-    "score": 7.12,
-    "duplicates": 0
-   },
-   {
-    "id": "b221c9a63d",
-    "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus - Stocktwits",
-    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNa0JuZUh0UnUxSWRlT3VVUDZoaUxTUnZrbDJlWlJQbkwtOHBpYU9xS2lPVDV1SG1mWHFJSGVMc050Zmk3aGhoVVlQOVR2Z2RqNTJPRVZEMlZENTI1UTQ4V1BLbmlxSnctTk5qM1NYSFlBbm1ma21pNGF2SjhqTGo1MTR1UnpZTlZlbkE4cnNFN2Y2MDJlUzFUX3RMby1xMF9MaGhlWWlEQThmaFlvMm1XU3VDdTlWYldla0JXd0x3aG9BMS1Kb3dTYU5NS2tLUEgtaEdmYmE1SDN6WXhnSmZUcks1UlNBNmJ3akptSE90QzJfQUEybnZnNTk3SEtrWHJZeFRuX1hB?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-18T00:29:00+00:00",
-    "score": 7.0,
+    "score": 7.36,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
     "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat [9bd8af9214]",
+    "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys - Investor's Business Daily [1f7640373f]",
     "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead. [c18f30604c]",
     "US stock futures dip as chip rally pauses; Micron, Nike slide after results By Reuters - Investing.com [4806a0709c]",
-    "Russia: Inflation pressures keep rate hike risk alive - Commerzbank - FXStreet [932bd571a8]",
-    "Nasdaq Futures Slip as AI Rally Falters on Micron’s Disappointing Guidance - Barchart.com [2e89a7a01a]"
+    "US Stock Market Today: S&P 500 Futures Slip As Rising Yields Challenge Rally - Simply Wall St [923fefb191]"
    ],
    "backend": "none",
    "model": null,
