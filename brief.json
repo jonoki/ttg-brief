@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-18T15:25:13.748531+00:00",
-  "generated_at_local": "Fri 18 Dec 2026 11:25 AST",
+  "generated_at_utc": "2026-12-18T15:40:28.723764+00:00",
+  "generated_at_local": "Fri 18 Dec 2026 11:40 AST",
   "trading_day": "2026-12-18",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -75,10 +75,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T15:25:13.748531+00:00",
+   "as_of_utc": "2026-12-18T15:40:28.723764+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7290.25,
+   "last_price": 7318.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -90,23 +90,37 @@
     {
      "tag": "rn_major_up",
      "label": "Round 50 above",
-     "price": 7300.0,
+     "price": 7350.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
+     "price": 7325.0,
      "group": "round",
      "note": ""
     },
     {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 7292.75,
+     "price": 7322.0,
      "group": "today",
      "note": "so far"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 7292.75,
+     "price": 7322.0,
      "group": "week",
      "note": "since 2026-12-14"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 50 below",
+     "price": 7300.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pgh",
@@ -114,13 +128,6 @@
      "price": 7276.75,
      "group": "prior_day",
      "note": "full 18:00→17:00 session"
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
-     "price": 7275.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onh",
@@ -163,13 +170,6 @@
      "price": 7258.38,
      "group": "profile",
      "note": "2026-12-17 RTH, bin 0.25"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 50 below",
-     "price": 7250.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onvwap",
@@ -236,8 +236,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T15:15:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-18T15:30:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 1419890.0,
     "prior_day": "2026-12-17",
@@ -1511,9 +1511,17 @@
     {
      "t": "2026-12-18T15:15:00+00:00",
      "o": 7288.25,
-     "h": 7291.5,
-     "l": 7288.0,
-     "c": 7290.25,
+     "h": 7314.0,
+     "l": 7284.0,
+     "c": 7313.25,
+     "v": 71551.0
+    },
+    {
+     "t": "2026-12-18T15:30:00+00:00",
+     "o": 7313.25,
+     "h": 7322.0,
+     "l": 7311.25,
+     "c": 7318.0,
      "v": 0.0
     }
    ]
@@ -1521,10 +1529,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T15:25:13.748531+00:00",
+   "as_of_utc": "2026-12-18T15:40:28.723764+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27664.0,
+   "last_price": 27795.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1536,16 +1544,30 @@
     {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 27760.25,
+     "price": 27816.0,
      "group": "today",
      "note": "so far"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 27760.25,
+     "price": 27816.0,
      "group": "week",
      "note": "since 2026-12-14"
+    },
+    {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 27800.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 27750.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pgh",
@@ -1569,8 +1591,8 @@
      "note": "70 % value area"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
      "price": 27700.0,
      "group": "round",
      "note": ""
@@ -1581,13 +1603,6 @@
      "price": 27697.5,
      "group": "prior_day",
      "note": "2026-12-17"
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 27650.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onh",
@@ -1602,13 +1617,6 @@
      "price": 27606.5,
      "group": "profile",
      "note": "2026-12-17 RTH, bin 1.0"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 27600.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "rtho",
@@ -1682,8 +1690,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T15:15:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-18T15:30:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 456864.0,
     "prior_day": "2026-12-17",
@@ -2956,10 +2964,18 @@
     },
     {
      "t": "2026-12-18T15:15:00+00:00",
-     "o": 27655.0,
-     "h": 27677.0,
-     "l": 27654.25,
-     "c": 27664.0,
+     "o": 27655.25,
+     "h": 27798.25,
+     "l": 27633.75,
+     "c": 27776.5,
+     "v": 26194.0
+    },
+    {
+     "t": "2026-12-18T15:30:00+00:00",
+     "o": 27776.5,
+     "h": 27816.0,
+     "l": 27759.25,
+     "c": 27795.5,
      "v": 0.0
     }
    ]
@@ -2973,7 +2989,7 @@
     "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-18T14:48:16+00:00",
-    "score": 10.4,
+    "score": 10.35,
     "duplicates": 2
    },
    {
@@ -2982,16 +2998,34 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTER4WXM5RDFGR05IN2JtWjU1NVZFVlRZMmlRcVpzR0NHZkRnLXNNZ2ZCbjBUWmpSb2lQdEpBWGF2OVJkM3pKQ1h5dWVLT3R4ai0tTzd5YUhzV1k3a3ZzcVZvdWZ2cHRkYVhXQWI0Y3IxSk9iV29IUi1LUlRTM3lseUVZcmx3c3hPNS1hXzFPRXE0Y3lISkNJMlVpMDdwcC1EOVFNRjlXVWxHTUVrWVlJNG9Pem9VcFUzTUc3UVFDWTA0VlJrX2JadW9XVnFxeVdfV3c?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T13:53:12+00:00",
-    "score": 9.74,
+    "score": 9.7,
     "duplicates": 0
    },
    {
-    "id": "5dd96aa3cb",
-    "title": "Kevin Hassett Says Fed May Be ‘Overplaying Their Hand’ On Rates — Sees AI Growth Challenging Traditional Inflation Models - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZEtvRkc3OFRPbEZNNkdwX0xWWDJqREhDMnktWTRzZXRKOVFfUWJRdkprRHRqV2tRZE9UTGNDOXdvaGQ5MHRrX1EzRm45QnNxT3BTdm5DRnoyNl9KdWc4anRteGVfSXRsU2g1NEhHM0NqLVE1WWhXWTJXZV9JaEgxSUpYczFodDRrSGFKVFVDYnROYWdPUTJoVkdOUjJwU1Mxck1jUjlkOHJMajVRV0dsSkFsR2NMb2s3dUtlMy1DclBqeVd2Rkp4dEd3RHN2TWxmdkV5b0Z2Y29QVmpDc1RmNHJwUC15SlBfWWNjbDh0aGg4cURQSGsyQmZfVDZFZmk5Umgwb1V1NU5wdw?oc=5",
+    "id": "f07a6840f7",
+    "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-18T15:19:45+00:00",
+    "score": 8.94,
+    "duplicates": 3
+   },
+   {
+    "id": "8c677a6d9e",
+    "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-18T14:06:01+00:00",
-    "score": 8.28,
+    "published_utc": "2026-12-18T15:32:29+00:00",
+    "score": 8.48,
+    "duplicates": 0
+   },
+   {
+    "id": "d47f3cc91f",
+    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+    "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-18T13:49:13+00:00",
+    "score": 8.19,
     "duplicates": 0
    },
    {
@@ -3000,16 +3034,7 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRXFpR0FBMnA1Y0t3SjZUT3hkajlzMExNQ2VCMm1vcjZUR1oxa0hDZV82aHgwV3BlRHJMaVFKYzYyWE94NmpvcVgzQ0JyRmJ6SkJacnBVUXNWMFB1SzlDR3hZNXVOWWYwRzZtUkRyQ3RsOUw3VFVWR3BHM2FnQnRYdEg5Wk9tdDhrLUhzcDYyRV9mTVdzZC02XzkwRG1rQVltWms4Nlh6Xy10aldJU3JZbGJ0QWlzY1diSkhsY2p5ZEhFUWhieko2T1BNRUJPSXByZkE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T13:11:28+00:00",
-    "score": 8.13,
-    "duplicates": 0
-   },
-   {
-    "id": "932bd571a8",
-    "title": "Russia: Inflation pressures keep rate hike risk alive - Commerzbank - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFloYzlQdlJjSmJkR2lZVE9aeHhnTXN1eFlJWXdRSVBOYWd5TVRQVXo4cGZjTzZiM1RUWGpaMXVEcW16SksxcGVUcDd0V2VZd2hqX1QxWjQzQjd2ZWVFVnlTZUY2R19UVHR4TTVGZktYazFWWjJERDIzX2ZJSUFOMWhDM0FhRl9sYWFFSDd6NGNTbFF0eHp4SUNZZ2pnSzZBUDBhSHlpRHE5OTg?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-18T09:45:46+00:00",
-    "score": 8.06,
+    "score": 8.09,
     "duplicates": 0
    },
    {
@@ -3018,7 +3043,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDRUU2ZDY2xuRGd2OHlXdDJmdVJHUFB1R0NqYzhuV21CTFpzbVhaUjUzT0s0QXZPYUdURUxjbFY0ZVd2R1MxZjNyeTZucGlWSndFRW5OUkdjSUV2ZmMwXzliSVZhLVBWUXJmM3dQZFIyYzFSZFM1NHdJaXVEME1QeGVhcXFRdUpWOGpnbUVDS1BsWVY5dVBJU29FbWJHSUx4LWU4cUpVbV9lNUZCQ2o4amtxVkxMMThn?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:34:11+00:00",
-    "score": 7.86,
+    "score": 7.82,
     "duplicates": 0
    },
    {
@@ -3027,7 +3052,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T12:58:00+00:00",
-    "score": 7.59,
+    "score": 7.55,
     "duplicates": 1
    },
    {
@@ -3040,12 +3065,21 @@
     "duplicates": 0
    },
    {
+    "id": "44c42ef58b",
+    "title": "S&P 500, Nasdaq open subdued as Micron results halt AI rally - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-18T14:36:05+00:00",
+    "score": 7.32,
+    "duplicates": 0
+   },
+   {
     "id": "3fae0e0ad8",
     "title": "Stock Futures Fall as Micron Earnings Trip-Up Tech Rally - Schaeffer's Investment Research",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObnhGalNQc2N3SFNSTWpOaTJwcjdfODNGdEVPdHFmMzVjOVpNdGk0RkRwYTMwalFtMFhxdFNGemF5U2ZfV2p1eHB3M0ZqOFl2NDFpQlNmVkhRcXl6V3FoWm5faVRRN01PWmJrcnpFOTA4VHNHMmF5bUxHNUV6N04tT0k0YTRDbTBxMVpXbEJJdDlaeVU3WC05SFVoX2lIRUpLRVczSWlhQUFyRlprUWM0aXRfNWd1SWhq?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T14:11:35+00:00",
-    "score": 7.3,
+    "score": 7.25,
     "duplicates": 0
    },
    {
@@ -3054,35 +3088,17 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-18T11:00:12+00:00",
-    "score": 7.26,
-    "duplicates": 1
-   },
-   {
-    "id": "294703bf35",
-    "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results - The Daily News | Texas' Oldest Newspaper",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbnp0aWsxakRVV0M3aGIyLXVXcW92RE45bExHVUthRGpEWlNjSmhOczVMVUZjNFBfYmhFcm1KSjlUeDFoc1Y5eFZJb0xPYzViNURrX3gwWVg5Nkh4SXpHeVdNcXdTWFNRUzB3ZmR0TXVtdXFmM3g1b2V3dnB6cWdSZGtTS0RTMm5lNWNFYlF3WHBKbGU1UEp3azVCbFdyejZwYnR4WVF0LVJ5aVcydlY5RDlRcWkzY245bEV3RS1Bdm5xei1Nc05yODRSTUNZUUhhSzdMOHNtMW1PSzU3Zmo3VVFHODdfakRSc1F2d0lvZ0lwaTdmem1zVG1FeDY0RUk?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-18T10:53:39+00:00",
-    "score": 7.25,
-    "duplicates": 1
-   },
-   {
-    "id": "d973096d91",
-    "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaTlNczZ6NmlQNkJla0VxLXlWc1h2Y3pETFFJZ3Z5NVRmTkFGUVoxeGZSdTVaeURLbzZGbXdXZG5qNmUxbkMteUVGcnBtemhNRVFJUEd2dXJyUlUzVWU1b21tQzBMT2ZrdjlXMnBYX2tCdUlJdy1DaUU5RjZCbFVqaUxHRk9sakt1Rk5GRkRwaVU0aWF4bjdUQ2MwQWxKVHkxVExxVk11bFc1czlkX1ZuejNrSmtUZmRDbDNUcDRxU0NETUR3RW1vRmpwM3ZfRmcxSVFUalduVWt1LTh4djJLZ2U4dU9WcUU?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-18T13:43:55+00:00",
     "score": 7.22,
-    "duplicates": 0
+    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
     "New York Fed President Williams says AI-driven inflation likely will require higher interest rates [439f94df48]",
     "New York Fed Pres. John Williams: Expect easing energy, tariffs factors will help cool inflation - CNBC [113874a32f]",
-    "Kevin Hassett Says Fed May Be ‘Overplaying Their Hand’ On Rates — Sees AI Growth Challenging Traditional Inflation Models - TradingView [5dd96aa3cb]",
-    "US Stock Market Today: S&P 500 Futures Slip As Rising Yields Challenge Rally - Simply Wall St [923fefb191]",
-    "Russia: Inflation pressures keep rate hike risk alive - Commerzbank - FXStreet [932bd571a8]"
+    "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Reuters [f07a6840f7]",
+    "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off - Bloomberg.com [8c677a6d9e]",
+    "Nvidia is making AI cloud providers police their customers’ customers, documents show [d47f3cc91f]"
    ],
    "backend": "none",
    "model": null,
