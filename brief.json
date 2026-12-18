@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-18T14:58:22.297521+00:00",
-  "generated_at_local": "Fri 18 Dec 2026 10:58 AST",
+  "generated_at_utc": "2026-12-18T15:10:04.137359+00:00",
+  "generated_at_local": "Fri 18 Dec 2026 11:10 AST",
   "trading_day": "2026-12-18",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -67,16 +67,7 @@
     "source_url": null
    }
   ],
-  "next_event": {
-   "name": "Revised UoM Consumer Sentiment",
-   "impact": "medium",
-   "time_utc": "2026-12-18T15:00:00+00:00",
-   "local": "11:00 AST",
-   "et": "10:00 ET",
-   "in": "1 min",
-   "consensus": "55.8",
-   "prior": "55.7"
-  },
+  "next_event": null,
   "sources": [],
   "warnings": []
  },
@@ -84,10 +75,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T14:58:22.297521+00:00",
+   "as_of_utc": "2026-12-18T15:10:04.137359+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7284.0,
+   "last_price": 7277.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -106,14 +97,14 @@
     {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 7287.25,
+     "price": 7292.75,
      "group": "today",
      "note": "so far"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 7287.25,
+     "price": 7292.75,
      "group": "week",
      "note": "since 2026-12-14"
     },
@@ -245,8 +236,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T14:48:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-18T15:00:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 1419890.0,
     "prior_day": "2026-12-17",
@@ -1504,20 +1495,28 @@
     {
      "t": "2026-12-18T14:45:00+00:00",
      "o": 7277.25,
-     "h": 7287.25,
-     "l": 7272.5,
-     "c": 7284.0,
-     "v": 18682.0
+     "h": 7292.75,
+     "l": 7272.0,
+     "c": 7277.75,
+     "v": 84267.0
+    },
+    {
+     "t": "2026-12-18T15:00:00+00:00",
+     "o": 7278.0,
+     "h": 7286.75,
+     "l": 7276.5,
+     "c": 7277.5,
+     "v": 0.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T14:58:22.297521+00:00",
+   "as_of_utc": "2026-12-18T15:10:04.137359+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27724.5,
+   "last_price": 27646.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1527,30 +1526,16 @@
      "note": "ATR over 14 days"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 27800.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 27750.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 27732.25,
+     "price": 27760.25,
      "group": "today",
      "note": "so far"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 27732.25,
+     "price": 27760.25,
      "group": "week",
      "note": "since 2026-12-14"
     },
@@ -1576,8 +1561,8 @@
      "note": "70 % value area"
     },
     {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
      "price": 27700.0,
      "group": "round",
      "note": ""
@@ -1588,6 +1573,13 @@
      "price": 27697.5,
      "group": "prior_day",
      "note": "2026-12-17"
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 27650.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "onh",
@@ -1602,6 +1594,13 @@
      "price": 27606.5,
      "group": "profile",
      "note": "2026-12-17 RTH, bin 1.0"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 27600.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "rtho",
@@ -1675,8 +1674,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T14:48:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-18T15:00:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 456864.0,
     "prior_day": "2026-12-17",
@@ -2934,10 +2933,18 @@
     {
      "t": "2026-12-18T14:45:00+00:00",
      "o": 27706.0,
-     "h": 27732.25,
-     "l": 27667.25,
-     "c": 27724.5,
-     "v": 7182.0
+     "h": 27760.25,
+     "l": 27603.25,
+     "c": 27643.75,
+     "v": 37297.0
+    },
+    {
+     "t": "2026-12-18T15:00:00+00:00",
+     "o": 27642.75,
+     "h": 27687.75,
+     "l": 27632.0,
+     "c": 27646.25,
+     "v": 0.0
     }
    ]
   }
