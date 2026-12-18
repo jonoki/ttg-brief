@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-18T13:42:09.054114+00:00",
-  "generated_at_local": "Fri 18 Dec 2026 09:42 AST",
+  "generated_at_utc": "2026-12-18T13:57:24.002858+00:00",
+  "generated_at_local": "Fri 18 Dec 2026 09:57 AST",
   "trading_day": "2026-12-18",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-18T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "1h 17m",
+   "in": "1h 02m",
    "consensus": "55.8",
    "prior": "55.7"
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T13:42:09.054114+00:00",
+   "as_of_utc": "2026-12-18T13:57:24.002858+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7243.25,
+   "last_price": 7241.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -143,7 +143,7 @@
      "label": "Overnight high",
      "price": 7256.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 862 bars"
+     "note": "since 18:00 ET, 877 bars"
     },
     {
      "tag": "rn_major_up",
@@ -155,7 +155,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7237.7,
+     "price": 7237.8,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -224,14 +224,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T13:32:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-18T13:47:00+00:00",
+    "last_bar_age_min": 10.4,
     "market_state": "open",
     "profile_volume": 1419890.0,
     "prior_day": "2026-12-17",
     "prior_day_rth_range": 150.0,
     "overnight_range": 38.25,
-    "gap_vs_prior_close": -24.5,
+    "gap_vs_prior_close": -26.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 138.04,
     "atr_days": 14,
@@ -1444,19 +1444,27 @@
      "t": "2026-12-18T13:30:00+00:00",
      "o": 7240.75,
      "h": 7243.25,
-     "l": 7239.25,
-     "c": 7243.25,
-     "v": 919.0
+     "l": 7236.0,
+     "c": 7239.75,
+     "v": 8764.0
+    },
+    {
+     "t": "2026-12-18T13:45:00+00:00",
+     "o": 7240.0,
+     "h": 7242.75,
+     "l": 7238.75,
+     "c": 7241.5,
+     "v": 1703.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T13:42:09.054114+00:00",
+   "as_of_utc": "2026-12-18T13:57:24.002858+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27512.75,
+   "last_price": 27494.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1505,7 +1513,7 @@
      "label": "Overnight high",
      "price": 27608.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 862 bars"
+     "note": "since 18:00 ET, 877 bars"
     },
     {
      "tag": "poc",
@@ -1517,20 +1525,6 @@
     {
      "tag": "rn_major_up",
      "label": "Round 100 above",
-     "price": 27600.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 27550.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
      "price": 27500.0,
      "group": "round",
      "note": ""
@@ -1538,9 +1532,23 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 27473.75,
+     "price": 27474.57,
      "group": "overnight",
      "note": "typical-price VWAP"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 27450.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 27400.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "onl",
@@ -1593,14 +1601,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T13:32:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-18T13:47:00+00:00",
+    "last_bar_age_min": 10.4,
     "market_state": "open",
     "profile_volume": 456864.0,
     "prior_day": "2026-12-17",
     "prior_day_rth_range": 727.0,
     "overnight_range": 237.75,
-    "gap_vs_prior_close": -184.75,
+    "gap_vs_prior_close": -203.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 746.25,
     "atr_days": 14,
@@ -2813,9 +2821,17 @@
      "t": "2026-12-18T13:30:00+00:00",
      "o": 27506.5,
      "h": 27516.0,
-     "l": 27497.75,
-     "c": 27512.75,
-     "v": 210.0
+     "l": 27484.0,
+     "c": 27497.25,
+     "v": 3790.0
+    },
+    {
+     "t": "2026-12-18T13:45:00+00:00",
+     "o": 27497.0,
+     "h": 27502.75,
+     "l": 27487.25,
+     "c": 27494.0,
+     "v": 558.0
     }
    ]
   }
@@ -2828,7 +2844,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-18T13:04:00+00:00",
-    "score": 9.39,
+    "score": 9.35,
     "duplicates": 0
    },
    {
@@ -2837,7 +2853,7 @@
     "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-18T12:13:00+00:00",
-    "score": 8.75,
+    "score": 8.71,
     "duplicates": 0
    },
    {
@@ -2846,16 +2862,16 @@
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnFta0ZNYlMwVVBDbkR4eF9vMzVEM2QxV2ZWdFY1WVhjVG5LUnRYeDRLVXh2d2dfU0JFX2kzWXRKV3RUd3cwWFpRYkE5dVl3RjNUajRTRHU4aXBRbGh3STI0NDBKZ0VuajM3WkdrVEsxbS1BZXlxMW1Cb3dnTzUxQnhkUThjTTlBa2FoUXdab0VNVUw3VTFjN1lUN2tRRFo1NWIzdDFYNFZySVZJcnZCN203c01tbnlPcXU1bThmbUpiUms?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:22:30+00:00",
-    "score": 8.61,
+    "score": 8.57,
     "duplicates": 3
    },
    {
     "id": "d47f3cc91f",
-    "title": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
+    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
     "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
     "source": "cnbc_markets",
-    "published_utc": "2026-12-18T13:21:41+00:00",
-    "score": 8.44,
+    "published_utc": "2026-12-18T13:49:13+00:00",
+    "score": 8.48,
     "duplicates": 0
    },
    {
@@ -2864,7 +2880,7 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRXFpR0FBMnA1Y0t3SjZUT3hkajlzMExNQ2VCMm1vcjZUR1oxa0hDZV82aHgwV3BlRHJMaVFKYzYyWE94NmpvcVgzQ0JyRmJ6SkJacnBVUXNWMFB1SzlDR3hZNXVOWWYwRzZtUkRyQ3RsOUw3VFVWR3BHM2FnQnRYdEg5Wk9tdDhrLUhzcDYyRV9mTVdzZC02XzkwRG1rQVltWms4Nlh6Xy10aldJU3JZbGJ0QWlzY1diSkhsY2p5ZEhFUWhieko2T1BNRUJPSXByZkE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T13:11:28+00:00",
-    "score": 8.41,
+    "score": 8.37,
     "duplicates": 0
    },
    {
@@ -2873,7 +2889,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFloYzlQdlJjSmJkR2lZVE9aeHhnTXN1eFlJWXdRSVBOYWd5TVRQVXo4cGZjTzZiM1RUWGpaMXVEcW16SksxcGVUcDd0V2VZd2hqX1QxWjQzQjd2ZWVFVnlTZUY2R19UVHR4TTVGZktYazFWWjJERDIzX2ZJSUFOMWhDM0FhRl9sYWFFSDd6NGNTbFF0eHp4SUNZZ2pnSzZBUDBhSHlpRHE5OTg?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T09:45:46+00:00",
-    "score": 8.34,
+    "score": 8.3,
     "duplicates": 0
    },
    {
@@ -2882,7 +2898,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDRUU2ZDY2xuRGd2OHlXdDJmdVJHUFB1R0NqYzhuV21CTFpzbVhaUjUzT0s0QXZPYUdURUxjbFY0ZVd2R1MxZjNyeTZucGlWSndFRW5OUkdjSUV2ZmMwXzliSVZhLVBWUXJmM3dQZFIyYzFSZFM1NHdJaXVEME1QeGVhcXFRdUpWOGpnbUVDS1BsWVY5dVBJU29FbWJHSUx4LWU4cUpVbV9lNUZCQ2o4amtxVkxMMThn?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:34:11+00:00",
-    "score": 8.14,
+    "score": 8.1,
     "duplicates": 0
    },
    {
@@ -2891,16 +2907,16 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjlKeFVkek94T09pMnZCNUJlUkFSYVNGMlFWUE1QRVFGMUVheEhCdnRua3JjLUk1anM3WWp5VTJoTXp1aGR6YzU1NDAzTTh0V1pLcV9rZ05ybDl4R2FQeC0zblFkclRKWExuZ3VMb2ZCd1I0cXUwTWVuWkRlQ1pVM1E1UThRRlg2RWg5eDViSmVqdmNPbDdyYjhYbmdBaGRHc0VSQy0yMExEZ1FTWlJ6VEpmX2FVZw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T12:58:00+00:00",
-    "score": 7.88,
+    "score": 7.83,
     "duplicates": 1
    },
    {
     "id": "140d3634ad",
-    "title": "The Fed’s Dot Plot Muddles the Message on Inflation - Bloomberg",
+    "title": "The Fed’s Dot Plot Muddles the Message on Inflation - Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-18T11:00:12+00:00",
-    "score": 7.55,
+    "score": 7.51,
     "duplicates": 1
    },
    {
@@ -2918,7 +2934,7 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-18T13:31:05+00:00",
-    "score": 7.47,
+    "score": 7.43,
     "duplicates": 0
    },
    {
@@ -2927,7 +2943,7 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZFZFN2llNm9uMF9oTTFQeE5HV1dYQ2RyS0YtWXlQVFV5SDlBYzlFcS15MVNGOV9tWmFGOVh1T1B5bGo4WjFzcGx6MUI3eHhCRWw2cVVfdEs2ZXlSWktPSmZVdWFndENYUzN3?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T13:00:00+00:00",
-    "score": 7.38,
+    "score": 7.34,
     "duplicates": 0
    }
   ],
@@ -2936,7 +2952,7 @@
     "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys - Investor's Business Daily [1f7640373f]",
     "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead. [c18f30604c]",
     "US stock futures dip as chip rally pauses; Micron, Nike slide after results By Reuters - Investing.com [4806a0709c]",
-    "Nvidia is making AI cloud providers police their customers’ customer, documents show [d47f3cc91f]",
+    "Nvidia is making AI cloud providers police their customers’ customers, documents show [d47f3cc91f]",
     "US Stock Market Today: S&P 500 Futures Slip As Rising Yields Challenge Rally - Simply Wall St [923fefb191]"
    ],
    "backend": "none",
