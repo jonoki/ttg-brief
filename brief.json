@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-18T12:25:59.090068+00:00",
-  "generated_at_local": "Fri 18 Dec 2026 08:25 AST",
+  "generated_at_utc": "2026-12-18T12:41:13.986565+00:00",
+  "generated_at_local": "Fri 18 Dec 2026 08:41 AST",
   "trading_day": "2026-12-18",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-18T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "2h 34m",
+   "in": "2h 18m",
    "consensus": "55.8",
    "prior": "55.7"
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T12:25:59.090068+00:00",
+   "as_of_utc": "2026-12-18T12:41:13.986565+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7252.5,
+   "last_price": 7255.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -155,9 +155,9 @@
     {
      "tag": "onh",
      "label": "Overnight high",
-     "price": 7255.0,
+     "price": 7256.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 785 bars"
+     "note": "since 18:00 ET, 801 bars"
     },
     {
      "tag": "rn_major_dn",
@@ -169,7 +169,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7236.15,
+     "price": 7236.65,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -224,14 +224,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T12:15:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-18T12:31:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 1419890.0,
     "prior_day": "2026-12-17",
     "prior_day_rth_range": 150.0,
-    "overnight_range": 36.5,
-    "gap_vs_prior_close": -15.25,
+    "overnight_range": 38.25,
+    "gap_vs_prior_close": -12.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 138.04,
     "atr_days": 14,
@@ -1403,20 +1403,28 @@
     {
      "t": "2026-12-18T12:15:00+00:00",
      "o": 7250.25,
-     "h": 7252.75,
+     "h": 7256.75,
      "l": 7250.0,
-     "c": 7252.5,
-     "v": 0.0
+     "c": 7255.5,
+     "v": 3929.0
+    },
+    {
+     "t": "2026-12-18T12:30:00+00:00",
+     "o": 7255.0,
+     "h": 7256.75,
+     "l": 7254.0,
+     "c": 7255.25,
+     "v": 580.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-18",
-   "as_of_utc": "2026-12-18T12:25:59.090068+00:00",
+   "as_of_utc": "2026-12-18T12:41:13.986565+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27587.25,
+   "last_price": 27592.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1465,7 +1473,7 @@
      "label": "Overnight high",
      "price": 27608.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 785 bars"
+     "note": "since 18:00 ET, 801 bars"
     },
     {
      "tag": "poc",
@@ -1498,7 +1506,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 27466.7,
+     "price": 27468.78,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1553,14 +1561,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-18T12:15:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-18T12:31:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 456864.0,
     "prior_day": "2026-12-17",
     "prior_day_rth_range": 727.0,
     "overnight_range": 237.75,
-    "gap_vs_prior_close": -110.25,
+    "gap_vs_prior_close": -105.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 746.25,
     "atr_days": 14,
@@ -2731,11 +2739,19 @@
     },
     {
      "t": "2026-12-18T12:15:00+00:00",
-     "o": 27572.25,
-     "h": 27588.5,
+     "o": 27570.5,
+     "h": 27607.75,
      "l": 27569.0,
-     "c": 27587.25,
-     "v": 0.0
+     "c": 27596.5,
+     "v": 1716.0
+    },
+    {
+     "t": "2026-12-18T12:30:00+00:00",
+     "o": 27596.0,
+     "h": 27605.25,
+     "l": 27585.5,
+     "c": 27592.0,
+     "v": 122.0
     }
    ]
   }
@@ -2757,7 +2773,7 @@
     "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-18T12:13:00+00:00",
-    "score": 8.96,
+    "score": 8.92,
     "duplicates": 0
    },
    {
@@ -2766,7 +2782,7 @@
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnFta0ZNYlMwVVBDbkR4eF9vMzVEM2QxV2ZWdFY1WVhjVG5LUnRYeDRLVXh2d2dfU0JFX2kzWXRKV3RUd3cwWFpRYkE5dVl3RjNUajRTRHU4aXBRbGh3STI0NDBKZ0VuajM3WkdrVEsxbS1BZXlxMW1Cb3dnTzUxQnhkUThjTTlBa2FoUXdab0VNVUw3VTFjN1lUN2tRRFo1NWIzdDFYNFZySVZJcnZCN203c01tbnlPcXU1bThmbUpiUms?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:22:30+00:00",
-    "score": 8.82,
+    "score": 8.78,
     "duplicates": 3
    },
    {
@@ -2775,7 +2791,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTG9pdHBfYUN1RjVxMEl0b3dLM1dJRlJkbjJoYlFGSmFPY0NFdXVMOVFfcEkyUmRrN3BZU0hqdWtxZlp1QVRpdmdYbkpfQmhPNHQ2YXBYVklDN1VPUXRGWkhtSjF0ejdXaTB6NFdSX0JFbDdLTGhpdm5RcU95c3VrcEk0TVVjV0t4WFd1VjV5ZUp1aU1KV3Z3ZW16Y05WY2hoZUNBZXBCRUtLaVVES3ZFdUlFTi1HT2Fj?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T10:03:18+00:00",
-    "score": 8.6,
+    "score": 8.56,
     "duplicates": 2
    },
    {
@@ -2784,7 +2800,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFloYzlQdlJjSmJkR2lZVE9aeHhnTXN1eFlJWXdRSVBOYWd5TVRQVXo4cGZjTzZiM1RUWGpaMXVEcW16SksxcGVUcDd0V2VZd2hqX1QxWjQzQjd2ZWVFVnlTZUY2R19UVHR4TTVGZktYazFWWjJERDIzX2ZJSUFOMWhDM0FhRl9sYWFFSDd6NGNTbFF0eHp4SUNZZ2pnSzZBUDBhSHlpRHE5OTg?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T09:45:46+00:00",
-    "score": 8.55,
+    "score": 8.51,
     "duplicates": 0
    },
    {
@@ -2793,7 +2809,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDRUU2ZDY2xuRGd2OHlXdDJmdVJHUFB1R0NqYzhuV21CTFpzbVhaUjUzT0s0QXZPYUdURUxjbFY0ZVd2R1MxZjNyeTZucGlWSndFRW5OUkdjSUV2ZmMwXzliSVZhLVBWUXJmM3dQZFIyYzFSZFM1NHdJaXVEME1QeGVhcXFRdUpWOGpnbUVDS1BsWVY5dVBJU29FbWJHSUx4LWU4cUpVbV9lNUZCQ2o4amtxVkxMMThn?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:34:11+00:00",
-    "score": 8.36,
+    "score": 8.31,
     "duplicates": 0
    },
    {
@@ -2802,7 +2818,7 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-18T11:00:12+00:00",
-    "score": 7.76,
+    "score": 7.72,
     "duplicates": 1
    },
    {
@@ -2824,12 +2840,21 @@
     "duplicates": 0
    },
    {
+    "id": "9c76bdd996",
+    "title": "Wall Street's Tech Rally Hits A Triple Drag As Micron Leads Chip Rout; What Nasdaq Futures Are Flashing - NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2hIMFhleDJhTmpzdS1XQ3ZTdEhzUXd0QXZxWUlRY0loSkU0cG9EdUVyTnVaelV1dDdYUG9tMUh5RlZIUjRKVnNuOUFDc2MzZFYxZlhadWp4NEpaN3NtZ3lkWEg1dlAtaEpZQ3BaQzg1YXdPbVVjQVRpTEdfNkszSEV1cXBlclNGSnM1bGJsNVVZM2NHMEkyREFzaTJXbXZjTUR5WEl1Q1BPYk9wOEZRbHQ2eEdIWjJVYmNmMjZqZHpiWkRTbTVySTAySTVPQ00tbFdxejlQbENUWlVSSmfSAeYBQVVfeXFMTkFCRXV4STVoYk1aQ1NtUWxNMkhvU1ppSTByZWV2TnI2NVJna3JJcERrMkVWOGx6ejM0YkpCUngtdWUzcm5ENUNTc2lDaEtsdW5jUmlhMDRTUGYwaDNLaUphbWl3REU5UTJwOHBIc3BrcGFfamhiZTdTZ1hXTk92bHVhQ0xrWEtTMWxzSFFocEhheTdRV0hNSnh1S0lZUm13dVhIcDdNNXBKWV9ILVBLR0pLbTk2SXpUVGk5LWtDQ1QyNVFzaGhsMHk3dnROOE00U2I2N0gySktTTndYYTdiamxqUGhGUGc?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-18T12:35:02+00:00",
+    "score": 7.48,
+    "duplicates": 0
+   },
+   {
     "id": "c053de3625",
     "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Micron Earnings Knock AI Trade Off Course - CoinCodex",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGFzRnp3YkpiUjFVenBYSm44bmVDaWlkM2ZDcHBzX1NhcVlEME9zZTVKa0FqdFpBZ2hDZDlKSWJlZ2tYZDAxWkxyVkVsQko2a2tPVmQyeEJtWDBhXzVvTHRaRG1WWTlJdFYyaGdnM1dwZXhadENuZVdvMlBnQndVRmNkUkFGMk9zTjR2RFZVUkwzWkYzVjEzZ2RCeXVvc21pUUxLMnRPOE02RVJxcm85WG1TaWdzbG5YNG4zbGtwSG9IR3htdFZRQUhlVQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-18T11:52:00+00:00",
-    "score": 7.41,
+    "score": 7.36,
     "duplicates": 1
    },
    {
@@ -2838,17 +2863,8 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQalFZZ0h0ckNFYXlRVTJuVUlad3dvalVjM01aTEJmLU8xZFFfOFdWRXFPUmZpTmkzOGxPc25vdlRlS015NGpVeGU0VGRnUWZkdVNmdFdjVEtXbnRXelotMW94STBOSUhZNnh4VTRUckc4YTVFa1pJN1pZcEdOc0tfWlcyTnRyazdxN2NKUVVaRjAweFZOV2phS28yZHRBR1l6bkN4RGNvaTVoQXJvRzJ0WnlKMFAxdDZCOXdHdVpqejlyeTBDX2JtWnpwY3UydUVmUnZDdkJDTDNmLVQtVlJKRA?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-18T10:55:10+00:00",
-    "score": 7.25,
+    "score": 7.21,
     "duplicates": 0
-   },
-   {
-    "id": "4988953b24",
-    "title": "Stock Market Today: Dow, S&P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing — MU - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQnpfYWtsRkRXNjVncmFBWHNEZGFwYVBjc05KZjd0NXJyNGpBSE04ZGVDQmdiM01qdWdKdkVyalBrNV95ME5CMTVtWW5JRlE5T0w1MS1LYVRlaGFrRUhjamVxdERqYVBMbkFsYzVWVGp6Vk5XRVF1dFN1UVhWS1FjUkt0c3piMzRUSVN2Z2pydF8zMkI3bVZ3VVhWZ0VadzdhWWVmMWhoajlHOUs1d29raDhXYVZ2OTZsb0lEbC14RUNwRHNkYzVDaHctNjdXcmM2bTdZOFRfM0RJemVFQkowSE53YWNlRDJUYW9kMENDNXRZTWhjV3NuVVBxXzkzdzk3NDhPWg?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-18T10:02:14+00:00",
-    "score": 7.1,
-    "duplicates": 1
    }
   ],
   "summary": {
