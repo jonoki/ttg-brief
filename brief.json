@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-21T13:11:36.437407+00:00",
-  "generated_at_local": "Mon 21 Dec 2026 09:11 AST",
+  "generated_at_utc": "2026-12-21T13:26:52.730444+00:00",
+  "generated_at_local": "Mon 21 Dec 2026 09:26 AST",
   "trading_day": "2026-12-21",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -37,7 +37,7 @@
    "time_utc": "2026-12-22T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "25h 48m",
+   "in": "25h 33m",
    "consensus": "101.6",
    "prior": "103.3"
   },
@@ -48,10 +48,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-21",
-   "as_of_utc": "2026-12-21T13:11:36.437407+00:00",
+   "as_of_utc": "2026-12-21T13:26:52.730444+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7413.0,
+   "last_price": 7411.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -77,14 +77,14 @@
     {
      "tag": "onh",
      "label": "Overnight high",
-     "price": 7415.5,
+     "price": 7418.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 827 bars"
+     "note": "since 18:00 ET, 842 bars"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 7415.5,
+     "price": 7418.0,
      "group": "week",
      "note": "since 2026-12-21"
     },
@@ -98,7 +98,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7390.59,
+     "price": 7391.41,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -195,14 +195,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-21T13:01:00+00:00",
-    "last_bar_age_min": 10.6,
+    "last_bar_utc": "2026-12-21T13:16:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 1393945.0,
     "prior_day": "2026-12-18",
     "prior_day_rth_range": 141.5,
-    "overnight_range": 61.0,
-    "gap_vs_prior_close": 38.0,
+    "overnight_range": 63.5,
+    "gap_vs_prior_close": 36.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 136.93,
     "atr_days": 14,
@@ -1398,20 +1398,28 @@
     {
      "t": "2026-12-21T13:00:00+00:00",
      "o": 7408.25,
-     "h": 7414.0,
+     "h": 7418.0,
      "l": 7408.25,
-     "c": 7413.0,
-     "v": 1712.0
+     "c": 7412.75,
+     "v": 7635.0
+    },
+    {
+     "t": "2026-12-21T13:15:00+00:00",
+     "o": 7412.5,
+     "h": 7413.0,
+     "l": 7410.75,
+     "c": 7411.0,
+     "v": 432.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-21",
-   "as_of_utc": "2026-12-21T13:11:36.437407+00:00",
+   "as_of_utc": "2026-12-21T13:26:52.730444+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28250.25,
+   "last_price": 28237.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1425,7 +1433,7 @@
      "label": "Overnight high",
      "price": 28342.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 827 bars"
+     "note": "since 18:00 ET, 842 bars"
     },
     {
      "tag": "wh",
@@ -1442,8 +1450,8 @@
      "note": ""
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
      "price": 28250.0,
      "group": "round",
      "note": ""
@@ -1451,7 +1459,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 28209.22,
+     "price": 28210.13,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1562,14 +1570,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-21T13:01:00+00:00",
-    "last_bar_age_min": 10.6,
+    "last_bar_utc": "2026-12-21T13:16:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 472328.0,
     "prior_day": "2026-12-18",
     "prior_day_rth_range": 617.0,
     "overnight_range": 353.5,
-    "gap_vs_prior_close": 120.25,
+    "gap_vs_prior_close": 107.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 733.29,
     "atr_days": 14,
@@ -2765,10 +2773,18 @@
     {
      "t": "2026-12-21T13:00:00+00:00",
      "o": 28226.75,
-     "h": 28258.5,
+     "h": 28272.25,
      "l": 28221.0,
-     "c": 28250.25,
-     "v": 493.0
+     "c": 28246.0,
+     "v": 2381.0
+    },
+    {
+     "t": "2026-12-21T13:15:00+00:00",
+     "o": 28244.5,
+     "h": 28251.0,
+     "l": 28234.0,
+     "c": 28237.0,
+     "v": 185.0
     }
    ]
   }
@@ -2776,13 +2792,31 @@
  "news": {
   "headlines": [
    {
+    "id": "8e5da4da3c",
+    "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Fed Path And Inflation Test - Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDZSVlJoUXJ6MGF6ZTJmTzRKa3lmVUh4TVpMLVFCUXNWMUpBVWhhbVI0TTRIQ3FGa01ORW5OX0JTX2E4dUZmNk5qckhHUUljUFB1R0h4WTg5Y0h4a1FjSTBHTnZGZ0FPamV2a3FXMGRtQ0tlOG9Ea0l1X0M2emRwajNibnlUaURfZHNsN1piNm9LMHBTRjlPdzUySUg3RWhxUnhQRGphbm1TRmNIczRuMWxLc1RJU2hidDgyR0pNWVZWVG1mMUNHbNIBzgFBVV95cUxPVFhfeUNTSnBSSmJoTW9nNF9lQy0ycURubERXT0lJNVhCZzI3em1jdUFoUGxMQ29LT3IzQUpIclRhQ1g0c3NMMEpTSDlNYlI0SWl4MjlVTXc3SFpOd2pvR2wxcjZpbGdrQ1hBOWR1d3FLcHd2Tm5ndWY3Z2tFeWt4elZYMHVlUExWeVpvVFBycWFpV2ZOSzJBMGtuZGZBQVFBeDZTcFZpSDRXNHMyMTJDbVRxQ1pzSUdrV090ZXQ3S0ljRlJsTjYzWVpxTmFmQQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-21T13:10:58+00:00",
+    "score": 10.46,
+    "duplicates": 0
+   },
+   {
     "id": "73d32cd18f",
     "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN - Benzinga",
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-21T10:02:54+00:00",
-    "score": 9.98,
+    "score": 9.93,
     "duplicates": 1
+   },
+   {
+    "id": "8cdafaffa1",
+    "title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN1RKMVNYRjMxM0RyR24zVzFMR0NlNWUyZGhJRE1ZeEZ0S0Zmc1FlYzlMcHFSRmlIaTA2MmEteGkzRG02bkxRUVpnUlB5Y0FpdVJUeEI1Nk1yQnBoZWt6b3JWeU1JTVhOMGxvRGxrOE5OWnE0aHRSdm1uTUttMHZ0LUowVTFwRmdXdGJTTHlrNy1lRDlvWEdpR1ZHYzltX1ZBQzE4YWJybzJ1ZTM3Y3JfQTBETXUzdWtjU3hOVUZyNEduTXlTMkZLWlE1bTdJTlcx?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-21T13:17:33+00:00",
+    "score": 9.47,
+    "duplicates": 2
    },
    {
     "id": "7be8852892",
@@ -2790,17 +2824,8 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYktfcTk3VlEyeTVseTBST3pOVUxXMXZRbTA1Y0ViQ2ZSRHhsbXNtSkZhRGl1dEhCN2pUYXM1Z2I3Y1BOYmowdmFYQ3d1TU1qWXE3Q1dnTkhMWnFodE1QenFUNmhRTVNtLUFSYXp0dFFpU2FMcXEzVXJSYWFIbkN1WXRHQW84R0hBYklldXJ1UGVNeGFyWnFVcDNtNG12SU56Ujg0WnBHODA5cWlhUG9VS3I2MlV4d3E1Q0pXMzNpTGpRV2c4ZlI4QUlMTm5HX0Jkem5lalFR?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-21T09:55:12+00:00",
-    "score": 8.95,
+    "score": 8.91,
     "duplicates": 0
-   },
-   {
-    "id": "6a8ada95a7",
-    "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-21T12:04:34+00:00",
-    "score": 8.81,
-    "duplicates": 1
    },
    {
     "id": "2550cb4b84",
@@ -2808,7 +2833,7 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVhkYmpNWEJpVGlaNjd6YlQ0bVhIQW51cExwU2Z0ZFVVVWlQa1VEVFNYNFYzVjBGaURpWFlvVGJlWmNYdkNEMFoyR1N1V09SYks5YnFrNk10dHRwS1FERl9vaHdhOFJzTTVwR3RHa2NZZl91VThoejc5aWNOd3R5dTh3eDZvZmlzU3BtX1M5LWlaVnA4RWg5LVR3?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-21T12:01:07+00:00",
-    "score": 8.3,
+    "score": 8.26,
     "duplicates": 1
    },
    {
@@ -2817,7 +2842,7 @@
     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUW85d0dscEpENnFXdG5wNFVDYVV0Q21fc2UxOFVsUm9QWjBya0k5NzNPYlp0WHNsNUtaZkIwWVdPQlRocVZIa0JPdjZhekNIaklFZ2JmUUFOd1h1YTRmZERxZDFCU1g1MXVseWE0UVhaUkpvWG1rVzZabVk5d1NaWFA5V0s0T3JKSk9XSjZuVndSZ2VlR2EwdERsNk5DV3BrUVVYWklFdWhhUGhPb2c3MlR3YUJOWVFzcWVBSXNGRUxKa3VldmpkYVlWckpCV2VVUTFINl8zYzlTZjA0ekRjQ0ZIS0pQb1VVRUpEbVo2cWVYT0xrcWpJU3N6YjFNNUgzUk8wekZNbEFSam5McjBz0gGUAkFVX3lxTFA4Y1BmMmdrNi12REs3Ql9GN2tUemVHZmRfSFYwSlh4d0VxMmJBSFBlZDhGWU5UMTA4anp6cEY1MXRpRjA0cDcxbFBKVENkNk5COTFxZEdoQmZrZUNHRHhUUk5Ha1RndHowalhucWdEdjRDRHVjZGVnSWl2eU1iRkpDMXVCakpBNFFLVHNXQlNsazFNOFQ3MWhiNC0xaDE4RXNIdWc2NE5nRnVobEpyYmQ1NlRfMnJ5Y29SRTJSRnhHS0Z1VXNGNUdhZWpGUWZ2RFMzNk5memIwbWs4dUFXR1AycXJUMW95V1VOLUdjQmtvSjRVSDg3V0dxYzhUQzFyV1ZFUmJETlFOZUNLRkloUUZiUl82Yg?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-21T11:36:50+00:00",
-    "score": 8.24,
+    "score": 8.19,
     "duplicates": 0
    },
    {
@@ -2826,8 +2851,17 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjBFVFV0ajdfVFNhRjUzYlEzRWoxdEFuTkYzQkZsTjd5WEN0MEJxOEU3b2NCLTU5Z2Rma29iazZWMlhSUEtoNzZpNU96UXpxamtIQ0kxS0xRdW1wWDR4elZ5Uk1QYmUxaUtUQWNIVVJJTEVqaUpOMUNJMjZfdDk0dWJ3bWhuckk5XzRiZVZPYW1NMnUwTEFr?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-21T10:20:57+00:00",
-    "score": 8.03,
+    "score": 7.98,
     "duplicates": 0
+   },
+   {
+    "id": "abf6942690",
+    "title": "U.S. Stock Futures Climb on Tech Boost; PCE Inflation Data Awaited - Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVB4OTljWFc5MVpGZE54NkVuVEwzeTNfZl9VbTRPMXRSdjJzc0E1QU9ZN2trZkViNGItaGFtVk0zUS1KdWdIM1I1YU4tNDlCLXNUc3Z2XzJrWk93U2ROVVJOcFJqRm41WTZRSk8zeVdodDJKZmYzRzJ4S0JCb3ZscXJfTEM5YlFPR2pmVnRzOHRkczJsdnVsTXR6bWNoaGJkUHNITUVndWVRMkhx?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-21T12:48:21+00:00",
+    "score": 7.89,
+    "duplicates": 1
    },
    {
     "id": "76fc1460fe",
@@ -2835,26 +2869,17 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-21T12:00:01+00:00",
-    "score": 7.8,
+    "score": 7.76,
     "duplicates": 1
    },
    {
-    "id": "abf6942690",
-    "title": "U.S. Stock Futures Climb on Tech Boost; PCE Inflation Data Awaited - Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVB4OTljWFc5MVpGZE54NkVuVEwzeTNfZl9VbTRPMXRSdjJzc0E1QU9ZN2trZkViNGItaGFtVk0zUS1KdWdIM1I1YU4tNDlCLXNUc3Z2XzJrWk93U2ROVVJOcFJqRm41WTZRSk8zeVdodDJKZmYzRzJ4S0JCb3ZscXJfTEM5YlFPR2pmVnRzOHRkczJsdnVsTXR6bWNoaGJkUHNITUVndWVRMkhx?oc=5",
+    "id": "9881b01d4b",
+    "title": "Stock Futures Rise as Traders Await Key Inflation Report - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObl9VbzNFRDVMR3VtQXJYdjNqWGg1MHV5LU9mWjFxaXJ3dVFJdFdwN2xnam9iby1NNklacTFNX19jYV9ReC1Td1Q5TDZnVlAzUDlpaWNNZkJ5bzA5SDVwbUZYbzVpQng3czVUNFpkTHdwWVpZLUZEdklVUEUwN3VoUDZLY2NrV1lETHlFdjNYTWFUMlRJQVN1RVpreFhGdGx3Ym9zWmtpRkNlRDRlZHc?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-21T11:32:57+00:00",
-    "score": 7.73,
-    "duplicates": 1
-   },
-   {
-    "id": "0e4f2d0ded",
-    "title": "Stock futures rise as holiday-shortened week begins after rally - qz.com",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1S1BFMlhQMHJleTViVTRibFNLTmFKSzg2OFdPdFZfcElOTm9OcE5RZDZSMkFHczB4SVpsVDdwSEtTcVJOel9TZnNPNkJIWFVyYWFGTlJiYTZyX3pzSlc2YnZSSnNYaVprNFEw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-21T13:05:19+00:00",
-    "score": 7.48,
-    "duplicates": 2
+    "published_utc": "2026-12-21T13:15:20+00:00",
+    "score": 7.47,
+    "duplicates": 0
    },
    {
     "id": "f76cb87fea",
@@ -2862,7 +2887,7 @@
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-21T12:36:19+00:00",
-    "score": 7.4,
+    "score": 7.36,
     "duplicates": 4
    },
    {
@@ -2871,26 +2896,17 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT21vRUs5M1BRU1ZSbUU1MldYeGpyb01vbmZ3emJ6YURqOFhpZGsydkZUTGduQ3RaS0g2MVZGQXE4aWQ0OVUwZ0hXeWtXb2M0ZXZuYkJhQnRGN1llM19FQzJkNUpNWGhnMjdXM2dOQ1F1a3FLNDZaMWt4TDVGWDlVY1AxMFZBM1I4dDduZ0JWRGVRRzBXOFljLW5CWDY2OXdpSlE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-21T11:45:37+00:00",
-    "score": 7.26,
+    "score": 7.22,
     "duplicates": 0
-   },
-   {
-    "id": "b72facf75a",
-    "title": "Treasury yields hold steady as holiday-shortened week begins",
-    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-21T08:41:15+00:00",
-    "score": 7.25,
-    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
+    "US Stock Market Today: S&P 500 Futures Edge Higher On Fed Path And Inflation Test - Simply Wall St [8e5da4da3c]",
     "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN - Benzinga [73d32cd18f]",
+    "Gold falls on hawkish Fed rate outlook ahead of US inflation data - TradingView [8cdafaffa1]",
     "Wall Street's Confidence in Fed Support Wavers as Warsh Puts Inflation First - TradingView [7be8852892]",
-    "Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters [6a8ada95a7]",
-    "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week - Yahoo Finance [2550cb4b84]",
-    "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch - Livemint [cdf5bffbeb]"
+    "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week - Yahoo Finance [2550cb4b84]"
    ],
    "backend": "none",
    "model": null,
