@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-21T15:43:53.362108+00:00",
-  "generated_at_local": "Mon 21 Dec 2026 11:43 AST",
+  "generated_at_utc": "2026-12-21T15:59:07.292576+00:00",
+  "generated_at_local": "Mon 21 Dec 2026 11:59 AST",
   "trading_day": "2026-12-21",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -37,7 +37,7 @@
    "time_utc": "2026-12-22T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "23h 16m",
+   "in": "23h 00m",
    "consensus": "101.6",
    "prior": "103.3"
   },
@@ -48,10 +48,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-21",
-   "as_of_utc": "2026-12-21T15:43:53.362108+00:00",
+   "as_of_utc": "2026-12-21T15:59:07.292576+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7411.0,
+   "last_price": 7424.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -216,8 +216,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-21T15:33:00+00:00",
-    "last_bar_age_min": 10.9,
+    "last_bar_utc": "2026-12-21T15:49:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 1393945.0,
     "prior_day": "2026-12-18",
@@ -1499,20 +1499,28 @@
     {
      "t": "2026-12-21T15:30:00+00:00",
      "o": 7405.5,
-     "h": 7412.75,
+     "h": 7417.75,
      "l": 7401.0,
-     "c": 7411.0,
-     "v": 10874.0
+     "c": 7416.75,
+     "v": 46760.0
+    },
+    {
+     "t": "2026-12-21T15:45:00+00:00",
+     "o": 7417.0,
+     "h": 7426.75,
+     "l": 7413.75,
+     "c": 7424.25,
+     "v": 13573.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-21",
-   "as_of_utc": "2026-12-21T15:43:53.362108+00:00",
+   "as_of_utc": "2026-12-21T15:59:07.292576+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28074.75,
+   "last_price": 28127.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1557,6 +1565,13 @@
      "note": "typical-price VWAP"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 28200.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "pgh",
      "label": "Prior Globex-session high",
      "price": 28153.25,
@@ -1569,6 +1584,13 @@
      "price": 28153.25,
      "group": "week",
      "note": "4 session(s) of data — PARTIAL"
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 28150.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pdh",
@@ -1592,8 +1614,8 @@
      "note": "2026-12-18"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
      "price": 28100.0,
      "group": "round",
      "note": ""
@@ -1604,20 +1626,6 @@
      "price": 28054.5,
      "group": "profile",
      "note": "2026-12-18 RTH, bin 1.0"
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 28050.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 28000.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "onl",
@@ -1684,8 +1692,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-21T15:33:00+00:00",
-    "last_bar_age_min": 10.9,
+    "last_bar_utc": "2026-12-21T15:49:00+00:00",
+    "last_bar_age_min": 10.1,
     "market_state": "open",
     "profile_volume": 472328.0,
     "prior_day": "2026-12-18",
@@ -2967,10 +2975,18 @@
     {
      "t": "2026-12-21T15:30:00+00:00",
      "o": 28040.0,
-     "h": 28087.75,
+     "h": 28110.0,
      "l": 28029.5,
-     "c": 28074.75,
-     "v": 4221.0
+     "c": 28105.25,
+     "v": 17358.0
+    },
+    {
+     "t": "2026-12-21T15:45:00+00:00",
+     "o": 28105.25,
+     "h": 28136.0,
+     "l": 28073.5,
+     "c": 28127.25,
+     "v": 4447.0
     }
    ]
   }
@@ -2983,8 +2999,17 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDZSVlJoUXJ6MGF6ZTJmTzRKa3lmVUh4TVpMLVFCUXNWMUpBVWhhbVI0TTRIQ3FGa01ORW5OX0JTX2E4dUZmNk5qckhHUUljUFB1R0h4WTg5Y0h4a1FjSTBHTnZGZ0FPamV2a3FXMGRtQ0tlOG9Ea0l1X0M2emRwajNibnlUaURfZHNsN1piNm9LMHBTRjlPdzUySUg3RWhxUnhQRGphbm1TRmNIczRuMWxLc1RJU2hidDgyR0pNWVZWVG1mMUNHbNIBzgFBVV95cUxPVFhfeUNTSnBSSmJoTW9nNF9lQy0ycURubERXT0lJNVhCZzI3em1jdUFoUGxMQ29LT3IzQUpIclRhQ1g0c3NMMEpTSDlNYlI0SWl4MjlVTXc3SFpOd2pvR2wxcjZpbGdrQ1hBOWR1d3FLcHd2Tm5ndWY3Z2tFeWt4elZYMHVlUExWeVpvVFBycWFpV2ZOSzJBMGtuZGZBQVFBeDZTcFZpSDRXNHMyMTJDbVRxQ1pzSUdrV090ZXQ3S0ljRlJsTjYzWVpxTmFmQQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-21T13:10:58+00:00",
-    "score": 10.58,
+    "score": 10.53,
     "duplicates": 1
+   },
+   {
+    "id": "8cdafaffa1",
+    "title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN1RKMVNYRjMxM0RyR24zVzFMR0NlNWUyZGhJRE1ZeEZ0S0Zmc1FlYzlMcHFSRmlIaTA2MmEteGkzRG02bkxRUVpnUlB5Y0FpdVJUeEI1Nk1yQnBoZWt6b3JWeU1JTVhOMGxvRGxrOE5OWnE0aHRSdm1uTUttMHZ0LUowVTFwRmdXdGJTTHlrNy1lRDlvWEdpR1ZHYzltX1ZBQzE4YWJybzJ1ZTM3Y3JfQTBETXUzdWtjU3hOVUZyNEduTXlTMkZLWlE1bTdJTlcx?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-21T13:17:33+00:00",
+    "score": 9.55,
+    "duplicates": 3
    },
    {
     "id": "73d32cd18f",
@@ -2992,7 +3017,7 @@
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-21T10:02:54+00:00",
-    "score": 9.55,
+    "score": 9.51,
     "duplicates": 1
    },
    {
@@ -3001,25 +3026,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN2RBV0pYRHAycTZJNmotc3E5eEhSMjctUS1GOWQ1UlNNdl9haHVkcW1fb1NkRHZONkNKTjBEZ1RXbTJOVkdsRzNaOXRENThPREJRenZJTzBYd0JVRWJTbnVFRjQ3UGkzbkhRVTJtZkJzQzdQRXM4aWsxbUVOdWlVdzI0c0tfN0ZxR2RJY1hfbW5IbkZKVmdkSkxrRzdINVZqcGl3dGx2amphQQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-21T14:59:00+00:00",
-    "score": 9.38,
-    "duplicates": 0
-   },
-   {
-    "id": "fff056cc8a",
-    "title": "US Stock Futures Rise as Senate Approves AI Chip Export Controls and OpenAI Halts Experimental Model: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjBFVFV0ajdfVFNhRjUzYlEzRWoxdEFuTkYzQkZsTjd5WEN0MEJxOEU3b2NCLTU5Z2Rma29iazZWMlhSUEtoNzZpNU96UXpxamtIQ0kxS0xRdW1wWDR4elZ5Uk1QYmUxaUtUQWNIVVJJTEVqaUpOMUNJMjZfdDk0dWJ3bWhuckk5XzRiZVZPYW1NMnUwTEFr?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-21T10:20:57+00:00",
-    "score": 7.6,
-    "duplicates": 0
-   },
-   {
-    "id": "76fc1460fe",
-    "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-21T15:01:31+00:00",
-    "score": 7.38,
+    "score": 9.33,
     "duplicates": 0
    },
    {
@@ -3028,7 +3035,43 @@
     "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-21T14:05:11+00:00",
-    "score": 7.23,
+    "score": 8.18,
+    "duplicates": 2
+   },
+   {
+    "id": "fff056cc8a",
+    "title": "US Stock Futures Rise as Senate Approves AI Chip Export Controls and OpenAI Halts Experimental Model: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjBFVFV0ajdfVFNhRjUzYlEzRWoxdEFuTkYzQkZsTjd5WEN0MEJxOEU3b2NCLTU5Z2Rma29iazZWMlhSUEtoNzZpNU96UXpxamtIQ0kxS0xRdW1wWDR4elZ5Uk1QYmUxaUtUQWNIVVJJTEVqaUpOMUNJMjZfdDk0dWJ3bWhuckk5XzRiZVZPYW1NMnUwTEFr?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-21T10:20:57+00:00",
+    "score": 7.56,
+    "duplicates": 0
+   },
+   {
+    "id": "b83ad8ba4f",
+    "title": "Wall Street climbs as investors weigh AI, inflation risks - The Lufkin Daily News",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUnVjZXktZnl5VUs4eVo2YW5HaDJwaHdiWG1lVVkzRjdWUFJlSWxQS25zd0NPUTRqWFdIVWdhQmxockREWHNOTzBDYWI5cEpSNWhBUVlMaE4zaHk1T2hMUWVoMUs4Rm5uMVpwVjFfNkZ0YWRndzM4bDBGUkg4NXByR1NMNmMwVk15RHYzUnQwa2liZE1mU09VYXBPUllYaXNjTGJ6VDdWa2djaHJTNGxST3lJR3ZkcVhQNnFDUkdzX2I2WVVHWm5yOFRCeWpWM3otQlpCUWVoOFZfM1k3ZWdtTU5IaS1kb1pvYTBaTA?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-21T15:18:36+00:00",
+    "score": 7.39,
+    "duplicates": 0
+   },
+   {
+    "id": "f4ab2df271",
+    "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-21T15:01:31+00:00",
+    "score": 7.34,
+    "duplicates": 0
+   },
+   {
+    "id": "2550cb4b84",
+    "title": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVhkYmpNWEJpVGlaNjd6YlQ0bVhIQW51cExwU2Z0ZFVVVWlQa1VEVFNYNFYzVjBGaURpWFlvVGJlWmNYdkNEMFoyR1N1V09SYks5YnFrNk10dHRwS1FERl9vaHdhOFJzTTVwR3RHa2NZZl91VThoejc5aWNOd3R5dTh3eDZvZmlzU3BtX1M5LWlaVnA4RWg5LVR3?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-21T12:01:07+00:00",
+    "score": 7.34,
     "duplicates": 0
    },
    {
@@ -3037,7 +3080,7 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObl9VbzNFRDVMR3VtQXJYdjNqWGg1MHV5LU9mWjFxaXJ3dVFJdFdwN2xnam9iby1NNklacTFNX19jYV9ReC1Td1Q5TDZnVlAzUDlpaWNNZkJ5bzA5SDVwbUZYbzVpQng3czVUNFpkTHdwWVpZLUZEdklVUEUwN3VoUDZLY2NrV1lETHlFdjNYTWFUMlRJQVN1RVpreFhGdGx3Ym9zWmtpRkNlRDRlZHc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-21T13:15:20+00:00",
-    "score": 7.09,
+    "score": 7.05,
     "duplicates": 0
    },
    {
@@ -3046,7 +3089,7 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT21vRUs5M1BRU1ZSbUU1MldYeGpyb01vbmZ3emJ6YURqOFhpZGsydkZUTGduQ3RaS0g2MVZGQXE4aWQ0OVUwZ0hXeWtXb2M0ZXZuYkJhQnRGN1llM19FQzJkNUpNWGhnMjdXM2dOQ1F1a3FLNDZaMWt4TDVGWDlVY1AxMFZBM1I4dDduZ0JWRGVRRzBXOFljLW5CWDY2OXdpSlE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-21T11:45:37+00:00",
-    "score": 6.84,
+    "score": 6.8,
     "duplicates": 0
    },
    {
@@ -3055,44 +3098,17 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVB4OTljWFc5MVpGZE54NkVuVEwzeTNfZl9VbTRPMXRSdjJzc0E1QU9ZN2trZkViNGItaGFtVk0zUS1KdWdIM1I1YU4tNDlCLXNUc3Z2XzJrWk93U2ROVVJOcFJqRm41WTZRSk8zeVdodDJKZmYzRzJ4S0JCb3ZscXJfTEM5YlFPR2pmVnRzOHRkczJsdnVsTXR6bWNoaGJkUHNITUVndWVRMkhx?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-21T11:32:57+00:00",
-    "score": 6.8,
-    "duplicates": 0
-   },
-   {
-    "id": "abf4d980ea",
-    "title": "Stock Market Update: Nikkei Gains 1.5%, S&P 500 Futures Rise 0.2% as Investors Await US PCE Inflation Data - CoinCodex",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjkzM2ExM1E4UVVYVG5qY2tSZ2lNbEFQZjgzTmJEYXI5aS1ZLW9YNFpxRmt5Z2lqbThhczZ2dC1NbDYyY3liQzdzem8zNmtWVmdCaUVzV2d2VGZLT1pwLW11ajRZVllENUxzNEpOQ1RnS0JNNUtnUy1qR2R6WW5XUVRqRTJsSFRFaVZOcF83Wm5RQ3VzZFVGMGtmVzBDUXZ0ck9MMWc0T1FyTzRtZ1V0VTh0UktNME1KRTdjVm5PblZ4WEs5b1hDZkgyem43bHpkbWc?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-21T11:00:00+00:00",
-    "score": 6.71,
-    "duplicates": 0
-   },
-   {
-    "id": "1a21727a55",
-    "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-    "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-21T10:29:41+00:00",
-    "score": 6.63,
-    "duplicates": 0
-   },
-   {
-    "id": "4afa51a0c9",
-    "title": "Gold slips on hawkish Fed rate outlook ahead of U.S. inflation data - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0U1M2tLblctOU9HdXhNVHVFRy1TazNBdll6MWJBTTd4Z2c0dWRldmJFQWJmU25UbjBoNWw3b2t4UzZ5RnJnOUNjaEVDSGc2VHA1TUlpb0x3Q1NFeS1rQ2RhaHFvM0lOeWViRFFUQXZBSjhRbkgzay15ci1JclFyS1JR0gGHAUFVX3lxTE1Ga1NJNFVHYVNvcXlEMkxrVFNHTWpUanNMS21KQTBVM3ltX1ZuNDEwOHhNVUVxeDVkalhHaDNFTERZcGdScXpBSHVxYkRCYThWTEpfRW9QdTc0QnlJMGtlaS1DeG1CaWQ5dVFiUVpUREZlRUV0RS1oTEFBUW1rX1N5MUZXU3JwQQ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-21T03:06:00+00:00",
-    "score": 6.5,
+    "score": 6.76,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
     "US Stock Market Today: S&P 500 Futures Edge Higher On Fed Path And Inflation Test - Simply Wall St [8e5da4da3c]",
+    "Gold falls on hawkish Fed rate outlook ahead of US inflation data - TradingView [8cdafaffa1]",
     "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN - Benzinga [73d32cd18f]",
     "US Treasury Market Watches Inflation, Issuance and the Federal Reserve - kalkine.ca [aaf599d44f]",
-    "US Stock Futures Rise as Senate Approves AI Chip Export Controls and OpenAI Halts Experimental Model: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance [fff056cc8a]",
-    "Fed’s Favorite Inflation Gauge to Cement Tightening Plans - Bloomberg.com [76fc1460fe]"
+    "Treasury yields rise as holiday-shortened week begins [b72facf75a]"
    ],
    "backend": "none",
    "model": null,
