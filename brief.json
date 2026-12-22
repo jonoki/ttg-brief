@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-22T15:40:29.780168+00:00",
-  "generated_at_local": "Tue 22 Dec 2026 11:40 AST",
+  "generated_at_utc": "2026-12-22T15:55:46.129569+00:00",
+  "generated_at_local": "Tue 22 Dec 2026 11:55 AST",
   "trading_day": "2026-12-22",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -109,7 +109,7 @@
    "time_utc": "2026-12-23T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "21h 49m",
+   "in": "21h 34m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -120,10 +120,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-22",
-   "as_of_utc": "2026-12-22T15:40:29.780168+00:00",
+   "as_of_utc": "2026-12-22T15:55:46.129569+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7384.25,
+   "last_price": 7375.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -288,8 +288,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-22T15:30:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-22T15:45:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 1058637.0,
     "prior_day": "2026-12-21",
@@ -1570,10 +1570,18 @@
     },
     {
      "t": "2026-12-22T15:30:00+00:00",
-     "o": 7384.75,
+     "o": 7385.0,
      "h": 7386.25,
-     "l": 7382.25,
-     "c": 7384.25,
+     "l": 7371.0,
+     "c": 7374.75,
+     "v": 35629.0
+    },
+    {
+     "t": "2026-12-22T15:45:00+00:00",
+     "o": 7374.75,
+     "h": 7379.75,
+     "l": 7372.0,
+     "c": 7375.0,
      "v": 0.0
     }
    ]
@@ -1581,10 +1589,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-22",
-   "as_of_utc": "2026-12-22T15:40:29.780168+00:00",
+   "as_of_utc": "2026-12-22T15:55:46.129569+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27802.25,
+   "last_price": 27746.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1678,13 +1686,6 @@
      "note": "2026-12-21"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 27900.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "tdh",
      "label": "Today's RTH high",
      "price": 27861.5,
@@ -1699,16 +1700,16 @@
      "note": "09:30 bar open"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 27850.0,
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 27800.0,
      "group": "round",
      "note": ""
     },
     {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 27800.0,
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 27750.0,
      "group": "round",
      "note": ""
     },
@@ -1717,6 +1718,13 @@
      "label": "Overnight low",
      "price": 27713.25,
      "group": "overnight",
+     "note": ""
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 27700.0,
+     "group": "round",
      "note": ""
     },
     {
@@ -1749,8 +1757,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-22T15:30:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-22T15:45:00+00:00",
+    "last_bar_age_min": 10.8,
     "market_state": "open",
     "profile_volume": 355837.0,
     "prior_day": "2026-12-21",
@@ -3033,8 +3041,16 @@
      "t": "2026-12-22T15:30:00+00:00",
      "o": 27812.25,
      "h": 27815.5,
-     "l": 27793.25,
-     "c": 27802.25,
+     "l": 27719.0,
+     "c": 27746.5,
+     "v": 17936.0
+    },
+    {
+     "t": "2026-12-22T15:45:00+00:00",
+     "o": 27746.75,
+     "h": 27767.75,
+     "l": 27731.5,
+     "c": 27746.25,
      "v": 0.0
     }
    ]
@@ -3048,7 +3064,7 @@
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeDdEVE1UZTRlcUhCV1hucU85eUFvVDJ5OVJqM2p0OWYyR3R1dldqc0RTcHB1d2RZQ2lCc3BfY0Q1dlEwejI1NVk1dUNYQ1MwdTFaSGluRDFLSmp2ejFxQ2VZMlR2SVljS0Jwb3ljR0sxZ1QxczhtQk9RMlRlUXgzYXpPTG1TR3FidDBoQi1DbUlIaFowZjV5UEd4b1ROTC1Nd25XOG92TVdxUjh4UGMwc3RKd0RWMnlvVUpxLWdHSVlTVldtcjl0VGtBeE93bmNHeHZHdWhXZ1hOaWtrbE9OXzVmY2x2LUZnWTlyTWRwajc3MmtvYzlKajVwWGlVelRvVEpvczl2VjNrd9IBjwJBVV95cUxONU9fbFI4d2FFOFgzVXpXa0ZBTEZoQU9tN1lINWo4aVlLS2JOMjI0dDN3VnJNNzJRcllqY2MySnBRbGE3NG1GUFRza2dHTHV1RVgtX1IyN1NTUFkxeE9XZ3hSZ2NkZnpUM2Yyc3Fzdnd3S0dMZ1RNV05ETTh3bjNvNGt5djdQOFNSSm5aOVFBcm5xeW01T0Y4MWdlSW5XWGdSb3MyTkRKQUZWYnhYLWtXLXJGcGJvdTVPU1pDRkFya0F4RklXNkl1YVc4Q3U5a18taTVnRnhCZlpPcjctamxVbkE5cTlFdEx4eDRNaHk4eEtWWWIxTmhRYWlSUzRtcnNqTm9TeERnSmQ5cEZOanEw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-22T10:56:37+00:00",
-    "score": 10.21,
+    "score": 10.17,
     "duplicates": 0
    },
    {
@@ -3057,7 +3073,7 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNVZhS2VoTTJySEFOd3ZxQkJRMlZiVE55R0xKNFRLYWVNR3o5aURMOWw3QWd2MTJsZlpEVmpSSU1XSjAwWkhfcU9mX2daMGt5LUpwX3lJVnY4NmxrSmxhbWx2N05mYVN2QjlfdVpWNGJNU05RYnBHMGxLZ0d6UnE1X29yTU9zVC1CUlZUdDZDMndLQUZjRG1yMXhfMmxSendkSUE?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-22T12:38:00+00:00",
-    "score": 9.49,
+    "score": 9.45,
     "duplicates": 1
    },
    {
@@ -3066,7 +3082,7 @@
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2tRajVYX0R5RVdYQWVNbWxDNmtWaUZQbXdEWnIwWGI1QjNka2N2LVpkRHlMamhscHVhNXhkMzF4UDl0MmRkRS12UWpaQVA2QkwzUm9ocF9CckROVjNVei1lRzR6TFNXOVhXS0NMbl90aEx6aVdQbVhONG5GUjdnYk9WcUpQdlFRRlNwUkgzOW0ycklaTjNVTkROWFhOQ0hGdDFCeFktdWJiRWdBYW9zNDVDS1pHb28?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-22T07:30:47+00:00",
-    "score": 8.64,
+    "score": 8.6,
     "duplicates": 0
    },
    {
@@ -3075,7 +3091,7 @@
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTdnYU5CWWduY1Y0SUozWXpkN19YTGdLZk8tMVlVcUY0c21rNFg3dGtjcDBKSkhuRXMwbnphajVnVVNrVWpHVDNOSTNFc1gxY0N0a0dPTUtUSWhvYkFEVXNuS3NybUwxWW9yWDJ4RThCd3puc0djS1FpVzhnQVZseUJOcHVmTFdpSE9v?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-22T15:36:00+00:00",
-    "score": 8.49,
+    "score": 8.45,
     "duplicates": 0
    },
    {
@@ -3084,7 +3100,7 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFNySDBTbVMxRmg1NllBZWpHZm14dTRycXZSaW5BNC1XZ2JaM1hkQkY5eW92RTE4cjQ2Vkp1WW5JbDZDdG5sQmtKX0xqUVB6c1B3S3l5alZvOWVPV2JNbTlUUm41d0kwRWdEa2syVzYwR3BpLS1PR1hibXZTOFF3bG42eDBXUnZWSDJ1ak9kNVYtdXAyVFNoT0JiMlk5TVZBMi04U2t2UkZiWnhVQXBrbmVyLVU5ZHItdy1GUk5ocWhsM1BnSE1zaUo1SGtOdw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-22T13:18:46+00:00",
-    "score": 8.11,
+    "score": 8.06,
     "duplicates": 0
    },
    {
@@ -3093,7 +3109,16 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVN0RU1LU2RzMUhtVUNPbGVqTXU2c0NLLWg4OUwxVkx3dkVEQkV1RGtzMlkxd3c2aWdLeTllWHNTenVVRjVlTlFFRTJLT0ZSTVBvZUlYaGZZSG5GdGtsbWVFaUhBU3prZGVkbzZEQzJuUzlJazRmZEdOb19NTzhXY2k0V3F4Q3hYWGcteFc5d0pmRlJBbG1WcjVQaWhuQjZsSmEzR1ZR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-22T13:02:57+00:00",
-    "score": 8.06,
+    "score": 8.02,
+    "duplicates": 0
+   },
+   {
+    "id": "cef67734f3",
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-22T15:51:46+00:00",
+    "score": 7.99,
     "duplicates": 0
    },
    {
@@ -3102,17 +3127,8 @@
     "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-22T15:37:27+00:00",
-    "score": 7.99,
+    "score": 7.95,
     "duplicates": 1
-   },
-   {
-    "id": "cef67734f3",
-    "title": "Chip stocks fall after House passes bill tightening AI export controls",
-    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-22T15:04:08+00:00",
-    "score": 7.9,
-    "duplicates": 0
    },
    {
     "id": "0fb5f4d9de",
@@ -3120,7 +3136,7 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-22T09:01:01+00:00",
-    "score": 7.89,
+    "score": 7.85,
     "duplicates": 0
    },
    {
@@ -3129,8 +3145,17 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0pBUl9pRUJkNFRHelNBV0ZjRmNRTUpMUzRubXZ2b2pfZ2hmOXZBVGpmaF93bTJkQTBSWUVGbGNZSWY2THJTRnNMdWVzaGhwaG82anBLemVuY0tNcG5iT0NOOUl6YnQ3VE02Tk85ZkZ6TG53cDd2RUMtVDIyYjJuTnQ5SXQ0TUhmZWhoc0xLLUpNOE9xN2tZbw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-22T10:53:03+00:00",
-    "score": 7.7,
+    "score": 7.66,
     "duplicates": 0
+   },
+   {
+    "id": "d840b9c06b",
+    "title": "US Stock Market Today: S&P 500 Futures Dip On China Chip Export Clampdown - Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHItc1N1ejRMNk1QOWptYzdjTVVyRDQzUmV2WUQ2VDV0ZWdiLWdEc2xCcHBrekxTakx0NEl3Q2dsZ0FMVWpWOVZOLVNyRkNqWmxYNUk5MTZYRVBkc3hGSjhXWnRJSDFfcTdCTjJZYktnMkNBazd6S2IyRVNrTDhVZ2xyMEZBUWVsRzZMSlVEYnlvVGc2UnVvRWNnYlNIVUZUSGE3OEJiaC1qMGVjazctYmRyLTNiSEJwdUo0WF9yVndhVEhwTXI5UW5tTy0tR3Q2ZlHSAdcBQVVfeXFMTS1pQnJiZEhfWkgtZ1l2RjBndnRpRjF5Uk5xSE56WWJqR1dmMTVWNEJ3bGJOWWVmdC1NSHB4c2dLQ0tVREtDMXBZMS0zT2gxTTVpT0ZpUFMtX01RMzZfQlByN0M0dllnQ1U0alBWVnpqczNlNTdIa05xSWlqMUc2NzV2YXE0eVpLWHdrYnphdVpBazd3dmxCQnVBb0EyMWN4SFM1QkFiVXVPUUlxU3VxTG5WXzk2X1lieDNFSDZlazhyQWhtREdFak9vUXBONFRhekZlSUQzNG8?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-22T13:13:26+00:00",
+    "score": 7.55,
+    "duplicates": 1
    },
    {
     "id": "f48afde0bc",
@@ -3138,16 +3163,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcnNfQVlHaUh4bzlmU2JoRG4tWTQzWm84VzJXYzdRX0VubGlxc0VPbkM2UG81UHV5N1V4LTlCMXdVTml2WDcyMXM4aWFEeWhUbmhsbWtTc0Y5dFVBV0xnVm9ydXNObEdWODRBVE1TSWh2Qm5kNVhQU1Q3VVdKbWZjZDAtQWJPeGo0cE9kNEJUNVRVQllnbmRDNHhMNTRtS0xsaDJJRHlkSGxnUQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-22T06:57:00+00:00",
-    "score": 7.55,
-    "duplicates": 0
-   },
-   {
-    "id": "b4e3e091bd",
-    "title": "Gold hits more than three-week low as oil-driven inflation fears lift yields - The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjFWclpaX2RKYVcxM3F3Ql9RWnlhd3hONDBZVGdrTEFPSE9rbjVLX3B2VFpMM3NxeDhYZ1RCdXhFYVVqaWNLUkZvSC1aSFBJdDI0OC1tUGk0Rk5paXlIZ0stUVBLb1FrOEMwYVp0OVhVUEdWYVRLLW1BWFByOGRiU3prSlB4VVllM0hWczdpWmkxc2hOMTh4LV91QkIyN2RVdEs3cTh3QnZYRUFuNkgwb0t2MHk2SF9sQUJFdQ?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-22T14:37:52+00:00",
-    "score": 7.33,
+    "score": 7.5,
     "duplicates": 0
    }
   ],
