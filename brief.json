@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-22T12:56:27.755627+00:00",
-  "generated_at_local": "Tue 22 Dec 2026 08:56 AST",
+  "generated_at_utc": "2026-12-22T13:11:41.043975+00:00",
+  "generated_at_local": "Tue 22 Dec 2026 09:11 AST",
   "trading_day": "2026-12-22",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -109,7 +109,7 @@
    "time_utc": "2026-12-22T15:00:00+00:00",
    "local": "11:00 AST",
    "et": "10:00 ET",
-   "in": "2h 03m",
+   "in": "1h 48m",
    "consensus": "101.6",
    "prior": "103.3"
   },
@@ -120,10 +120,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-22",
-   "as_of_utc": "2026-12-22T12:56:27.755627+00:00",
+   "as_of_utc": "2026-12-22T13:11:41.043975+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7387.0,
+   "last_price": 7374.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -151,7 +151,7 @@
      "label": "Overnight high",
      "price": 7431.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 809 bars"
+     "note": "since 18:00 ET, 824 bars"
     },
     {
      "tag": "vah",
@@ -184,7 +184,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7403.55,
+     "price": 7401.99,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -217,17 +217,17 @@
      "note": "2026-12-21"
     },
     {
-     "tag": "onl",
-     "label": "Overnight low",
-     "price": 7382.0,
-     "group": "overnight",
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
+     "price": 7375.0,
+     "group": "round",
      "note": ""
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
-     "price": 7375.0,
-     "group": "round",
+     "tag": "onl",
+     "label": "Overnight low",
+     "price": 7373.0,
+     "group": "overnight",
      "note": ""
     },
     {
@@ -267,14 +267,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-22T12:46:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-22T13:01:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 1058637.0,
     "prior_day": "2026-12-21",
     "prior_day_rth_range": 51.5,
-    "overnight_range": 49.25,
-    "gap_vs_prior_close": -28.25,
+    "overnight_range": 58.25,
+    "gap_vs_prior_close": -41.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 146.46,
     "atr_days": 14,
@@ -1463,19 +1463,27 @@
      "t": "2026-12-22T12:45:00+00:00",
      "o": 7387.25,
      "h": 7388.5,
-     "l": 7384.75,
-     "c": 7387.0,
-     "v": 420.0
+     "l": 7376.75,
+     "c": 7378.0,
+     "v": 8716.0
+    },
+    {
+     "t": "2026-12-22T13:00:00+00:00",
+     "o": 7378.25,
+     "h": 7378.75,
+     "l": 7373.0,
+     "c": 7374.25,
+     "v": 754.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-22",
-   "as_of_utc": "2026-12-22T12:56:27.755627+00:00",
+   "as_of_utc": "2026-12-22T13:11:41.043975+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27822.75,
+   "last_price": 27751.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1510,7 +1518,7 @@
      "label": "Overnight high",
      "price": 28278.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 809 bars"
+     "note": "since 18:00 ET, 824 bars"
     },
     {
      "tag": "pdo",
@@ -1548,18 +1556,18 @@
      "note": "2026-12-21 RTH, bin 1.0"
     },
     {
-     "tag": "onvwap",
-     "label": "Overnight VWAP",
-     "price": 28032.26,
-     "group": "overnight",
-     "note": "typical-price VWAP"
-    },
-    {
      "tag": "val",
      "label": "Prior-day VAL",
      "price": 28029.0,
      "group": "profile",
      "note": "70 % value area"
+    },
+    {
+     "tag": "onvwap",
+     "label": "Overnight VWAP",
+     "price": 28022.71,
+     "group": "overnight",
+     "note": "typical-price VWAP"
     },
     {
      "tag": "pdl",
@@ -1571,35 +1579,35 @@
     {
      "tag": "rn_major_up",
      "label": "Round 100 above",
-     "price": 27900.0,
+     "price": 27800.0,
      "group": "round",
      "note": ""
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 27850.0,
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 27750.0,
      "group": "round",
      "note": ""
     },
     {
      "tag": "onl",
      "label": "Overnight low",
-     "price": 27810.0,
+     "price": 27742.0,
      "group": "overnight",
      "note": ""
     },
     {
      "tag": "wl",
      "label": "Week low",
-     "price": 27810.0,
+     "price": 27742.0,
      "group": "week",
      "note": ""
     },
     {
      "tag": "rn_major_dn",
      "label": "Round 100 below",
-     "price": 27800.0,
+     "price": 27700.0,
      "group": "round",
      "note": ""
     },
@@ -1619,14 +1627,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-22T12:46:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-22T13:01:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 355837.0,
     "prior_day": "2026-12-21",
     "prior_day_rth_range": 360.0,
-    "overnight_range": 468.0,
-    "gap_vs_prior_close": -361.75,
+    "overnight_range": 536.0,
+    "gap_vs_prior_close": -433.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 761.51,
     "atr_days": 14,
@@ -2815,9 +2823,17 @@
      "t": "2026-12-22T12:45:00+00:00",
      "o": 27822.75,
      "h": 27829.0,
-     "l": 27813.75,
-     "c": 27822.75,
-     "v": 75.0
+     "l": 27766.5,
+     "c": 27768.0,
+     "v": 3328.0
+    },
+    {
+     "t": "2026-12-22T13:00:00+00:00",
+     "o": 27769.25,
+     "h": 27770.75,
+     "l": 27742.0,
+     "c": 27751.25,
+     "v": 462.0
     }
    ]
   }
@@ -2825,31 +2841,13 @@
  "news": {
   "headlines": [
    {
-    "id": "12016fca0d",
-    "title": "US Markets Today: Nasdaq futures fall 1% as chip stocks slide on China curbs, crude oil fuels inflation worries - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeDdEVE1UZTRlcUhCV1hucU85eUFvVDJ5OVJqM2p0OWYyR3R1dldqc0RTcHB1d2RZQ2lCc3BfY0Q1dlEwejI1NVk1dUNYQ1MwdTFaSGluRDFLSmp2ejFxQ2VZMlR2SVljS0Jwb3ljR0sxZ1QxczhtQk9RMlRlUXgzYXpPTG1TR3FidDBoQi1DbUlIaFowZjV5UEd4b1ROTC1Nd25XOG92TVdxUjh4UGMwc3RKd0RWMnlvVUpxLWdHSVlTVldtcjl0VGtBeE93bmNHeHZHdWhXZ1hOaWtrbE9OXzVmY2x2LUZnWTlyTWRwajc3MmtvYzlKajVwWGlVelRvVEpvczl2VjNrd9IBjwJBVV95cUxONU9fbFI4d2FFOFgzVXpXa0ZBTEZoQU9tN1lINWo4aVlLS2JOMjI0dDN3VnJNNzJRcllqY2MySnBRbGE3NG1GUFRza2dHTHV1RVgtX1IyN1NTUFkxeE9XZ3hSZ2NkZnpUM2Yyc3Fzdnd3S0dMZ1RNV05ETTh3bjNvNGt5djdQOFNSSm5aOVFBcm5xeW01T0Y4MWdlSW5XWGdSb3MyTkRKQUZWYnhYLWtXLXJGcGJvdTVPU1pDRkFya0F4RklXNkl1YVc4Q3U5a18taTVnRnhCZlpPcjctamxVbkE5cTlFdEx4eDRNaHk4eEtWWWIxTmhRYWlSUzRtcnNqTm9TeERnSmQ5cEZOanEw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-22T10:56:37+00:00",
-    "score": 10.67,
-    "duplicates": 0
-   },
-   {
-    "id": "b2ead272bf",
-    "title": "Nasdaq 100 and S&P 500 Futures Lower on China Chip Export Controls - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2tRajVYX0R5RVdYQWVNbWxDNmtWaUZQbXdEWnIwWGI1QjNka2N2LVpkRHlMamhscHVhNXhkMzF4UDl0MmRkRS12UWpaQVA2QkwzUm9ocF9CckROVjNVei1lRzR6TFNXOVhXS0NMbl90aEx6aVdQbVhONG5GUjdnYk9WcUpQdlFRRlNwUkgzOW0ycklaTjNVTkROWFhOQ0hGdDFCeFktdWJiRWdBYW9zNDVDS1pHb28?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-22T07:30:47+00:00",
-    "score": 9.1,
-    "duplicates": 0
-   },
-   {
-    "id": "8814a22f22",
-    "title": "S&P 500, Nasdaq futures dip as chip export-control bill rekindles AI jitters - Y100 WNCY",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNGJkME12ckhieDF6YksyRGRPMkphTmNiM083cW1PZ2k3eEFySFRyMzZWRFdSMkNPZ0JoQzJ6Ml9ZTUZLR1NPbjZVY3ZjZWpHMDh3Sm9JUDN4ZHFCWi1iZmtOWGt3VXVhcDduaDlvdjhTZDVuazRZcUJTWFhpYU96d1VmMy1jX2w3Z3pCWklzb05mQzFnTTBuckxDQVhHQi0wQl9tRVU1RQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-22T12:50:08+00:00",
-    "score": 8.48,
-    "duplicates": 5
+    "id": "cef67734f3",
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-22T12:26:53+00:00",
+    "score": 8.38,
+    "duplicates": 1
    },
    {
     "id": "0fb5f4d9de",
@@ -2857,16 +2855,7 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-22T09:01:01+00:00",
-    "score": 8.35,
-    "duplicates": 0
-   },
-   {
-    "id": "d3d5df1ad5",
-    "title": "Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0pBUl9pRUJkNFRHelNBV0ZjRmNRTUpMUzRubXZ2b2pfZ2hmOXZBVGpmaF93bTJkQTBSWUVGbGNZSWY2THJTRnNMdWVzaGhwaG82anBLemVuY0tNcG5iT0NOOUl6YnQ3VE02Tk85ZkZ6TG53cDd2RUMtVDIyYjJuTnQ5SXQ0TUhmZWhoc0xLLUpNOE9xN2tZbw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-22T10:53:03+00:00",
-    "score": 8.16,
+    "score": 8.3,
     "duplicates": 0
    },
    {
@@ -2875,7 +2864,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcnNfQVlHaUh4bzlmU2JoRG4tWTQzWm84VzJXYzdRX0VubGlxc0VPbkM2UG81UHV5N1V4LTlCMXdVTml2WDcyMXM4aWFEeWhUbmhsbWtTc0Y5dFVBV0xnVm9ydXNObEdWODRBVE1TSWh2Qm5kNVhQU1Q3VVdKbWZjZDAtQWJPeGo0cE9kNEJUNVRVQllnbmRDNHhMNTRtS0xsaDJJRHlkSGxnUQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-22T06:57:00+00:00",
-    "score": 8.0,
+    "score": 7.96,
     "duplicates": 0
    },
    {
@@ -2884,17 +2873,8 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNVZhS2VoTTJySEFOd3ZxQkJRMlZiVE55R0xKNFRLYWVNR3o5aURMOWw3QWd2MTJsZlpEVmpSSU1XSjAwWkhfcU9mX2daMGt5LUpwX3lJVnY4NmxrSmxhbWx2N05mYVN2QjlfdVpWNGJNU05RYnBHMGxLZ0d6UnE1X29yTU9zVC1CUlZUdDZDMndLQUZjRG1yMXhfMmxSendkSUE?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-22T12:38:00+00:00",
-    "score": 7.95,
+    "score": 7.91,
     "duplicates": 1
-   },
-   {
-    "id": "cef67734f3",
-    "title": "Chip stocks fall after House passes bill tightening AI export controls",
-    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-22T12:26:53+00:00",
-    "score": 7.92,
-    "duplicates": 0
    },
    {
     "id": "6287aa7303",
@@ -2902,44 +2882,80 @@
     "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-22T12:29:11+00:00",
-    "score": 7.92,
+    "score": 7.88,
     "duplicates": 1
    },
    {
-    "id": "1f125e614d",
-    "title": "Wall Street and oil gain as investors eye AI, inflation risks - Euronext Markets: Real-time Stock Market Data | live",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY05idzlwUjJhN1JxOXZiSHNITzYtMWZfYVFiQ0JmbWl4eG4tSWJlQjFZRTBvd21KblBnckNDdzRxd1BreEFTRXhHUEU5MUpkUEJxQWlnNDdYV3lmSFc1NWNKWTB1cHpZOGVkLV9fQUJ6N3BDejNhZW9jMG5zdWpQNkxjM0lNdkxwYXN4ZHlWWXlWb3RsTGZXWk54eC1JS1RDRXM4?oc=5",
+    "id": "2022585ae6",
+    "title": "The Fed expects inflation to cool in 2027. But it was wrong about 2026. - The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmF2eDFhWjFzdHN3VkxpNzVxNVl1MHpaZ3FZMkFfZ2hiaTBRZGotUm1rSmV4Q3ozQnpBV19EOUp4aXNZSk9rdlB3Q24ycm5mZnFTYlJMMjNlSEhLcU50WFpTOFlmd3owMENZNkJwLWFydXNnZjFfR3ZaTDlENlRTaGsyMTY0RDUwZ3VrR2xSb0dpSjNtV1I1UDFDOHZoRzZoYnZzalJuOG9hUzRoNTlCOA?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-22T07:01:57+00:00",
-    "score": 7.52,
+    "published_utc": "2026-12-22T13:03:09+00:00",
+    "score": 7.48,
     "duplicates": 0
    },
    {
-    "id": "2bb988565b",
-    "title": "Nasdaq Futures Plunge as Chip Curbs Rattle AI Trade - Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXRFX0phaDFEZlp5b2NOc0VQNXBkYjRXdGgtMUpKM1NnWTVzTFpiRWZMVFpQU09na25yVkNOcUEzNG90Vk9pVE92ZmZwZHlISWNwYzFSZnNheHlCTGF5RFlma2ZEbDFwdEZOaUtWd253UjhZaFlVaEpSSTRZWlJSQzl6M1NNR0k5SFhPZjFVNWVxWWFQT0FpX2xXcw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-22T11:35:46+00:00",
-    "score": 7.28,
+    "id": "25888125eb",
+    "title": "Wall Street and oil gain as investors eye AI, inflation risks - Virginia Business",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUhtbWJCRG5JZ09nclIzUWtrUmQ2ZmdPOW1ua0RxbUdJVFV2OG5pTUVWajQ0VkNZbG9MaHhfWTNkTEt4bGtvQWtIbDlYMTk5cl9fWVVwTWprX0JlSkNLcjltd1JSLVJGb3N4MFVLanVjSjl0WkZseGw0YTluZUdKTzVhWUIwaDRxN18yOXh3dGsyZ3ZB?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-22T03:09:37+00:00",
+    "score": 7.33,
+    "duplicates": 1
+   },
+   {
+    "id": "f2d8b442da",
+    "title": "Asian Shares Mixed Amid AI Doubts, Inflation Concerns - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3BwYWRKSVNDc3UxN1FmeXd4R0hWNHV6MFRMUWFHRzRyZHRqb3ZkUGFiSzR3TXVzUlFHeGd1NEdSVnk1cUx1OVBSZmpUV1BtdDItM1VnNl9KMGNibUc5a1oyMlhTbmV6ei0tTERTX0tnZDEwWVNGTHhGTE9BcHNiWWt0QXVmV2lBa3pORQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-22T08:46:00+00:00",
+    "score": 6.76,
     "duplicates": 0
    },
    {
-    "id": "f4b7b8fb9e",
-    "title": "Tech stock futures drop as new U.S. chip export curbs cloud year-end rally hopes - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObXBvSDNNZWdFNmN4aldHWjBRb1d5V2V3XzVrRDdvSUVpb3E2NElxQnJtSWRwaU5nbWhETW5YaHBlYVpjeUJkbTlWYWo0OXVONDVCQjZyVTVYdDhjR2ktVm9OWnZrb0FMa3FlNFZJeUg3VGdZQzJpM3Z5Q2FfYUVMQ3dlYVBsS05FNk5EaEhIWUJLMTdVM1NlQWNwSW83TFpTbUszU1FHQ2JCUFRKUGR3dmpFR2hMVU9Bb19EVUdENmVITlNKYzAw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-22T11:22:08+00:00",
-    "score": 7.24,
+    "id": "401f616fa0",
+    "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+    "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-22T10:57:00+00:00",
+    "score": 6.63,
     "duplicates": 0
+   },
+   {
+    "id": "3f2e3c0a99",
+    "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-22T10:50:41+00:00",
+    "score": 6.61,
+    "duplicates": 0
+   },
+   {
+    "id": "cf48a26747",
+    "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk5zTjJtNjM2NE9na1BwOVpjQTlPZS1wdFE1UGphRWM3TmQ4al9mZEhSMElMSnFxMklPd1psbVBIY0VmdXY3VnVWRC0wNEZ0dVV5S2JkYlZFUGVOcmw2YVJDTHBteGNhUWJTV3laYklhaWZ6Y1JJTEpaSURDYVd3Y1hSX0tJUQ?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-22T10:30:00+00:00",
+    "score": 6.55,
+    "duplicates": 0
+   },
+   {
+    "id": "5834bfa7fb",
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "source": "fed_press",
+    "published_utc": "2026-12-21T21:00:00+00:00",
+    "score": 6.5,
+    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
-    "US Markets Today: Nasdaq futures fall 1% as chip stocks slide on China curbs, crude oil fuels inflation worries - Livemint [12016fca0d]",
-    "Nasdaq 100 and S&P 500 Futures Lower on China Chip Export Controls - FXEmpire [b2ead272bf]",
-    "S&P 500, Nasdaq futures dip as chip export-control bill rekindles AI jitters - Y100 WNCY [8814a22f22]",
+    "Chip stocks fall after House passes bill tightening AI export controls [cef67734f3]",
     "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool [0fb5f4d9de]",
-    "Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus - Yahoo Finance [d3d5df1ad5]"
+    "Federal Reserve hits the brakes on liquidity reform! Wall Street's hopes for regulatory relief dashed as tensions over U.S. Treasury demand come to the fore. - 富途牛牛 [f48afde0bc]",
+    "Can Kevin Warsh's Fed get inflation to the 2% target? - Fortune [9297164f56]",
+    "10-year yield remains above 5% as investors look ahead to a key inflation gauge [6287aa7303]"
    ],
    "backend": "none",
    "model": null,
