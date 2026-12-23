@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-23T11:25:03.166447+00:00",
-  "generated_at_local": "Wed 23 Dec 2026 07:25 AST",
+  "generated_at_utc": "2026-12-23T11:40:17.727834+00:00",
+  "generated_at_local": "Wed 23 Dec 2026 07:40 AST",
   "trading_day": "2026-12-23",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -109,7 +109,7 @@
    "time_utc": "2026-12-23T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "2h 04m",
+   "in": "1h 49m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -120,10 +120,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-23",
-   "as_of_utc": "2026-12-23T11:25:03.166447+00:00",
+   "as_of_utc": "2026-12-23T11:40:17.727834+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7393.75,
+   "last_price": 7391.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -158,7 +158,7 @@
      "label": "Overnight high",
      "price": 7398.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 726 bars"
+     "note": "since 18:00 ET, 741 bars"
     },
     {
      "tag": "pdh",
@@ -198,7 +198,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7380.51,
+     "price": 7380.74,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -267,14 +267,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-23T11:15:00+00:00",
-    "last_bar_age_min": 10.1,
+    "last_bar_utc": "2026-12-23T11:30:00+00:00",
+    "last_bar_age_min": 10.3,
     "market_state": "open",
     "profile_volume": 914854.0,
     "prior_day": "2026-12-22",
     "prior_day_rth_range": 45.5,
     "overnight_range": 45.0,
-    "gap_vs_prior_close": 7.5,
+    "gap_vs_prior_close": 5.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 148.55,
     "atr_days": 14,
@@ -1415,8 +1415,16 @@
      "t": "2026-12-23T11:15:00+00:00",
      "o": 7396.0,
      "h": 7396.0,
-     "l": 7393.25,
-     "c": 7393.75,
+     "l": 7390.75,
+     "c": 7391.25,
+     "v": 1669.0
+    },
+    {
+     "t": "2026-12-23T11:30:00+00:00",
+     "o": 7391.25,
+     "h": 7391.75,
+     "l": 7390.5,
+     "c": 7391.25,
      "v": 0.0
     }
    ]
@@ -1424,10 +1432,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-23",
-   "as_of_utc": "2026-12-23T11:25:03.166447+00:00",
+   "as_of_utc": "2026-12-23T11:40:17.727834+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27837.25,
+   "last_price": 27813.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1462,7 +1470,7 @@
      "label": "Overnight high",
      "price": 27936.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 726 bars"
+     "note": "since 18:00 ET, 741 bars"
     },
     {
      "tag": "rn_major_up",
@@ -1516,7 +1524,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 27773.55,
+     "price": 27774.09,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1571,14 +1579,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-23T11:15:00+00:00",
-    "last_bar_age_min": 10.1,
+    "last_bar_utc": "2026-12-23T11:30:00+00:00",
+    "last_bar_age_min": 10.3,
     "market_state": "open",
     "profile_volume": 351209.0,
     "prior_day": "2026-12-22",
     "prior_day_rth_range": 283.75,
     "overnight_range": 351.25,
-    "gap_vs_prior_close": 14.5,
+    "gap_vs_prior_close": -9.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 787.99,
     "atr_days": 14,
@@ -2717,10 +2725,18 @@
     },
     {
      "t": "2026-12-23T11:15:00+00:00",
-     "o": 27837.75,
+     "o": 27838.0,
      "h": 27839.25,
-     "l": 27817.75,
-     "c": 27837.25,
+     "l": 27809.5,
+     "c": 27811.75,
+     "v": 1053.0
+    },
+    {
+     "t": "2026-12-23T11:30:00+00:00",
+     "o": 27812.5,
+     "h": 27813.5,
+     "l": 27804.0,
+     "c": 27813.5,
      "v": 0.0
     }
    ]
@@ -2734,8 +2750,8 @@
     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-23T10:06:04+00:00",
-    "score": 10.78,
-    "duplicates": 1
+    "score": 11.24,
+    "duplicates": 2
    },
    {
     "id": "72f1909f9d",
@@ -2743,7 +2759,7 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXlRbWc4ZHg1d2NKU0trYU40MlVXR2RQc0JtZW4tUWUxZjMyRE5CWGk3X1RSak5aVkNiaXBQS3JOV0xBMHRiaDQzYnNEZDlYWmtWVnBxYzhLaEZmazA3ZVJTQzQ5bEZHRnlvRThwU2pwQVQtY09iVU50SEpPYWExc2xpeDNlX2pF?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T10:52:59+00:00",
-    "score": 10.41,
+    "score": 10.37,
     "duplicates": 6
    },
    {
@@ -2752,7 +2768,7 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T09:44:14+00:00",
-    "score": 10.22,
+    "score": 10.18,
     "duplicates": 0
    },
    {
@@ -2761,7 +2777,7 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1NOZXhTQ3RzdWxKdHI5cDl5REZBNkZ4eVp5czBBb3lTeE9zUXRMT3Y4SHFtYWU3S1FEa2p6SUpZb2R5SEozQzN1R0JVRkNERy1PWkV2Mi1YeXpRN05hUGJyTXJIUXpMa19lSEhZSGl4T25wN0ZwdFMzdy1wX1lQaEdZN21NWW9iQUs5YjJqcy1CeGlCWnc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T08:02:22+00:00",
-    "score": 9.94,
+    "score": 9.89,
     "duplicates": 0
    },
    {
@@ -2770,7 +2786,7 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONERKc3E1S0pJRTNBSWUtM2pCSTZlM2NFMDFLWGJMZjdZZEhYSjRBaVR6VUN3d1NOaEVUTVQ2dHMxODk1czk2ZkxUUnV4YXpxZl9Db25zV3F2dmVXSF9KdnAxMzVIaGNkLXFRZW9kX1hZc2xpb3ZVMkhVTGx3ODJfVW1EbmZpQWpxa2VUS3ZpblI1LTF4endPbDJaREwtWVE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T07:36:25+00:00",
-    "score": 9.86,
+    "score": 9.82,
     "duplicates": 0
    },
    {
@@ -2779,7 +2795,7 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHRvZk1VaDBaUDIxZXFablFnVDQ2QzlXaGp6VVhGQnc3U0VKOF9GQ2pGR09MbWRkb3RPZ2pXZVdnWmVjanBqZ3lmV3FXNlJ0MFAxaUdST1NPZm5YSVItcnRCQTVuMGIwSG9QRnNNODlIOTU0bEp0OFR3WGhibzdUb0NYbF9ZcVFmbDdSN09PWFowRmJ2alJNaEpCMUpYNmZENDlTd3ZobUJ1Ylg0RV9rMEpQOXVxMktLTEw5VUZBaDg3YWV2Z0dJNGV2MFJocXlPcW5LRGRB?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T11:10:55+00:00",
-    "score": 9.46,
+    "score": 9.42,
     "duplicates": 0
    },
    {
@@ -2788,7 +2804,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T10:55:21+00:00",
-    "score": 9.42,
+    "score": 9.38,
     "duplicates": 2
    },
    {
@@ -2797,7 +2813,7 @@
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUkE2Z2p2RkpVTkZ6Zk83WEhzVU9jOF9XdnRIRFdQb0pIYnRVclZJaUR0a25FYTIzX0l2ZlhpM1ZCZ1c3MFhoZzF2ZUpVQUFpMkd1cWdkUjVuakdqalo4NDNwRDBqQWtTeDhmNXJnQlBSYmtPUzIyYjFLck5vdzhtNGlUenR0bG1idkRGU0RyRllnbnFpZlUzdVV3WGR5TnF4Ym1vbUNiRktyN2RJREhOOEpuSXl2V2Z6aU15VDJNVS1wcUQ2bzcxNEloVGtNaWxGZ1hiRTR3ZVZjVEpJa1J5bklyWVNsTFcwemdNSHJXOW9UZw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T06:09:36+00:00",
-    "score": 9.12,
+    "score": 9.08,
     "duplicates": 1
    },
    {
@@ -2806,7 +2822,7 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkJfQ0V5M2x5MEtzZm1qNFV6dkE3eHFOOWZvUUhHLWNoYVR3c2JoVUREN1RMT1dYRVNra3VpZ3R5eXhaRjNFWm5qcU5HXzFheXhfazEyZkYyRmxRNmNhQTU0bDMzTWFZMEVzd1VHbEFEYlIyWFJXbTdLQ1RMMHpCN0gzd1dKeG5WOFAyX29SWWpDWEE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T04:34:00+00:00",
-    "score": 8.86,
+    "score": 8.82,
     "duplicates": 0
    },
    {
@@ -2815,26 +2831,26 @@
     "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-23T11:16:00+00:00",
-    "score": 7.47,
+    "score": 7.93,
+    "duplicates": 1
+   },
+   {
+    "id": "59368708a8",
+    "title": "Answers To 3 Key Questions About Yields, The Fed, And AI Debt - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYjlOc2tSclZZU2hDZmpJeFc3UzBSNjNrNUpqcFc5UVdwMkY0cUszQmE1QktreHBrd3RPVDRLeVZyQkVhWThKeTNoYXQwcG1IT3lqM1ZvVk15TTRWR0IxbDhMZG1MN0dob0xMUElndHdRN3NBcngtZVI1N2RhdEl3SUt3ZkY5S3dnMjlMQTZEUHJST1g0Si0w?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-23T08:45:00+00:00",
+    "score": 7.51,
     "duplicates": 0
    },
    {
-    "id": "832add0a64",
-    "title": "Stock Market Today: Dow, S&P 500 Futures Rise Ahead of PCE Inflation Data — SPCX, ANT, KODK in Focus - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-23T11:12:31+00:00",
+    "id": "d285bd9f2b",
+    "title": "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2pkbnlIelBOTXpCNnAwZ1JjOE1WMDBCUXk4Wlk1RUlVWmQyWmNqQnJJZnBwNm5BM05qY2xJZ2tPWG9hOVZBbUxkRTlCdEQwQ21xb3gtVHZWX1BUNS11emQwaXRGQndRd0J2SVM2VENSbjlER0hvODlYS0JRbC1KMkNwZjJRM0tPTHJkX21Sc1c3TUw4Sjk3TUNTS0k5U2FjUkNjNFY0Q0xWSkVGT1hSTTlMcnNwY2tOMTRzcHZVdmozRXp3UjM1dnR5RWtReFEt?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-23T08:30:00+00:00",
     "score": 7.47,
-    "duplicates": 0
-   },
-   {
-    "id": "709d195350",
-    "title": "U.S. stock futures stabilize with key inflation report ahead - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFRzclh3WjV6TTZTREhQU3ZWcHZLd3pEb05XMnA3eHNORUxTMDBGWVktaWhuR0gxYkNvS1JvZzhqZ01xZVRQVlJjUVRsc0lGcEhLTVlHSnAzdWVyNmFtZnI2VDhBb01xUlkwS2MyYm9JZlpoRDNZYWlEdU90bUQ5MVVKUTU3a2l1WEI1bGZqVWdTUUQwUWVSSlBvcnVoVUpxc0pmUkZFSExKYzFxTF9sUml4WWRzSHEwQVJ6c1MxQmlTUDRjc3c?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-23T09:56:15+00:00",
-    "score": 7.25,
-    "duplicates": 0
+    "duplicates": 1
    }
   ],
   "summary": {
