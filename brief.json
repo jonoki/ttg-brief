@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-23T14:56:09.301979+00:00",
-  "generated_at_local": "Wed 23 Dec 2026 10:56 AST",
+  "generated_at_utc": "2026-12-23T15:11:23.320858+00:00",
+  "generated_at_local": "Wed 23 Dec 2026 11:11 AST",
   "trading_day": "2026-12-23",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -109,7 +109,7 @@
    "time_utc": "2026-12-23T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "3h 03m",
+   "in": "2h 48m",
    "consensus": null,
    "prior": null
   },
@@ -120,10 +120,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-23",
-   "as_of_utc": "2026-12-23T14:56:09.301979+00:00",
+   "as_of_utc": "2026-12-23T15:11:23.320858+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7401.5,
+   "last_price": 7410.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -282,14 +282,14 @@
     {
      "tag": "pwl",
      "label": "Prior-week low",
-     "price": 7174.25,
+     "price": 7184.75,
      "group": "week",
      "note": "2 session(s) of data — PARTIAL"
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-23T14:46:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-23T15:01:00+00:00",
+    "last_bar_age_min": 10.4,
     "market_state": "open",
     "profile_volume": 914854.0,
     "prior_day": "2026-12-22",
@@ -1547,20 +1547,28 @@
     {
      "t": "2026-12-23T14:45:00+00:00",
      "o": 7411.0,
-     "h": 7412.0,
-     "l": 7401.5,
-     "c": 7401.5,
-     "v": 5937.0
+     "h": 7412.5,
+     "l": 7399.0,
+     "c": 7409.75,
+     "v": 55365.0
+    },
+    {
+     "t": "2026-12-23T15:00:00+00:00",
+     "o": 7410.0,
+     "h": 7413.25,
+     "l": 7406.75,
+     "c": 7410.75,
+     "v": 4883.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-23",
-   "as_of_utc": "2026-12-23T14:56:09.301979+00:00",
+   "as_of_utc": "2026-12-23T15:11:23.320858+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27901.75,
+   "last_price": 27982.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1591,6 +1599,13 @@
      "note": "2 session(s) of data — PARTIAL"
     },
     {
+     "tag": "tdh",
+     "label": "Today's RTH high",
+     "price": 28002.5,
+     "group": "today",
+     "note": "so far"
+    },
+    {
      "tag": "rn_major_up",
      "label": "Round 100 above",
      "price": 28000.0,
@@ -1598,15 +1613,8 @@
      "note": ""
     },
     {
-     "tag": "tdh",
-     "label": "Today's RTH high",
-     "price": 27973.0,
-     "group": "today",
-     "note": "so far"
-    },
-    {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
      "price": 27950.0,
      "group": "round",
      "note": ""
@@ -1712,7 +1720,7 @@
     {
      "tag": "pwl",
      "label": "Prior-week low",
-     "price": 27242.75,
+     "price": 27284.0,
      "group": "week",
      "note": "2 session(s) of data — PARTIAL"
     },
@@ -1725,8 +1733,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-23T14:46:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-23T15:01:00+00:00",
+    "last_bar_age_min": 10.4,
     "market_state": "open",
     "profile_volume": 351209.0,
     "prior_day": "2026-12-22",
@@ -2984,10 +2992,18 @@
     {
      "t": "2026-12-23T14:45:00+00:00",
      "o": 27957.25,
-     "h": 27961.5,
+     "h": 27975.75,
      "l": 27900.0,
-     "c": 27901.75,
-     "v": 3042.0
+     "c": 27961.25,
+     "v": 23318.0
+    },
+    {
+     "t": "2026-12-23T15:00:00+00:00",
+     "o": 27960.0,
+     "h": 28002.5,
+     "l": 27946.0,
+     "c": 27982.25,
+     "v": 2015.0
     }
    ]
   }
@@ -3000,8 +3016,8 @@
     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-23T14:23:44+00:00",
-    "score": 10.91,
-    "duplicates": 1
+    "score": 11.37,
+    "duplicates": 2
    },
    {
     "id": "03e681a7a4",
@@ -3009,8 +3025,35 @@
     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-23T14:20:19+00:00",
-    "score": 10.9,
+    "score": 10.86,
     "duplicates": 1
+   },
+   {
+    "id": "3d1e8c7d46",
+    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR05PV3pzVW5SMUFSWTZ5RE8tRW1McFVDRkcyQlNJclg5R2ZaMVZoNFJGeDlGLVJmVjVlZGhxYy13QVIyY3RCbHRRYURhRXZQMWQ2SmNGTk42dHp1UXNNd0xicFFPT3ZhdEZzNXZiQzc2T250RGl2NjU4aXRzU29aVTBOSnJJbXJnVXVTdmFpTUh0bDdYcnpjZDVDY2hHYjRWczVDRC1aVjZBY3pyd3o1bkhB?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T11:17:04+00:00",
+    "score": 10.85,
+    "duplicates": 2
+   },
+   {
+    "id": "d85f4dfb5e",
+    "title": "US November Core PCE Rises 3.4% Year-on-Year to Three-Year High; Traders Keep Betting on January Rate Hike, US Stock Futures Diverge - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HelQ4UGZCaFczNDQ4WXdyamQyZEkyWERoODMza1hDOFZjRXNtenJRYWItbVN6X2lscEZQN2JHQ2VoaWlBd2F0TENXS3M4clBJLV9mM2FhWjhqQllBaU1qZmo3dmpzRzBUQmNRbXBWelpXTWI1RFE?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T14:25:00+00:00",
+    "score": 10.37,
+    "duplicates": 0
+   },
+   {
+    "id": "24e30064bd",
+    "title": "US stock futures steady before inflation data; AI trade watched - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHZCTW1nSVR1V3FEUGFwX0toR3NObktaX1ZMbXdfM050NG1jM2hXTXRSSTFRY1RFMkExRVo1Ti1QQVdzYkdRbk91RGpaRWo0UDhOSG50aHIyN2NhVzFfenZqcE5TYXBSaWxJYlhBeEozak51SDF0RVp3QXNFQTBNWGhGLVVhaThtem1oTk5xRUlSUkh0SGl6M2VmOUhILTdDTUlTOUlKZmQ0TnNXeGphY0txc0VFdk1xNnNrT0hxdThBNWhxNHJmMmJFeFU?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T12:39:56+00:00",
+    "score": 10.08,
+    "duplicates": 4
    },
    {
     "id": "04b7786518",
@@ -3018,7 +3061,7 @@
     "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-23T14:25:00+00:00",
-    "score": 9.91,
+    "score": 9.87,
     "duplicates": 2
    },
    {
@@ -3027,7 +3070,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1Z3ZEcHJFQ1dCdzRJZmd1ak83Y2laZ3lMcUxXUWJEQVRIbEwyZkJHNVN4bGJiVTZVRWQ2VDl1dkdXcDRsMjg2dWV6eS00V2JqRmplY1hFa1FOcWVET084YVlkajFyQUdEZWdlZFNFZXBSWnFFOUE?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-23T14:03:12+00:00",
-    "score": 9.35,
+    "score": 9.31,
     "duplicates": 0
    },
    {
@@ -3036,80 +3079,53 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2s4ZXdmMjJpYTUtX0FkVS1qVXpHM1A5cE9leU1jS0RWRGc5dUJ5SkNlSUlMUkpxUUNON09VaWFPeWxMQzJkMlUzQ0djdG5ycmdnVkRxZTFYNlJqaW5wVjVaSWctLVgwUHZZSGE0em40R1pTVzQ1QnVwWXlZQmx6OFh5c3lOeHN0OGV4T3J5TFNJNzBhTm1NMFJlLW5PVlQwX0hYa1lBU2JhWThuck4wc1pfUXBmcmFpR2VveF9Vcy15WUoxbXBuZkx0THY?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-23T12:04:31+00:00",
-    "score": 9.02,
+    "score": 8.98,
     "duplicates": 0
    },
    {
-    "id": "317d87620a",
-    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR05PV3pzVW5SMUFSWTZ5RE8tRW1McFVDRkcyQlNJclg5R2ZaMVZoNFJGeDlGLVJmVjVlZGhxYy13QVIyY3RCbHRRYURhRXZQMWQ2SmNGTk42dHp1UXNNd0xicFFPT3ZhdEZzNXZiQzc2T250RGl2NjU4aXRzU29aVTBOSnJJbXJnVXVTdmFpTUh0bDdYcnpjZDVDY2hHYjRWczVDRC1aVjZBY3pyd3o1bkhB?oc=5",
+    "id": "524c0a0cf0",
+    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Ottumwa Courier",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYjlLS0E0MWdiV2FNLVFyZUtyMTJoaVdvZ2JKV0lGZ2hPa2Nza0tpX2xDa3NFdlJ6ZTNxZlpBbmN6TFdMbHVad2JZdjl2UHoyd2hIZ3hVV1VxMEtjSXJNbHlyVkt1ZER6aVFWbm9VdDZzM3J6VDFVQzdvTUg0SUZsWHJ4MkRLNXJqVkEzZEtpMjNhY01iZERLSzI2bENvTk5hV0lNZTR0QkZFVWxpZVlJdjZHQTdMeVp0dFdlLUdCTDBMUVZ0MGhrNHVmbFoyMnhmU3NUUTFkSFpuRUI5cVVHcE9JR2RWaGgtWjRnVkVVVnRnVmdSSG9OYjJJbUxlSWx1VVJIN0R6ZUZtVkFXN1I3TUs3WGk0b3djaFdieHVB?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-23T11:17:04+00:00",
-    "score": 8.89,
-    "duplicates": 0
+    "published_utc": "2026-12-23T14:37:30+00:00",
+    "score": 8.91,
+    "duplicates": 3
    },
    {
-    "id": "eb1419ec9e",
+    "id": "8fd9b9a05f",
     "title": "High inflation, strong GDP reports bolster Fed outlook - American Banker",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkdmbEQ2aHYxa254aVo1TmEzdXlzVXZub05BUlc5X25CTXloY0d1aE51c1RfOGZOVDVheW1nZE1tMjJKdEEwTGZRV0lvRmVjdGd4czExeFBtOTY2d1ZrRlU1amExa2l3THFIdXVoTjRUNFlGRG9Ca1ZIVl9CczlIaUdhVUZteUswMXRKeUQ2UzBMamM?oc=5",
-    "source": "gnews_macro",
+    "source": "gnews_fed",
     "published_utc": "2026-12-23T14:14:31+00:00",
-    "score": 8.38,
-    "duplicates": 0
-   },
-   {
-    "id": "8febcb6bed",
-    "title": "S&P 500 set for subdued open after inflation data; AI worries linger - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2JoVWlnQmg3Snc4Zkt4clYwX0JVQVhsQTAzRHNkRXl6ZWZPOGxyNHQxNWZVZU1IYk5nWXd3cExuLTYxSjRQdWpYM0pEX2g2Tk1idWNpYVdHekQwUGZNcUUzV1JrWjNuNGtXbmczME1pZU0zN014bDZlVnZIS2JkU3V6V09TTXJkUWx0T3RUYWVBdlh5OVl5Mlh5Q2ExdVhuTTVGcTFMOGY5N1BaZENkdjA2aw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-23T14:28:14+00:00",
-    "score": 7.92,
+    "score": 8.84,
     "duplicates": 1
    },
    {
-    "id": "4c70639afc",
-    "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdThUOE5fQWxwYncwSkt4alk1UG93anFFMFJkd0Z5cnBhSE9QX0dBcndPZDZjemhSXzFjU0NEbjgtcHVsTlpycU83RVVNdmx6U3AzWDJyeFZhb1F0UFE5dGxVcHlzeE1LQ3NJZzNPQ0NFTGtlNWtBRExxMkdMV2NXcUtTT2NMOVRLbXhnZlh6eU03WjU1TERVV0hR?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-23T11:08:50+00:00",
-    "score": 7.87,
+    "id": "6ed6bf62a0",
+    "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus - Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHRvZk1VaDBaUDIxZXFablFnVDQ2QzlXaGp6VVhGQnc3U0VKOF9GQ2pGR09MbWRkb3RPZ2pXZVdnWmVjanBqZ3lmV3FXNlJ0MFAxaUdST1NPZm5YSVItcnRCQTVuMGIwSG9QRnNNODlIOTU0bEp0OFR3WGhibzdUb0NYbF9ZcVFmbDdSN09PWFowRmJ2alJNaEpCMUpYNmZENDlTd3ZobUJ1Ylg0RV9rMEpQOXVxMktLTEw5VUZBaDg3YWV2Z0dJNGV2MFJocXlPcW5LRGRB?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T11:10:55+00:00",
+    "score": 8.83,
     "duplicates": 0
    },
    {
-    "id": "fa715f0398",
-    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - AP News",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-23T14:07:00+00:00",
-    "score": 7.86,
+    "id": "787b9d5001",
+    "title": "US stock futures steady ahead of inflation data, AI concerns in focus - Free Malaysia Today",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMHhBXzR5SHFCN1NJdUIwVWZTS2FtRFhZTjVkU1F2M0hqelBSR0lVTUZSSXc5U1JGaDJsOEJCdFJUM1Ftb0V5ODFaUnlkcVVPUDhUc3puTVk3M25XQmEtUGwzZ20xaUctVnI4NWFjNEkyREM2Sy1naDB2RXBDeTlZNE1rT3NtLUxoV3dFRVM3VjR5V2l1OHNocjFzTlMxd0NGR21XU2tuanB5UGt6REk2Z3pOZ19wUmstaVFjZFM1endnQVRoNTBLcDk1Yw?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T12:10:51+00:00",
+    "score": 8.5,
     "duplicates": 1
-   },
-   {
-    "id": "61aaa9c255",
-    "title": "Morning Call Sheet: Chip volatility, PCE inflation and housing market outlook - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFMxVU9FM0dNc2pxRmpiM0pQVlpXbU5YcHpjeXptOW40ZFZodlJGMmx5SGd5bHJEUEVvRm4xc0RhWVNnS0lOTEdxdEQxTlktNHdlV1BZZFhDdlE4eG5vV20zdWFoSFZuNUxKa3VDRlpUR1dzcDVFY2NLRHh6TXpRc3RfMEp1OGw0bExScnoxYVhYd21qSVJqamRBM21Vd2pvZ3p1NVIzaFV6d1dHRzV1eUZnUDg1YVhrdHc?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-23T12:17:04+00:00",
-    "score": 7.56,
-    "duplicates": 0
-   },
-   {
-    "id": "78d2f8b237",
-    "title": "Prices climbed 3.8% last month, above Federal Reserve's inflation goal - Delco Times",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHNqazRHUEdXaG00aHJvYTlaVTc3YWhuenBRVkRZODdiMzNmX1NVTjRNX0EwM2VDSFc4MHVZNzV0Sk4td0JLVmdraWI5ZGwtNGtwWDg2WUJORUFzZ2xjVVFHTUxZS0VQTE42a0RDaWhPbUFENzM4UmZDVktSMWM1bFFka04?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-23T14:44:05+00:00",
-    "score": 7.47,
-    "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
     "10-year Treasury yield rises above 5.02% as inflation remains elevated [f1819509a7]",
     "Core inflation accelerated to a three-year high, Fed’s preferred measure shows [03e681a7a4]",
-    "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy [04b7786518]",
-    "Treasury yields edge up as the Fed's preferred inflation gauge runs hotter than expected - Quartz [349f858c76]",
-    "Nasdaq 100 and S&P 500: PCE Inflation Report Puts January Fed Hike Bets to the Test - FXEmpire [e64cab2068]"
+    "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC [3d1e8c7d46]",
+    "US November Core PCE Rises 3.4% Year-on-Year to Three-Year High; Traders Keep Betting on January Rate Hike, US Stock Futures Diverge - BigGo Finance [d85f4dfb5e]",
+    "US stock futures steady before inflation data; AI trade watched - TradingView [24e30064bd]"
    ],
    "backend": "none",
    "model": null,
