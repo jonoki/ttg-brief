@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-23T14:10:26.486786+00:00",
-  "generated_at_local": "Wed 23 Dec 2026 10:10 AST",
+  "generated_at_utc": "2026-12-23T14:25:41.084665+00:00",
+  "generated_at_local": "Wed 23 Dec 2026 10:25 AST",
   "trading_day": "2026-12-23",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -109,7 +109,7 @@
    "time_utc": "2026-12-23T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "3h 49m",
+   "in": "3h 34m",
    "consensus": null,
    "prior": null
   },
@@ -120,10 +120,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-23",
-   "as_of_utc": "2026-12-23T14:10:26.486786+00:00",
+   "as_of_utc": "2026-12-23T14:25:41.084665+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7385.0,
+   "last_price": 7385.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -151,7 +151,7 @@
      "label": "Overnight high",
      "price": 7406.5,
      "group": "overnight",
-     "note": "since 18:00 ET, 891 bars"
+     "note": "since 18:00 ET, 906 bars"
     },
     {
      "tag": "rn_major_up",
@@ -191,7 +191,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7384.57,
+     "price": 7384.64,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -267,14 +267,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-23T14:00:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-23T14:15:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 914854.0,
     "prior_day": "2026-12-22",
     "prior_day_rth_range": 45.5,
     "overnight_range": 52.75,
-    "gap_vs_prior_close": -1.25,
+    "gap_vs_prior_close": -0.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 148.55,
     "atr_days": 14,
@@ -1502,9 +1502,17 @@
     {
      "t": "2026-12-23T14:00:00+00:00",
      "o": 7384.5,
-     "h": 7386.0,
-     "l": 7384.0,
-     "c": 7385.0,
+     "h": 7388.0,
+     "l": 7382.75,
+     "c": 7385.25,
+     "v": 7354.0
+    },
+    {
+     "t": "2026-12-23T14:15:00+00:00",
+     "o": 7385.5,
+     "h": 7386.5,
+     "l": 7385.25,
+     "c": 7385.5,
      "v": 0.0
     }
    ]
@@ -1512,10 +1520,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-23",
-   "as_of_utc": "2026-12-23T14:10:26.486786+00:00",
+   "as_of_utc": "2026-12-23T14:25:41.084665+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27759.75,
+   "last_price": 27781.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1550,7 +1558,7 @@
      "label": "Overnight high",
      "price": 27936.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 891 bars"
+     "note": "since 18:00 ET, 906 bars"
     },
     {
      "tag": "pdh",
@@ -1590,7 +1598,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 27779.05,
+     "price": 27778.96,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1659,14 +1667,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-23T14:00:00+00:00",
-    "last_bar_age_min": 10.4,
+    "last_bar_utc": "2026-12-23T14:15:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 351209.0,
     "prior_day": "2026-12-22",
     "prior_day_rth_range": 283.75,
     "overnight_range": 351.25,
-    "gap_vs_prior_close": -63.0,
+    "gap_vs_prior_close": -41.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 787.99,
     "atr_days": 14,
@@ -2893,10 +2901,18 @@
     },
     {
      "t": "2026-12-23T14:00:00+00:00",
-     "o": 27755.25,
-     "h": 27770.5,
+     "o": 27754.0,
+     "h": 27791.25,
      "l": 27753.25,
-     "c": 27759.75,
+     "c": 27774.5,
+     "v": 2513.0
+    },
+    {
+     "t": "2026-12-23T14:15:00+00:00",
+     "o": 27774.25,
+     "h": 27781.75,
+     "l": 27773.0,
+     "c": 27781.5,
      "v": 0.0
     }
    ]
@@ -2909,17 +2925,8 @@
     "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
     "source": "cnbc_markets",
-    "published_utc": "2026-12-23T14:07:33+00:00",
+    "published_utc": "2026-12-23T14:23:44+00:00",
     "score": 11.49,
-    "duplicates": 2
-   },
-   {
-    "id": "3d1e8c7d46",
-    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR05PV3pzVW5SMUFSWTZ5RE8tRW1McFVDRkcyQlNJclg5R2ZaMVZoNFJGeDlGLVJmVjVlZGhxYy13QVIyY3RCbHRRYURhRXZQMWQ2SmNGTk42dHp1UXNNd0xicFFPT3ZhdEZzNXZiQzc2T250RGl2NjU4aXRzU29aVTBOSnJJbXJnVXVTdmFpTUh0bDdYcnpjZDVDY2hHYjRWczVDRC1aVjZBY3pyd3o1bkhB?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-23T11:40:49+00:00",
-    "score": 11.08,
     "duplicates": 2
    },
    {
@@ -2927,9 +2934,18 @@
     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
     "source": "cnbc_markets",
-    "published_utc": "2026-12-23T14:08:31+00:00",
+    "published_utc": "2026-12-23T14:20:19+00:00",
     "score": 10.99,
     "duplicates": 1
+   },
+   {
+    "id": "3d1e8c7d46",
+    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR05PV3pzVW5SMUFSWTZ5RE8tRW1McFVDRkcyQlNJclg5R2ZaMVZoNFJGeDlGLVJmVjVlZGhxYy13QVIyY3RCbHRRYURhRXZQMWQ2SmNGTk42dHp1UXNNd0xicFFPT3ZhdEZzNXZiQzc2T250RGl2NjU4aXRzU29aVTBOSnJJbXJnVXVTdmFpTUh0bDdYcnpjZDVDY2hHYjRWczVDRC1aVjZBY3pyd3o1bkhB?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T11:17:04+00:00",
+    "score": 10.98,
+    "duplicates": 2
    },
    {
     "id": "24e30064bd",
@@ -2937,8 +2953,8 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHZCTW1nSVR1V3FEUGFwX0toR3NObktaX1ZMbXdfM050NG1jM2hXTXRSSTFRY1RFMkExRVo1Ti1QQVdzYkdRbk91RGpaRWo0UDhOSG50aHIyN2NhVzFfenZqcE5TYXBSaWxJYlhBeEozak51SDF0RVp3QXNFQTBNWGhGLVVhaThtem1oTk5xRUlSUkh0SGl6M2VmOUhILTdDTUlTOUlKZmQ0TnNXeGphY0txc0VFdk1xNnNrT0hxdThBNWhxNHJmMmJFeFU?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T12:39:56+00:00",
-    "score": 10.25,
-    "duplicates": 4
+    "score": 10.71,
+    "duplicates": 5
    },
    {
     "id": "f4cb836556",
@@ -2946,34 +2962,7 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T13:52:27+00:00",
-    "score": 9.95,
-    "duplicates": 0
-   },
-   {
-    "id": "349f858c76",
-    "title": "Treasury yields edge up as the Fed's preferred inflation gauge runs hotter than expected - Quartz",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1Z3ZEcHJFQ1dCdzRJZmd1ak83Y2laZ3lMcUxXUWJEQVRIbEwyZkJHNVN4bGJiVTZVRWQ2VDl1dkdXcDRsMjg2dWV6eS00V2JqRmplY1hFa1FOcWVET084YVlkajFyQUdEZWdlZFNFZXBSWnFFOUE?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-23T14:03:12+00:00",
-    "score": 9.48,
-    "duplicates": 0
-   },
-   {
-    "id": "04b7786518",
-    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-    "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-    "source": "marketwatch_top",
-    "published_utc": "2026-12-23T13:36:00+00:00",
-    "score": 9.4,
-    "duplicates": 1
-   },
-   {
-    "id": "e64cab2068",
-    "title": "Nasdaq 100 and S&P 500: PCE Inflation Report Puts January Fed Hike Bets to the Test - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2s4ZXdmMjJpYTUtX0FkVS1qVXpHM1A5cE9leU1jS0RWRGc5dUJ5SkNlSUlMUkpxUUNON09VaWFPeWxMQzJkMlUzQ0djdG5ycmdnVkRxZTFYNlJqaW5wVjVaSWctLVgwUHZZSGE0em40R1pTVzQ1QnVwWXlZQmx6OFh5c3lOeHN0OGV4T3J5TFNJNzBhTm1NMFJlLW5PVlQwX0hYa1lBU2JhWThuck4wc1pfUXBmcmFpR2VveF9Vcy15WUoxbXBuZkx0THY?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-23T12:04:31+00:00",
-    "score": 9.15,
+    "score": 9.91,
     "duplicates": 0
    },
    {
@@ -2982,42 +2971,69 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHRvZk1VaDBaUDIxZXFablFnVDQ2QzlXaGp6VVhGQnc3U0VKOF9GQ2pGR09MbWRkb3RPZ2pXZVdnWmVjanBqZ3lmV3FXNlJ0MFAxaUdST1NPZm5YSVItcnRCQTVuMGIwSG9QRnNNODlIOTU0bEp0OFR3WGhibzdUb0NYbF9ZcVFmbDdSN09PWFowRmJ2alJNaEpCMUpYNmZENDlTd3ZobUJ1Ylg0RV9rMEpQOXVxMktLTEw5VUZBaDg3YWV2Z0dJNGV2MFJocXlPcW5LRGRB?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T11:10:55+00:00",
-    "score": 9.0,
-    "duplicates": 0
-   },
-   {
-    "id": "04e80fc3ee",
-    "title": "Nasdaq Futures Fall 0.65% After Wall Street Tech Selloff; Nvidia and AMD Shares Slide on US Chip Export Bill - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUkE2Z2p2RkpVTkZ6Zk83WEhzVU9jOF9XdnRIRFdQb0pIYnRVclZJaUR0a25FYTIzX0l2ZlhpM1ZCZ1c3MFhoZzF2ZUpVQUFpMkd1cWdkUjVuakdqalo4NDNwRDBqQWtTeDhmNXJnQlBSYmtPUzIyYjFLck5vdzhtNGlUenR0bG1idkRGU0RyRllnbnFpZlUzdVV3WGR5TnF4Ym1vbUNiRktyN2RJREhOOEpuSXl2V2Z6aU15VDJNVS1wcUQ2bzcxNEloVGtNaWxGZ1hiRTR3ZVZjVEpJa1J5bklyWVNsTFcwemdNSHJXOW9UZw?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-23T06:09:36+00:00",
-    "score": 8.66,
+    "score": 9.46,
     "duplicates": 1
    },
    {
-    "id": "8123662e40",
-    "title": "Trump Signals No Immediate Plan to Strike Iran, Oil Prices Retreat and US Stock Futures Surge - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NFZFcWtUZ050UktQS2ZSYkpNYThTQWNzUElFOUk2ekRwTTBOV0xlejVqWmZNTWYxZUVxRVVVNWFaUUt0ZE9YR2FDMUVHNWRSOVJPaW0tSFhiN1NuR3oxenB0SEhoRk82ancwd0hTd2ljQTVLbkE?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-23T11:55:00+00:00",
-    "score": 8.62,
+    "id": "349f858c76",
+    "title": "Treasury yields edge up as the Fed's preferred inflation gauge runs hotter than expected - Quartz",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1Z3ZEcHJFQ1dCdzRJZmd1ak83Y2laZ3lMcUxXUWJEQVRIbEwyZkJHNVN4bGJiVTZVRWQ2VDl1dkdXcDRsMjg2dWV6eS00V2JqRmplY1hFa1FOcWVET084YVlkajFyQUdEZWdlZFNFZXBSWnFFOUE?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-23T14:03:12+00:00",
+    "score": 9.44,
     "duplicates": 0
    },
    {
-    "id": "fd14d245a1",
-    "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Channel 3000",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVGNLZGhuRWNnLVUtREhkSkxPRFl5UzdBdm8waHVnb1pjNnkybXZ6Vzg4bXc2WXEzcWNvN1YxSlo1eG1qZXVOYkFBbjdSRTZiSk5STFRqYnBETmwyR0plSERnQkd0c2stM19oRmRWRFAyQUxONFlPcEFFRzE3TjF6azhMZS1NaWpxTTk1WG00NTBPdGUzbE45cURpejVjNUo5TVV3cW9DemZRVzU3YlV5YlYzUGRIZzYwSXpZdFpyMmo1ZjBGb25OSmk4bEhmN1lWd1BhNnlNWlp6RUdfSFkyTlVDLWZySlJIX293d21VU3E4VXllMjJyTjhfUHhRNXRKSEhqeEk3Yw?oc=5",
+    "id": "04b7786518",
+    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+    "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+    "source": "marketwatch_top",
+    "published_utc": "2026-12-23T13:36:00+00:00",
+    "score": 9.36,
+    "duplicates": 1
+   },
+   {
+    "id": "e64cab2068",
+    "title": "Nasdaq 100 and S&P 500: PCE Inflation Report Puts January Fed Hike Bets to the Test - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2s4ZXdmMjJpYTUtX0FkVS1qVXpHM1A5cE9leU1jS0RWRGc5dUJ5SkNlSUlMUkpxUUNON09VaWFPeWxMQzJkMlUzQ0djdG5ycmdnVkRxZTFYNlJqaW5wVjVaSWctLVgwUHZZSGE0em40R1pTVzQ1QnVwWXlZQmx6OFh5c3lOeHN0OGV4T3J5TFNJNzBhTm1NMFJlLW5PVlQwX0hYa1lBU2JhWThuck4wc1pfUXBmcmFpR2VveF9Vcy15WUoxbXBuZkx0THY?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-23T12:04:31+00:00",
+    "score": 9.11,
+    "duplicates": 0
+   },
+   {
+    "id": "282b15fb2d",
+    "title": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target - Chicago Tribune",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSElXZ2c3U29MSkd4WEtRWVBKcFV3WmRpMGZyR1VNWGpIUWNkOFFyQ2huT0xvdVc0Z0Q1c2dPRlZlWnlqX1RZNzFsdkRLLTlJRDg1TzZ3aEp0MEQtRzZtUkFQSV9OUjh1b3AyeDliOTY1dS03a3BaQWd3R0RoYkJ6QWI5aFFzQQ?oc=5",
     "source": "gnews_fed",
-    "published_utc": "2026-12-23T13:42:00+00:00",
-    "score": 8.42,
-    "duplicates": 2
+    "published_utc": "2026-12-23T14:09:01+00:00",
+    "score": 8.95,
+    "duplicates": 3
+   },
+   {
+    "id": "6f427ffb19",
+    "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkJfQ0V5M2x5MEtzZm1qNFV6dkE3eHFOOWZvUUhHLWNoYVR3c2JoVUREN1RMT1dYRVNra3VpZ3R5eXhaRjNFWm5qcU5HXzFheXhfazEyZkYyRmxRNmNhQTU0bDMzTWFZMEVzd1VHbEFEYlIyWFJXbTdLQ1RMMHpCN0gzd1dKeG5WOFAyX29SWWpDWEE?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T04:34:00+00:00",
+    "score": 8.36,
+    "duplicates": 0
+   },
+   {
+    "id": "7cf9e427f9",
+    "title": "US Stock Market Today: S&P 500 Futures Nudge Higher On AI Export And PCE Test - Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQTVoempFNEllYk95QkR0WXdJbm5jUWI0WF9EY01QSU84UHYyTlZBV1BIbm5UR2Q2MnRRYzRVMnZ4bmFHLWJhOUM5X1BGUEVXZ1R4Szl0RjJUVnBRWlpJak1pd1haUm1nX0NPaEdUc0RQZEViWmNCMGlVUTB3MF91OWZPQWRNMUxkcUk2T0J3QTVMNzZMVHlYX3ZUOUNTQi1xMEY3a2FpTEdjeDVMY1FPTE80SlAyMUMzSE5WSXV0ZFAwX0liZ2tWMjhWZk1HUG1UeWdqY3dIdTHSAd4BQVVfeXFMTWVEaExhZzR0LXJZYm1TUFJQUTF2ZVRhbWpfTFRUTGFaNkRUYUFONU5LOXpJaG5WVllYc2NGN3pyY09ReEp2cURwWVZtV1RDM2I0d1BJTm9PM2FTR0hyVS1Vaml6LUtxU0JUSG9uZnBab2JwN1VUQlFISGo1MkNzME9jM1hJMEVncmhUaXpETHlHeE5leWJ3bnIwcEVwMkpvSk4tbV9zOFpOaHdqcnRsNC03elFDN0UwcDVoZFJNaDdKQ2hrelRsZEIyamkzMTJFZXNURnBOU2NZTkFZVGNR?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T13:12:10+00:00",
+    "score": 8.3,
+    "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
     "10-year Treasury yield rises above 5.02% as inflation remains elevated [f1819509a7]",
-    "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC [3d1e8c7d46]",
     "Core inflation accelerated to a three-year high, Fed’s preferred measure shows [03e681a7a4]",
+    "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC [3d1e8c7d46]",
     "US stock futures steady before inflation data; AI trade watched - TradingView [24e30064bd]",
     "Nasdaq futures fall after hot inflation number, chip stock decline puts year-end rally on hold: Live updates - CNBC [f4cb836556]"
    ],
