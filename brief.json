@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-23T11:40:17.727834+00:00",
-  "generated_at_local": "Wed 23 Dec 2026 07:40 AST",
+  "generated_at_utc": "2026-12-23T11:55:31.437318+00:00",
+  "generated_at_local": "Wed 23 Dec 2026 07:55 AST",
   "trading_day": "2026-12-23",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -109,7 +109,7 @@
    "time_utc": "2026-12-23T13:30:00+00:00",
    "local": "09:30 AST",
    "et": "08:30 ET",
-   "in": "1h 49m",
+   "in": "1h 34m",
    "consensus": "0.2%",
    "prior": "0.3%"
   },
@@ -120,10 +120,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-23",
-   "as_of_utc": "2026-12-23T11:40:17.727834+00:00",
+   "as_of_utc": "2026-12-23T11:55:31.437318+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7391.25,
+   "last_price": 7394.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -158,7 +158,7 @@
      "label": "Overnight high",
      "price": 7398.75,
      "group": "overnight",
-     "note": "since 18:00 ET, 741 bars"
+     "note": "since 18:00 ET, 756 bars"
     },
     {
      "tag": "pdh",
@@ -198,7 +198,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7380.74,
+     "price": 7380.87,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -267,14 +267,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-23T11:30:00+00:00",
-    "last_bar_age_min": 10.3,
+    "last_bar_utc": "2026-12-23T11:45:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 914854.0,
     "prior_day": "2026-12-22",
     "prior_day_rth_range": 45.5,
     "overnight_range": 45.0,
-    "gap_vs_prior_close": 5.0,
+    "gap_vs_prior_close": 8.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 148.55,
     "atr_days": 14,
@@ -1422,9 +1422,17 @@
     {
      "t": "2026-12-23T11:30:00+00:00",
      "o": 7391.25,
-     "h": 7391.75,
+     "h": 7395.75,
      "l": 7390.5,
-     "c": 7391.25,
+     "c": 7394.25,
+     "v": 1027.0
+    },
+    {
+     "t": "2026-12-23T11:45:00+00:00",
+     "o": 7394.25,
+     "h": 7395.5,
+     "l": 7394.25,
+     "c": 7394.75,
      "v": 0.0
     }
    ]
@@ -1432,10 +1440,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-23",
-   "as_of_utc": "2026-12-23T11:40:17.727834+00:00",
+   "as_of_utc": "2026-12-23T11:55:31.437318+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27813.5,
+   "last_price": 27823.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1470,7 +1478,7 @@
      "label": "Overnight high",
      "price": 27936.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 741 bars"
+     "note": "since 18:00 ET, 756 bars"
     },
     {
      "tag": "rn_major_up",
@@ -1524,7 +1532,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 27774.09,
+     "price": 27774.52,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1579,14 +1587,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-23T11:30:00+00:00",
-    "last_bar_age_min": 10.3,
+    "last_bar_utc": "2026-12-23T11:45:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 351209.0,
     "prior_day": "2026-12-22",
     "prior_day_rth_range": 283.75,
     "overnight_range": 351.25,
-    "gap_vs_prior_close": -9.25,
+    "gap_vs_prior_close": 0.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 787.99,
     "atr_days": 14,
@@ -2733,10 +2741,18 @@
     },
     {
      "t": "2026-12-23T11:30:00+00:00",
-     "o": 27812.5,
-     "h": 27813.5,
+     "o": 27812.25,
+     "h": 27835.5,
      "l": 27804.0,
-     "c": 27813.5,
+     "c": 27822.25,
+     "v": 865.0
+    },
+    {
+     "t": "2026-12-23T11:45:00+00:00",
+     "o": 27822.75,
+     "h": 27827.25,
+     "l": 27821.25,
+     "c": 27823.25,
      "v": 0.0
     }
    ]
@@ -2745,40 +2761,40 @@
  "news": {
   "headlines": [
    {
+    "id": "3d1e8c7d46",
+    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR05PV3pzVW5SMUFSWTZ5RE8tRW1McFVDRkcyQlNJclg5R2ZaMVZoNFJGeDlGLVJmVjVlZGhxYy13QVIyY3RCbHRRYURhRXZQMWQ2SmNGTk42dHp1UXNNd0xicFFPT3ZhdEZzNXZiQzc2T250RGl2NjU4aXRzU29aVTBOSnJJbXJnVXVTdmFpTUh0bDdYcnpjZDVDY2hHYjRWczVDRC1aVjZBY3pyd3o1bkhB?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T11:40:49+00:00",
+    "score": 11.96,
+    "duplicates": 3
+   },
+   {
     "id": "f1819509a7",
     "title": "Treasury yields are little changed ahead of PCE inflation data",
     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-23T10:06:04+00:00",
-    "score": 11.24,
+    "score": 11.2,
     "duplicates": 2
    },
    {
-    "id": "72f1909f9d",
-    "title": "US Stock Futures Hold Steady Ahead Of Inflation Data - Finimize",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXlRbWc4ZHg1d2NKU0trYU40MlVXR2RQc0JtZW4tUWUxZjMyRE5CWGk3X1RSak5aVkNiaXBQS3JOV0xBMHRiaDQzYnNEZDlYWmtWVnBxYzhLaEZmazA3ZVJTQzQ5bEZHRnlvRThwU2pwQVQtY09iVU50SEpPYWExc2xpeDNlX2pF?oc=5",
+    "id": "adf8fb508e",
+    "title": "US stock futures steady before inflation data; AI worries in focus - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXFyd3l0UEhTbEdKMEwyemEzSHNubzFiMmp1d3BCQzJ1Wjl0QmF5dGltY3BOWk5XRkZFR0RtN051d0VJalFpZnF3MHZxX0tycDVSMUQwMXZBd0dock9WenhHTERuMkhTVnJhU3REUWFrTHZqZWpYOGE0NklRV0t4MUhRbU83M3lybjFfQl9BcXVjMzVqaC1Oa3NaS3h4V3M?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-23T10:52:59+00:00",
-    "score": 10.37,
-    "duplicates": 6
+    "published_utc": "2026-12-23T10:51:25+00:00",
+    "score": 10.32,
+    "duplicates": 4
    },
    {
-    "id": "f4cb836556",
-    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
+    "id": "7ed6e69b33",
+    "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOajdzYjQ0MGVhOFh5Zk82UGlGVkRWQklTcUZLcXlyODk0MUFTTWM5OHRmcjFmYXJZTFhyR3cxbWZPRXBkRkdqVnMzOG1tVVpuQnVsWmtXdFJsaUQwMHFRYWxjWDNDQ2wxaFZZdk1TaEdtLTFocFRsZUs4SlFJMVd1UVlfMTNzUHUyMmdKSEx4VVgwTTlhY09ydmtYUEY4dnU4WnpCTjdzM05TN0dzVTdLUkxNcVJqUFhFdzJGU2tRRGdZQlpFWkpMYWczeFNJZ0pPZHc?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-23T09:44:14+00:00",
-    "score": 10.18,
-    "duplicates": 0
-   },
-   {
-    "id": "fce1dd8d3e",
-    "title": "S&P 500 futures fall 0.42% as Fed’s preferred inflation gauge looms - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1NOZXhTQ3RzdWxKdHI5cDl5REZBNkZ4eVp5czBBb3lTeE9zUXRMT3Y4SHFtYWU3S1FEa2p6SUpZb2R5SEozQzN1R0JVRkNERy1PWkV2Mi1YeXpRN05hUGJyTXJIUXpMa19lSEhZSGl4T25wN0ZwdFMzdy1wX1lQaEdZN21NWW9iQUs5YjJqcy1CeGlCWnc?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-23T08:02:22+00:00",
-    "score": 9.89,
-    "duplicates": 0
+    "published_utc": "2026-12-23T11:08:50+00:00",
+    "score": 9.87,
+    "duplicates": 1
    },
    {
     "id": "dfb367cf56",
@@ -2786,26 +2802,8 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONERKc3E1S0pJRTNBSWUtM2pCSTZlM2NFMDFLWGJMZjdZZEhYSjRBaVR6VUN3d1NOaEVUTVQ2dHMxODk1czk2ZkxUUnV4YXpxZl9Db25zV3F2dmVXSF9KdnAxMzVIaGNkLXFRZW9kX1hZc2xpb3ZVMkhVTGx3ODJfVW1EbmZpQWpxa2VUS3ZpblI1LTF4endPbDJaREwtWVE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T07:36:25+00:00",
-    "score": 9.82,
+    "score": 9.78,
     "duplicates": 0
-   },
-   {
-    "id": "6ed6bf62a0",
-    "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus - Stocktwits",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHRvZk1VaDBaUDIxZXFablFnVDQ2QzlXaGp6VVhGQnc3U0VKOF9GQ2pGR09MbWRkb3RPZ2pXZVdnWmVjanBqZ3lmV3FXNlJ0MFAxaUdST1NPZm5YSVItcnRCQTVuMGIwSG9QRnNNODlIOTU0bEp0OFR3WGhibzdUb0NYbF9ZcVFmbDdSN09PWFowRmJ2alJNaEpCMUpYNmZENDlTd3ZobUJ1Ylg0RV9rMEpQOXVxMktLTEw5VUZBaDg3YWV2Z0dJNGV2MFJocXlPcW5LRGRB?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-23T11:10:55+00:00",
-    "score": 9.42,
-    "duplicates": 0
-   },
-   {
-    "id": "9d6377e9ab",
-    "title": "US stock futures steady before inflation data; AI worries in focus - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-23T10:55:21+00:00",
-    "score": 9.38,
-    "duplicates": 2
    },
    {
     "id": "04e80fc3ee",
@@ -2813,8 +2811,17 @@
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUkE2Z2p2RkpVTkZ6Zk83WEhzVU9jOF9XdnRIRFdQb0pIYnRVclZJaUR0a25FYTIzX0l2ZlhpM1ZCZ1c3MFhoZzF2ZUpVQUFpMkd1cWdkUjVuakdqalo4NDNwRDBqQWtTeDhmNXJnQlBSYmtPUzIyYjFLck5vdzhtNGlUenR0bG1idkRGU0RyRllnbnFpZlUzdVV3WGR5TnF4Ym1vbUNiRktyN2RJREhOOEpuSXl2V2Z6aU15VDJNVS1wcUQ2bzcxNEloVGtNaWxGZ1hiRTR3ZVZjVEpJa1J5bklyWVNsTFcwemdNSHJXOW9UZw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T06:09:36+00:00",
-    "score": 9.08,
+    "score": 9.04,
     "duplicates": 1
+   },
+   {
+    "id": "8eaa7b422f",
+    "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T11:05:55+00:00",
+    "score": 8.86,
+    "duplicates": 3
    },
    {
     "id": "6f427ffb19",
@@ -2822,16 +2829,34 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkJfQ0V5M2x5MEtzZm1qNFV6dkE3eHFOOWZvUUhHLWNoYVR3c2JoVUREN1RMT1dYRVNra3VpZ3R5eXhaRjNFWm5qcU5HXzFheXhfazEyZkYyRmxRNmNhQTU0bDMzTWFZMEVzd1VHbEFEYlIyWFJXbTdLQ1RMMHpCN0gzd1dKeG5WOFAyX29SWWpDWEE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-23T04:34:00+00:00",
-    "score": 8.82,
+    "score": 8.77,
     "duplicates": 0
    },
    {
+    "id": "709d195350",
+    "title": "U.S. stock futures stabilize with key inflation report ahead - Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFRzclh3WjV6TTZTREhQU3ZWcHZLd3pEb05XMnA3eHNORUxTMDBGWVktaWhuR0gxYkNvS1JvZzhqZ01xZVRQVlJjUVRsc0lGcEhLTVlHSnAzdWVyNmFtZnI2VDhBb01xUlkwS2MyYm9JZlpoRDNZYWlEdU90bUQ5MVVKUTU3a2l1WEI1bGZqVWdTUUQwUWVSSlBvcnVoVUpxc0pmUkZFSExKYzFxTF9sUml4WWRzSHEwQVJ6c1MxQmlTUDRjc3c?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T09:56:15+00:00",
+    "score": 8.17,
+    "duplicates": 2
+   },
+   {
+    "id": "4610c0b058",
+    "title": "Stock Futures Largely Steady Ahead of U.S. Inflation Data - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNFNzcXo0NVFoSndfZE1ob0pqVmh3bWVkcENUdGJRcVY3SElqMGJUVU9lNld1T012R2ZuQlQ0ak9wS0Q4M08wbFkzblFSM0JwVEEzUU5hTWF2VElKb3FUQ2hlTkVYS1ZVbDZaaDlMRjVrT2U2a3V5S1VTTDlsTWZKMlotOVdPbW5ZX2s1NV96QV9YNGViaHFPZmFUcTNmeFI3Q2g1QmNHeGMwOUhoVUE?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-23T09:39:30+00:00",
+    "score": 8.12,
+    "duplicates": 2
+   },
+   {
     "id": "e5a0de1c76",
-    "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+    "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
     "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
     "source": "marketwatch_top",
     "published_utc": "2026-12-23T11:16:00+00:00",
-    "score": 7.93,
+    "score": 7.89,
     "duplicates": 1
    },
    {
@@ -2840,25 +2865,16 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYjlOc2tSclZZU2hDZmpJeFc3UzBSNjNrNUpqcFc5UVdwMkY0cUszQmE1QktreHBrd3RPVDRLeVZyQkVhWThKeTNoYXQwcG1IT3lqM1ZvVk15TTRWR0IxbDhMZG1MN0dob0xMUElndHdRN3NBcngtZVI1N2RhdEl3SUt3ZkY5S3dnMjlMQTZEUHJST1g0Si0w?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-23T08:45:00+00:00",
-    "score": 7.51,
-    "duplicates": 0
-   },
-   {
-    "id": "d285bd9f2b",
-    "title": "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2pkbnlIelBOTXpCNnAwZ1JjOE1WMDBCUXk4Wlk1RUlVWmQyWmNqQnJJZnBwNm5BM05qY2xJZ2tPWG9hOVZBbUxkRTlCdEQwQ21xb3gtVHZWX1BUNS11emQwaXRGQndRd0J2SVM2VENSbjlER0hvODlYS0JRbC1KMkNwZjJRM0tPTHJkX21Sc1c3TUw4Sjk3TUNTS0k5U2FjUkNjNFY0Q0xWSkVGT1hSTTlMcnNwY2tOMTRzcHZVdmozRXp3UjM1dnR5RWtReFEt?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-23T08:30:00+00:00",
     "score": 7.47,
-    "duplicates": 1
+    "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
+    "Stock futures fall as release of Fed’s preferred inflation gauge looms - CNBC [3d1e8c7d46]",
     "Treasury yields are little changed ahead of PCE inflation data [f1819509a7]",
-    "US Stock Futures Hold Steady Ahead Of Inflation Data - Finimize [72f1909f9d]",
-    "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates - CNBC [f4cb836556]",
-    "S&P 500 futures fall 0.42% as Fed’s preferred inflation gauge looms - PrimeXBT [fce1dd8d3e]",
+    "US stock futures steady before inflation data; AI worries in focus - Yahoo Finance [adf8fb508e]",
+    "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus - TradingView [7ed6e69b33]",
     "Stock futures dip ahead of key Fed inflation gauge release: Live updates - FlipItMoney [dfb367cf56]"
    ],
    "backend": "none",
