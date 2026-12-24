@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-24T14:58:10.230643+00:00",
-  "generated_at_local": "Thu 24 Dec 2026 10:58 AST",
+  "generated_at_utc": "2026-12-24T15:13:23.431449+00:00",
+  "generated_at_local": "Thu 24 Dec 2026 11:13 AST",
   "trading_day": "2026-12-24",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-24T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "3h 01m",
+   "in": "2h 46m",
    "consensus": null,
    "prior": null
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-24",
-   "as_of_utc": "2026-12-24T14:58:10.230643+00:00",
+   "as_of_utc": "2026-12-24T15:13:23.431449+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7477.25,
+   "last_price": 7485.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -106,14 +106,14 @@
     {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 7485.0,
+     "price": 7487.25,
      "group": "today",
      "note": "so far"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 7485.0,
+     "price": 7487.25,
      "group": "week",
      "note": "since 2026-12-21"
     },
@@ -253,14 +253,14 @@
     {
      "tag": "pwl",
      "label": "Prior-week low",
-     "price": 7268.0,
+     "price": 7283.25,
      "group": "week",
      "note": "1 session(s) of data — PARTIAL"
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-24T14:48:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-24T15:03:00+00:00",
+    "last_bar_age_min": 10.4,
     "market_state": "open",
     "profile_volume": 814260.0,
     "prior_day": "2026-12-23",
@@ -1214,20 +1214,28 @@
     {
      "t": "2026-12-24T14:45:00+00:00",
      "o": 7480.5,
-     "h": 7482.0,
+     "h": 7483.75,
      "l": 7472.75,
-     "c": 7477.25,
-     "v": 13781.0
+     "c": 7481.75,
+     "v": 38323.0
+    },
+    {
+     "t": "2026-12-24T15:00:00+00:00",
+     "o": 7482.0,
+     "h": 7487.25,
+     "l": 7478.5,
+     "c": 7485.5,
+     "v": 9335.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-24",
-   "as_of_utc": "2026-12-24T14:58:10.230643+00:00",
+   "as_of_utc": "2026-12-24T15:13:23.431449+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28314.5,
+   "last_price": 28343.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1244,25 +1252,25 @@
      "note": ""
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 28350.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "tdh",
      "label": "Today's RTH high",
-     "price": 28342.25,
+     "price": 28360.5,
      "group": "today",
      "note": "so far"
     },
     {
      "tag": "wh",
      "label": "Week high",
-     "price": 28342.25,
+     "price": 28360.5,
      "group": "week",
      "note": "since 2026-12-21"
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 28350.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "rn_major_dn",
@@ -1370,6 +1378,13 @@
      "note": "2026-12-23"
     },
     {
+     "tag": "pwl",
+     "label": "Prior-week low",
+     "price": 27628.5,
+     "group": "week",
+     "note": "1 session(s) of data — PARTIAL"
+    },
+    {
      "tag": "pgl",
      "label": "Prior Globex-session low",
      "price": 27585.0,
@@ -1384,13 +1399,6 @@
      "note": ""
     },
     {
-     "tag": "pwl",
-     "label": "Prior-week low",
-     "price": 27565.75,
-     "group": "week",
-     "note": "1 session(s) of data — PARTIAL"
-    },
-    {
      "tag": "exp_lo",
      "label": "Expected-range low (close − ATR)",
      "price": 27366.99,
@@ -1399,8 +1407,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-24T14:48:00+00:00",
-    "last_bar_age_min": 10.2,
+    "last_bar_utc": "2026-12-24T15:03:00+00:00",
+    "last_bar_age_min": 10.4,
     "market_state": "open",
     "profile_volume": 280496.0,
     "prior_day": "2026-12-23",
@@ -2354,10 +2362,18 @@
     {
      "t": "2026-12-24T14:45:00+00:00",
      "o": 28315.5,
-     "h": 28323.75,
+     "h": 28360.5,
      "l": 28288.25,
-     "c": 28314.5,
-     "v": 3851.0
+     "c": 28336.75,
+     "v": 13787.0
+    },
+    {
+     "t": "2026-12-24T15:00:00+00:00",
+     "o": 28338.0,
+     "h": 28351.75,
+     "l": 28311.5,
+     "c": 28343.0,
+     "v": 3459.0
     }
    ]
   }
@@ -2370,7 +2386,7 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51cWRaVmRBX0FPc3BlblNXTzN3eWo3TFFCaVFlYm1NNXJuRXcxaHZnYnV0WEZleVdGd2kyQkRKOWFrZmhVNDNRM0hBeWZieWwtbWo0Um5VY29tRk9FUER1Xzl0eVQ2ZUtXZnlPZnNOVkRWbkhjeFBDUzROX1I?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T13:08:45+00:00",
-    "score": 10.7,
+    "score": 10.65,
     "duplicates": 1
    },
    {
@@ -2379,7 +2395,7 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVVIZ0xFRS1EOWVmbnpvY2QtaXNnOV9nMmNSMnVXS1dtb0hYbTNCbDZNMEUybzVld2dmNnhrZjlKelZ3Uy1fYk9neEJhNTRfTWtYeG5EMXhsa203UkNTcXRnMzhaeDlOdlAwSDhMUnVVWTFtU0J3LVFram1JZzM2anY4QXdsNlAz?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T13:52:52+00:00",
-    "score": 8.82,
+    "score": 8.78,
     "duplicates": 5
    },
    {
@@ -2388,7 +2404,7 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYlN4bG5yVWdiZVhBOUg1SVFTdmRvWTFSZjhiX0pwRHBBZmF5TGtGZUlIRmFnV25BQXZNdFBPLWxPZ0dKZVpyN1N2ODh4WXg1T2xzYTVhaW44cXljOERHZjExYkZXTjRSZW40dDRWZnFFRTlBSGpzdXBNSDFlQ0Q0VjY0ZF9JeGJmYm9SQg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T14:25:49+00:00",
-    "score": 8.41,
+    "score": 8.37,
     "duplicates": 1
    },
    {
@@ -2397,52 +2413,16 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTExaVGVma0MyaDJOUF8ybVQwN1JXeW1sTzgtOHY2TTZNYjJGM3dGZG42SjhnNl9DTDlDMk1GOXV1SVhSaXlaMFFiYjRIM1FDcGtTNWJDQ2xOY3NHYlo2bjFBcS13RU5SUG9fLW51WXpYNTY4SUtCMlhEaUI5NnpZYzUtVzVwTE5DT2FxWVdKazlJRTUzMnRreE02QUdSV1lnUWI2TmZZbTNhLXFfenZVeWtJRHNhc3VNZVpaMVg1RTA3ekdOcUV4RFhZaUtHbVE1ZGNXbDdQcw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-24T12:27:38+00:00",
-    "score": 8.08,
+    "score": 8.04,
     "duplicates": 0
    },
    {
-    "id": "864e9eae65",
-    "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
+    "id": "bcdf9c4b31",
+    "title": "Can Wall Street Keep Santa Rally Hopes Alive? Stock Futures Mixed After China Trade Truce — USAR, MP, DIS, NUAI In Focus - Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdW9Uc3plOVAzYm9xNG5iTzlvWXB5RkRoQ25KTFkzNHpZMmI3NEtkYzFDYjJRemVLdl83QzdJcDFzeUlpTEVmYjZyNFZwVUJuSGlKaE1zWUZIWnVtN2ZuRTAtN2VZYVFLUDNqelB0Z1M4UUdPdk5QSnJwV3Z6aC1GU0VQLUxSM3V1S1lwdHhYN2I4VGpkX1d6TVAzR19ZLTBNdWNDWXMtUWViano4RXlXWVZmbDF1aHBKaHVTQVQ4WmlWS0JmczE4bG05cTJyVEJ2YlhnenFLdm1SQjcwdkZhMUR3?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-24T13:35:00+00:00",
-    "score": 7.77,
-    "duplicates": 3
-   },
-   {
-    "id": "5cd39e4739",
-    "title": "Elizabeth Warren Says Retailers Keeping Tariff Refunds Is 'Plain Wrong' - Amazon.com (NASDAQ:AMZN), Walma - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQejNsT2FrVWZUMHkzYWlUTWVZMWFQMzBRbkRoS1BBYXE0QlNCYXZMUFpkRUxMVVNjM2RrbUswMUZxRWsxM2RCNk1KUy1GNlpyY1hFMG54eEExZnlZTjJ2Tk1qOWhyX2hPV3hFc3I1MEx5Ylo0bmRzLXFWaWpCeEdEMUE0cWVSRzN4UGJITUZUTnluTkdGdnRYOFBodjFkUmY1d2xGZGdQNDdfYXBtY3lOR0cybVhYYWJibzdZd04yQnJmQ2hySFpSVA?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-24T09:01:26+00:00",
-    "score": 7.51,
-    "duplicates": 0
-   },
-   {
-    "id": "b94932e80b",
-    "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-24T11:24:22+00:00",
-    "score": 7.41,
-    "duplicates": 1
-   },
-   {
-    "id": "e59f0b0491",
-    "title": "Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases - kalkine.ca",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-24T14:20:00+00:00",
-    "score": 7.39,
-    "duplicates": 0
-   },
-   {
-    "id": "21bdf99298",
-    "title": "US Inflation Stays Hot as Markets Reprice the Federal Reserve’s 2027 Rate Path - kalkine.ca",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1ZKdVZxNUJuWjZMWkU3d0hMVEFEc1JhZnBac1FBZmVkN05lVFF6OEU3Tm4zSHBpV2pSdUktTmFSUURsSUZOU0Jab09NcTJ5bUVYY3cyTjFoSEppd3RQYlVna0szcG9aeHZXMmpON0dQT1RXT0haNV9QT19yUkROa0ZmLUNpYkxjOXpoVlktM0tNeU4wUnJJNE9hdGlLNXROU29EY0pCbkZvQ1BTLVBOcE9aTWJnUQ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-24T14:14:00+00:00",
-    "score": 7.38,
+    "published_utc": "2026-12-24T15:01:49+00:00",
+    "score": 7.97,
     "duplicates": 0
    },
    {
@@ -2451,8 +2431,53 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnlST29UMy02dzRUMVJNRXpGVXZHcWVhejJmQWFtcnBadkEtRWxRU3ExcE5HSzRqdXNlbkVtWGpvN3NqMFhFUHd4d1dod0ZldV9GeVhZa28wVGJnaXJSYTJ2VHJMRFdEd1JGbDhKV3VVa3hMdWZOT2l2U2RwTUlSeUxONEpjN3VJbVlUZlF3cUpwcW45bmd6UG1BYkdnTzA4cFM1c3NSaXh5dTVCaXpr?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T13:59:00+00:00",
+    "score": 7.79,
+    "duplicates": 3
+   },
+   {
+    "id": "864e9eae65",
+    "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-24T13:35:00+00:00",
+    "score": 7.73,
+    "duplicates": 3
+   },
+   {
+    "id": "5cd39e4739",
+    "title": "Elizabeth Warren Says Retailers Keeping Tariff Refunds Is 'Plain Wrong' - Amazon.com (NASDAQ:AMZN), Walma - Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQejNsT2FrVWZUMHkzYWlUTWVZMWFQMzBRbkRoS1BBYXE0QlNCYXZMUFpkRUxMVVNjM2RrbUswMUZxRWsxM2RCNk1KUy1GNlpyY1hFMG54eEExZnlZTjJ2Tk1qOWhyX2hPV3hFc3I1MEx5Ylo0bmRzLXFWaWpCeEdEMUE0cWVSRzN4UGJITUZUTnluTkdGdnRYOFBodjFkUmY1d2xGZGdQNDdfYXBtY3lOR0cybVhYYWJibzdZd04yQnJmQ2hySFpSVA?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-24T09:01:26+00:00",
+    "score": 7.47,
+    "duplicates": 0
+   },
+   {
+    "id": "b94932e80b",
+    "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-24T11:24:22+00:00",
+    "score": 7.36,
+    "duplicates": 1
+   },
+   {
+    "id": "e59f0b0491",
+    "title": "Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases - kalkine.ca",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-24T14:20:00+00:00",
+    "score": 7.35,
+    "duplicates": 0
+   },
+   {
+    "id": "21bdf99298",
+    "title": "US Inflation Stays Hot as Markets Reprice the Federal Reserve’s 2027 Rate Path - kalkine.ca",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1ZKdVZxNUJuWjZMWkU3d0hMVEFEc1JhZnBac1FBZmVkN05lVFF6OEU3Tm4zSHBpV2pSdUktTmFSUURsSUZOU0Jab09NcTJ5bUVYY3cyTjFoSEppd3RQYlVna0szcG9aeHZXMmpON0dQT1RXT0haNV9QT19yUkROa0ZmLUNpYkxjOXpoVlktM0tNeU4wUnJJNE9hdGlLNXROU29EY0pCbkZvQ1BTLVBOcE9aTWJnUQ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-24T14:14:00+00:00",
     "score": 7.34,
-    "duplicates": 2
+    "duplicates": 0
    },
    {
     "id": "520bb0cff1",
@@ -2460,16 +2485,7 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVNnRUZSbTRxQWlDWVN4THg3VVhtOHAtXy1XLWV0bDhYU283LWR5Y2VnU3FCS0lQREJlUnFKaWdiQTZlLUpsSFNkSUR3Q0VmN1pDdFQwVVhyeUM2ZUV0aGloYzN4aGNNUWE4T3EyaHh1ZWdQTG9nMVBEcm5uWlF0Q0JyMi1XVGFiTllMcjVwQVhOdXdVSEhNUjBYMV80d21FZ0VFeGw1dEw5ZGpZ?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-24T11:03:45+00:00",
-    "score": 6.85,
-    "duplicates": 0
-   },
-   {
-    "id": "b6d064f821",
-    "title": "S&P500: Nvidia Rebound Lifts Index Despite Hot PCE Inflation - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWlVFU2lEbFZNLUpfS3pONVVGZkJLWkVQN2RWblRRVTFEYWJ4cjdTcnplRjFraFBNMzFIVHhRNnpJNklyb2U1b2VDM1ZLWThnb0h5TU90MjhnYWxvQjdxS25CdndzY2VYM2w0WTd6eEtnUVJOSjUtRjBDRHZocTdVek5KcW9xVGFyU0thTTlNcUpXY2FwZWJqUXJ0LWw3eFhaYU5kMVhJM0hHYzF3Z0E?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-24T03:34:00+00:00",
-    "score": 6.6,
+    "score": 6.81,
     "duplicates": 0
    }
   ],
@@ -2479,7 +2495,7 @@
     "US Stock Futures Edge Higher After China Trade Truce - Finimize [5cbf05e81d]",
     "Stock Futures Rally After China Trade Truce Extension - Finviz [471e7a3701]",
     "AI-driven inflation, Fed policy are key 2027 wild cards: Fort Washington Investment Advisors' Carter - CNBC [b2d383572e]",
-    "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga [864e9eae65]"
+    "Can Wall Street Keep Santa Rally Hopes Alive? Stock Futures Mixed After China Trade Truce — USAR, MP, DIS, NUAI In Focus - Stocktwits [bcdf9c4b31]"
    ],
    "backend": "none",
    "model": null,
