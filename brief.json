@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-24T15:59:02.465215+00:00",
-  "generated_at_local": "Thu 24 Dec 2026 11:59 AST",
+  "generated_at_utc": "2026-12-24T16:14:15.400101+00:00",
+  "generated_at_local": "Thu 24 Dec 2026 12:14 AST",
   "trading_day": "2026-12-24",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-24T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "2h 00m",
+   "in": "1h 45m",
    "consensus": null,
    "prior": null
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-24",
-   "as_of_utc": "2026-12-24T15:59:02.465215+00:00",
+   "as_of_utc": "2026-12-24T16:14:15.400101+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7492.5,
+   "last_price": 7490.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -237,18 +237,18 @@
      "note": "full 18:00→17:00 session"
     },
     {
+     "tag": "pwl",
+     "label": "Prior-week low",
+     "price": 7346.75,
+     "group": "week",
+     "note": "1 session(s) of data — PARTIAL"
+    },
+    {
      "tag": "wl",
      "label": "Week low",
      "price": 7344.25,
      "group": "week",
      "note": ""
-    },
-    {
-     "tag": "pwl",
-     "label": "Prior-week low",
-     "price": 7342.75,
-     "group": "week",
-     "note": "1 session(s) of data — PARTIAL"
     },
     {
      "tag": "exp_lo",
@@ -259,8 +259,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-24T15:49:00+00:00",
-    "last_bar_age_min": 10.0,
+    "last_bar_utc": "2026-12-24T16:04:00+00:00",
+    "last_bar_age_min": 10.3,
     "market_state": "open",
     "profile_volume": 814260.0,
     "prior_day": "2026-12-23",
@@ -1246,20 +1246,28 @@
     {
      "t": "2026-12-24T15:45:00+00:00",
      "o": 7494.5,
-     "h": 7495.0,
+     "h": 7495.25,
      "l": 7490.75,
-     "c": 7492.5,
-     "v": 6734.0
+     "c": 7493.5,
+     "v": 20888.0
+    },
+    {
+     "t": "2026-12-24T16:00:00+00:00",
+     "o": 7493.5,
+     "h": 7494.75,
+     "l": 7487.0,
+     "c": 7490.75,
+     "v": 10673.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-24",
-   "as_of_utc": "2026-12-24T15:59:02.465215+00:00",
+   "as_of_utc": "2026-12-24T16:14:15.400101+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28344.25,
+   "last_price": 28351.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1290,8 +1298,8 @@
      "note": "since 2026-12-21"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
      "price": 28350.0,
      "group": "round",
      "note": ""
@@ -1383,7 +1391,7 @@
     {
      "tag": "pwl",
      "label": "Prior-week low",
-     "price": 27884.0,
+     "price": 27903.75,
      "group": "week",
      "note": "1 session(s) of data — PARTIAL"
     },
@@ -1431,8 +1439,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-24T15:49:00+00:00",
-    "last_bar_age_min": 10.0,
+    "last_bar_utc": "2026-12-24T16:04:00+00:00",
+    "last_bar_age_min": 10.3,
     "market_state": "open",
     "profile_volume": 280496.0,
     "prior_day": "2026-12-23",
@@ -2418,10 +2426,18 @@
     {
      "t": "2026-12-24T15:45:00+00:00",
      "o": 28358.5,
-     "h": 28358.75,
+     "h": 28364.5,
      "l": 28333.5,
-     "c": 28344.25,
-     "v": 1735.0
+     "c": 28352.75,
+     "v": 5824.0
+    },
+    {
+     "t": "2026-12-24T16:00:00+00:00",
+     "o": 28354.5,
+     "h": 28366.75,
+     "l": 28329.75,
+     "c": 28351.5,
+     "v": 3346.0
     }
    ]
   }
@@ -2434,8 +2450,8 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51cWRaVmRBX0FPc3BlblNXTzN3eWo3TFFCaVFlYm1NNXJuRXcxaHZnYnV0WEZleVdGd2kyQkRKOWFrZmhVNDNRM0hBeWZieWwtbWo0Um5VY29tRk9FUER1Xzl0eVQ2ZUtXZnlPZnNOVkRWbkhjeFBDUzROX1I?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T13:08:45+00:00",
-    "score": 10.03,
-    "duplicates": 0
+    "score": 10.48,
+    "duplicates": 1
    },
    {
     "id": "471e7a3701",
@@ -2443,7 +2459,7 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYlN4bG5yVWdiZVhBOUg1SVFTdmRvWTFSZjhiX0pwRHBBZmF5TGtGZUlIRmFnV25BQXZNdFBPLWxPZ0dKZVpyN1N2ODh4WXg1T2xzYTVhaW44cXljOERHZjExYkZXTjRSZW40dDRWZnFFRTlBSGpzdXBNSDFlQ0Q0VjY0ZF9JeGJmYm9SQg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T14:25:49+00:00",
-    "score": 8.24,
+    "score": 8.2,
     "duplicates": 1
    },
    {
@@ -2452,7 +2468,7 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-24T15:55:51+00:00",
-    "score": 7.99,
+    "score": 7.95,
     "duplicates": 1
    },
    {
@@ -2461,7 +2477,7 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTExaVGVma0MyaDJOUF8ybVQwN1JXeW1sTzgtOHY2TTZNYjJGM3dGZG42SjhnNl9DTDlDMk1GOXV1SVhSaXlaMFFiYjRIM1FDcGtTNWJDQ2xOY3NHYlo2bjFBcS13RU5SUG9fLW51WXpYNTY4SUtCMlhEaUI5NnpZYzUtVzVwTE5DT2FxWVdKazlJRTUzMnRreE02QUdSV1lnUWI2TmZZbTNhLXFfenZVeWtJRHNhc3VNZVpaMVg1RTA3ekdOcUV4RFhZaUtHbVE1ZGNXbDdQcw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-24T12:27:38+00:00",
-    "score": 7.91,
+    "score": 7.87,
     "duplicates": 0
    },
    {
@@ -2470,7 +2486,7 @@
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdW9Uc3plOVAzYm9xNG5iTzlvWXB5RkRoQ25KTFkzNHpZMmI3NEtkYzFDYjJRemVLdl83QzdJcDFzeUlpTEVmYjZyNFZwVUJuSGlKaE1zWUZIWnVtN2ZuRTAtN2VZYVFLUDNqelB0Z1M4UUdPdk5QSnJwV3Z6aC1GU0VQLUxSM3V1S1lwdHhYN2I4VGpkX1d6TVAzR19ZLTBNdWNDWXMtUWViano4RXlXWVZmbDF1aHBKaHVTQVQ4WmlWS0JmczE4bG05cTJyVEJ2YlhnenFLdm1SQjcwdkZhMUR3?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T15:01:49+00:00",
-    "score": 7.84,
+    "score": 7.8,
     "duplicates": 0
    },
    {
@@ -2479,7 +2495,7 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnlST29UMy02dzRUMVJNRXpGVXZHcWVhejJmQWFtcnBadkEtRWxRU3ExcE5HSzRqdXNlbkVtWGpvN3NqMFhFUHd4d1dod0ZldV9GeVhZa28wVGJnaXJSYTJ2VHJMRFdEd1JGbDhKV3VVa3hMdWZOT2l2U2RwTUlSeUxONEpjN3VJbVlUZlF3cUpwcW45bmd6UG1BYkdnTzA4cFM1c3NSaXh5dTVCaXpr?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T13:59:00+00:00",
-    "score": 7.67,
+    "score": 7.62,
     "duplicates": 3
    },
    {
@@ -2488,7 +2504,7 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVVIZ0xFRS1EOWVmbnpvY2QtaXNnOV9nMmNSMnVXS1dtb0hYbTNCbDZNMEUybzVld2dmNnhrZjlKelZ3Uy1fYk9neEJhNTRfTWtYeG5EMXhsa203UkNTcXRnMzhaeDlOdlAwSDhMUnVVWTFtU0J3LVFram1JZzM2anY4QXdsNlAz?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T13:52:52+00:00",
-    "score": 7.65,
+    "score": 7.61,
     "duplicates": 3
    },
    {
@@ -2497,8 +2513,17 @@
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-24T13:35:00+00:00",
-    "score": 7.6,
+    "score": 7.56,
     "duplicates": 3
+   },
+   {
+    "id": "aa1961c35e",
+    "title": "Things are still getting worse in the inflation data, says fmr. Fed economist - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYW1xZEh4S2NLQVIwa0daWnhqMzBuaWs3R0hDUTM3OEdKQ0ZTT1JGRnJocFVpU3RPT2xwUk40dlFfZUNyU25feUs3VjNpcThLRGNxZm02cUtZMktURjJYeENtWDdvT2liZWZOYVdtVHEzdFZXQUh4NlZPVXhiRFdjemRUdnNqZUF6MjYwY3lhZFE1VEJEdnVFbWJySWQ1SWJTUXdXVkFXT184SnV2b205QnB3b0dadU81NHc?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-24T15:41:28+00:00",
+    "score": 7.41,
+    "duplicates": 0
    },
    {
     "id": "5cd39e4739",
@@ -2506,7 +2531,7 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQejNsT2FrVWZUMHkzYWlUTWVZMWFQMzBRbkRoS1BBYXE0QlNCYXZMUFpkRUxMVVNjM2RrbUswMUZxRWsxM2RCNk1KUy1GNlpyY1hFMG54eEExZnlZTjJ2Tk1qOWhyX2hPV3hFc3I1MEx5Ylo0bmRzLXFWaWpCeEdEMUE0cWVSRzN4UGJITUZUTnluTkdGdnRYOFBodjFkUmY1d2xGZGdQNDdfYXBtY3lOR0cybVhYYWJibzdZd04yQnJmQ2hySFpSVA?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-24T09:01:26+00:00",
-    "score": 7.34,
+    "score": 7.3,
     "duplicates": 0
    },
    {
@@ -2515,7 +2540,7 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-24T14:20:00+00:00",
-    "score": 7.22,
+    "score": 7.18,
     "duplicates": 0
    },
    {
@@ -2524,16 +2549,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1ZKdVZxNUJuWjZMWkU3d0hMVEFEc1JhZnBac1FBZmVkN05lVFF6OEU3Tm4zSHBpV2pSdUktTmFSUURsSUZOU0Jab09NcTJ5bUVYY3cyTjFoSEppd3RQYlVna0szcG9aeHZXMmpON0dQT1RXT0haNV9QT19yUkROa0ZmLUNpYkxjOXpoVlktM0tNeU4wUnJJNE9hdGlLNXROU29EY0pCbkZvQ1BTLVBOcE9aTWJnUQ?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-24T14:14:00+00:00",
-    "score": 7.21,
-    "duplicates": 0
-   },
-   {
-    "id": "520bb0cff1",
-    "title": "Sticky inflation keeping pressure on Fed as rate decisions loom for 2027 - Scotsman Guide",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVNnRUZSbTRxQWlDWVN4THg3VVhtOHAtXy1XLWV0bDhYU283LWR5Y2VnU3FCS0lQREJlUnFKaWdiQTZlLUpsSFNkSUR3Q0VmN1pDdFQwVVhyeUM2ZUV0aGloYzN4aGNNUWE4T3EyaHh1ZWdQTG9nMVBEcm5uWlF0Q0JyMi1XVGFiTllMcjVwQVhOdXdVSEhNUjBYMV80d21FZ0VFeGw1dEw5ZGpZ?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-24T11:03:45+00:00",
-    "score": 6.68,
+    "score": 7.17,
     "duplicates": 0
    }
   ],
