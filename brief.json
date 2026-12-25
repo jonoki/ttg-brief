@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-25T16:59:17.577106+00:00",
-  "generated_at_local": "Fri 25 Dec 2026 12:59 AST",
+  "generated_at_utc": "2026-12-25T21:05:01.401205+00:00",
+  "generated_at_local": "Fri 25 Dec 2026 17:05 AST",
   "trading_day": "2026-12-25",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "intraday",
+  "run": "post-close",
   "variant": "public"
  },
  "calendar": {
@@ -57,7 +57,7 @@
   {
    "root": "ES",
    "trading_day": "2026-12-25",
-   "as_of_utc": "2026-12-25T16:59:17.577106+00:00",
+   "as_of_utc": "2026-12-25T21:05:01.401205+00:00",
    "source": "yahoo",
    "delayed": true,
    "last_price": 7496.5,
@@ -170,7 +170,7 @@
    ],
    "stats": {
     "last_bar_utc": "2026-12-24T17:59:00+00:00",
-    "last_bar_age_min": 1380.3,
+    "last_bar_age_min": 1626.0,
     "market_state": "open",
     "profile_volume": 469870.0,
     "prior_day": "2026-12-24",
@@ -493,7 +493,7 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-25",
-   "as_of_utc": "2026-12-25T16:59:17.577106+00:00",
+   "as_of_utc": "2026-12-25T21:05:01.401205+00:00",
    "source": "yahoo",
    "delayed": true,
    "last_price": 28277.0,
@@ -606,7 +606,7 @@
    ],
    "stats": {
     "last_bar_utc": "2026-12-24T17:59:00+00:00",
-    "last_bar_age_min": 1380.3,
+    "last_bar_age_min": 1626.0,
     "market_state": "open",
     "profile_volume": 142481.0,
     "prior_day": "2026-12-24",
@@ -930,12 +930,39 @@
  "news": {
   "headlines": [
    {
+    "id": "17f3037886",
+    "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation - Washington Times",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTVSLV9WYXU4UHRqYTh2c1lwTFpJeFZLWUMtemR1QlN0UVp1RmpGRmJyanFkZHFjT1lHY2tMUnFSeUwxVE56em5BUXYxNUNnUFNkSXRRQ2RycWpnLVh4SnFzeGtSNVhfb2ppbGg2dVcyNFZEd0lDQndQd3FmdWhVMmt2YWxxSE8ycHF5QW9qWnhpRVRnVXMxNHhxcHV4VlBNNFlEVHRZOEgxZzIwcURxaklBa3g3UTlZ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-25T18:21:26+00:00",
+    "score": 7.55,
+    "duplicates": 1
+   },
+   {
     "id": "39d8ca0db4",
     "title": "Fed Gets Another Warning As Inflation Reaches A 3-Year High - TalkMarkets - Howl.link",
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xUVN5SEl3LWstc3k1aWxsbmRNMUMtbTVabW9EeWFDUGV6d1B3MXNoVVB0a1gtam5ZNTkw?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-25T12:53:00+00:00",
-    "score": 7.32,
+    "score": 6.63,
+    "duplicates": 1
+   },
+   {
+    "id": "76a87a5d76",
+    "title": "Meta Platforms (NASDAQ: META) Looks Undervalued At 24.9x Earnings While Tesla (NASDAQ: TSLA) Trades At A Staggering 431x, Signaling A Stark Divide Heading Into 2027 - Foreign Policy Journal",
+    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPV1ZDRmZtdGNnT2xTWnE0ZHJOVFJTeXQzUGR5c1RLMlZvMGs1V3FtV0JlcEpiVTRScDNxOS1SUllxLTVBc3RqSzJWUWprOUJ3MUw3WlR0OEdndVp6YlFaRER5a29UTE1NcTRXRXVvazZrak1LR1dRTkVZN01sTk5GNW84YjlCRUFacW5pMEhIemEyTUMzd1VkM25ydGxTcENoeEhZM0c5V1lFazU3UmtBQXJBSW1mVVQ1SU9udVMwalNhVm1hb3o0cjBfbmt1ZTFGZ1c5R2dyT3B5ay1lVXJIcWZ6LWFPZnZsX29LeVJTbElja1JISWp0eEJwc1dxbVI2UnpJZFpCRVdzMGczWlVFaFEyWURjVUQyYW1iT09CNzJpa29IdXJsT2FUczU1Ulk?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-25T18:03:00+00:00",
+    "score": 6.49,
+    "duplicates": 0
+   },
+   {
+    "id": "331f7fbab7",
+    "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-25T12:01:58+00:00",
+    "score": 6.49,
     "duplicates": 1
    },
    {
@@ -944,26 +971,8 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-25T09:26:02+00:00",
-    "score": 7.24,
-    "duplicates": 2
-   },
-   {
-    "id": "331f7fbab7",
-    "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-25T12:01:58+00:00",
-    "score": 7.17,
+    "score": 6.06,
     "duplicates": 1
-   },
-   {
-    "id": "b0e6ab33b7",
-    "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - Stocktwits",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbURPalhNNXZyYmd5NzVDX0hEdjBDTElHYkd0NFZieHR1d09FeVdnNzExMFV6dFVZcmlwVHJqOFBZblgwRlpBMng5aVllOU9qdkpPM3QxcjlJdmpDZkpHSFpOVjN5WGN0RnBvRUhHNTY0d1BlNE12bFQ0RDYteDJ2MmtZNDdRSEVUMjR1RUliTnBrRmltZDQyQ2pnNEtEaHRPSVJnTVBfZGR0MzZwbzYwM1VieXpIVERVdVBUZ0p3Y3VRNE1XWlBCdV9fV2Jvb1ZnbE9STUg0aVRXbkxxXzI1cXRkbXNWa2d2cDRjRkxXZ3VsYzBkREZJamVfaWlJNmwz?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T12:28:21+00:00",
-    "score": 6.75,
-    "duplicates": 0
    },
    {
     "id": "7f4f91b009",
@@ -971,7 +980,34 @@
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-25T06:01:43+00:00",
-    "score": 5.67,
+    "score": 5.5,
+    "duplicates": 0
+   },
+   {
+    "id": "16236c0f95",
+    "title": "Coinbase Expects Federal Reserve Interest Rates and Quantum Computing Security to Impact Bitcoin Price in 2027 - Crowdfund Insider",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMHF2Z2lPaVE3X29lVWc2SVAyMWl5aERCMHhINmlpa0VxdWxsTUpPdW9ZcThXQnlXakZpT2hpb3JSdGtRUkU2ZmhSckFTcUowNDJDeGlLd3V2a05COGVYUWVfdDctbFI2U3NOQ3ZsWjhXOUxKQmR1WkZteWpNMEM1dXFrdlZQaENNRFh2LW96Y01zYXI3R3FMSC1Ccy1RaHp5UnVfOVlxXzRmMzJmQ29GRFcyY0c0T2ozQ2wzNUh2T09NcDJpWEhlN0x3UzQ0WGVCMmhmcUpyd1FUcXJTdXBvNG1HNXNsSXhNT05TRXBRTFE?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-25T20:42:45+00:00",
+    "score": 4.94,
+    "duplicates": 0
+   },
+   {
+    "id": "982c4f939b",
+    "title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? - Coinpaper",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWl9CaWRuVDl6S3VnSm1fbnJONXBscGh0akJkOGl3czB4MnBJTXR1LTNiSjhPQlVyXzZ5dzhXYWV0Ql84U2FTV2VYa3pSR3QwUVU3cGZOcUZCY2s0OUhRalE4S0ZDZXRSZG9lTjNNQkJuTTBnUTA0MEg2ZWVWbWxuZi1WQkFod01kSXJleVpTLWJFcVhFY3c?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-25T20:33:42+00:00",
+    "score": 4.91,
+    "duplicates": 0
+   },
+   {
+    "id": "a27a533dbd",
+    "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDZGWjJPYmdIMmxhOHBITGpCa0VobzVmWXU2T19zSzVlNGF1RGs0dVRmbkhJMGZIdGlXdmpLalZmTTdtenRDdWxiTnlZWVFTVlR3Q0N6MUpFWG9ZX3ZsdjBMdHBLNmRuSWdqTmJEOGREbVU4Uk41RjFqMXN4OWw3RzlUT3Y3OW16MlBsaVY5SHRwYTVITXdOMWI2eFpVVnc?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-25T20:28:02+00:00",
+    "score": 4.9,
     "duplicates": 0
    },
    {
@@ -980,7 +1016,7 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3luMzhCalY3WjhSQmtGYTF2ZUt1SnVKbW1rVDMxdS1OQ2ZORnJCUERkLTJNV09nT2ozb3h0dnJnQnN6dTlQM2c3cl9taVhDbGViX3BFR256OGtQR0lFRGJQTHd3eExfczFub0hjb18tZmgyUWp0VnZ3QVZsbmFIV1lLT01WNDh3bkxEUk9SdmFKcEVMa2tOUGlIenN0XzlSRHpr?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-25T13:24:57+00:00",
-    "score": 5.4,
+    "score": 4.72,
     "duplicates": 0
    },
    {
@@ -989,7 +1025,7 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORUNKeURUT0NaWGdZRzlFNGU5U2dwSTlGa1dnWHl4RnZDdmJYNUVUd2FGaEE1S2NLZERVdnN6VTY1UlJnRS1rMDd1RnQ4QnBzWjIta20xTkY1dFIwbEJwLTh2Uy1KeGNod0J4eHBYTzkwcTJDaHB1MTJMR3Fwa2VSWXNNMVQwSktwemVUU2RlaG5meGRiaDhWX3NGSWIzXzZHckx6bDVpa1ZmUy1LbXZnYkpWRkJmS3ZKeC1rYzViWkU2Wm9zVW1GUm9mcw?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-25T10:45:52+00:00",
-    "score": 4.96,
+    "score": 4.28,
     "duplicates": 0
    },
    {
@@ -998,53 +1034,17 @@
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTUdFZWxiYWZWVUxZU0lsbDRGR3RHOXUwbm9sUmVxMmxFT3l6bnBzQnpLRHZtMUdjVUoyX3c5eU9JMGpDSm1KUmRTcGR2RXdyZ3M1YzdBeFVVeEVRM0xKRTRGQnNvSFNZMi00YldlVVFhWUk5MHFSLVdqMnhZUm1YbHR4OHRDcm1vaERrcnZHdHBjNnlTN3ljNDRqNkoxUjN2YWJaT0t5ckxYT19VdE1Vb1FqWTBzOUtmZ3A3WXAzR1BfVXRl?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-25T10:35:00+00:00",
-    "score": 4.93,
-    "duplicates": 0
-   },
-   {
-    "id": "2d6e7658f1",
-    "title": "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjA2MmRaRHBERlFOUk54eHB3dmlZTjRKUmtOa3BKbXI4MW9CYWZKaXY4empBMUthOExaa0luZkIxU3dtYmZjUFhncnA5dHJ2YzZaLUcwamJGdVhiREJFRXJ6UzJVVmp1dmVWb0doX29CemxTVG9WemdDWG84aGpDTjZGQnhoSmtIaGF4cFMxLUlOYWM2OWxpWl9QLTJhVzZTSXAw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T11:12:59+00:00",
-    "score": 4.54,
-    "duplicates": 0
-   },
-   {
-    "id": "49eb1dd260",
-    "title": "Bitcoin: The Fed Stole Christmas - Bitcoin Magazine",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5V3RRUGZsUVhvR0dUMFlURE9zX3VHdHdFNmNPY0pDSnR5bnhWcV9rZno0dkxZUFdqWjNMeldpWk5uRnd5bDg5M0lJOXpIdWVaS2VYRFA2VHA1R2ZGdjZDMC12ODZsbnJpNjZ0Sk4tU21weVcw?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-25T14:00:05+00:00",
-    "score": 4.5,
-    "duplicates": 0
-   },
-   {
-    "id": "d8c8672876",
-    "title": "Households hit hard as Sudan’s annual food inflation tops 100% - Dabanga Radio TV Online",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZy1GeFFkQ1M1dnVCaTU0WjBSTkJNbnl3eENaWHB2WVJyQUJpcUthQlNFbFg0RERnakl1aU1HUjVpWTNLaGowUC1USXN6aTVvSXhBMk9pbTZ0QUR3RFhBdTl1M2YzSS1GN0lrWnF0OFFGQXR2TW1YVU5EMF82bkUzTHZuUlpmckFFRWhrQm9iWTFVRnFFZGwtWU1hd1JVYk0yTDVfcDFjTkZLQktmeFE?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T16:39:51+00:00",
-    "score": 4.45,
-    "duplicates": 0
-   },
-   {
-    "id": "6149787a3c",
-    "title": "Fundamental Analysis #5: Inflation Went Up. Why Did Gold Fall? for TVC:GOLD by TrendReason - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzAtemg1VWFYeGNieXNyaHY3QmJpREliZGZWTkthVkFwM0hKRFZmWFp4NzE5MUdHVU9VSkVfVmhURlJxNmh6M0Eza0RSYm9CXzZNS3d4YTUwN0stNDA5ODdOOXpNZ19wM2VLVDBFZ3hoNm1ld3J1c1FoMXhfY0o1bk1vZGFHTHczZFJDbmw2M0hhV01sUWZQbjFmTHFBelk4SGFscUl3b0Z2WU0?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T15:37:53+00:00",
-    "score": 4.27,
+    "score": 4.25,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
+    "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation - Washington Times [17f3037886]",
     "Fed Gets Another Warning As Inflation Reaches A 3-Year High - TalkMarkets - Howl.link [39d8ca0db4]",
-    "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance [932bc7bb5e]",
+    "Meta Platforms (NASDAQ: META) Looks Undervalued At 24.9x Earnings While Tesla (NASDAQ: TSLA) Trades At A Staggering 431x, Signaling A Stark Divide Heading Into 2027 - Foreign Policy Journal [76a87a5d76]",
     "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom [331f7fbab7]",
-    "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - Stocktwits [b0e6ab33b7]",
-    "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question - The Dark Side Of The Boom [7f4f91b009]"
+    "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance [932bc7bb5e]"
    ],
    "backend": "none",
    "model": null,
