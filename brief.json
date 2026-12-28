@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-28T12:56:19.494135+00:00",
-  "generated_at_local": "Mon 28 Dec 2026 08:56 AST",
+  "generated_at_utc": "2026-12-28T13:11:32.151029+00:00",
+  "generated_at_local": "Mon 28 Dec 2026 09:11 AST",
   "trading_day": "2026-12-28",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-28T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "5h 03m",
+   "in": "4h 48m",
    "consensus": null,
    "prior": null
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-28",
-   "as_of_utc": "2026-12-28T12:56:19.494135+00:00",
+   "as_of_utc": "2026-12-28T13:11:32.151029+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7444.75,
+   "last_price": 7451.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -95,6 +95,13 @@
      "price": 7638.07,
      "group": "range",
      "note": "ATR over 14 days"
+    },
+    {
+     "tag": "rn_major_up",
+     "label": "Round 50 above",
+     "price": 7500.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pdh",
@@ -122,7 +129,7 @@
      "label": "Overnight high",
      "price": 7498.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 826 bars"
+     "note": "since 18:00 ET, 841 bars"
     },
     {
      "tag": "wh",
@@ -153,9 +160,16 @@
      "note": "70 % value area"
     },
     {
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
+     "price": 7475.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7462.31,
+     "price": 7462.01,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -174,8 +188,8 @@
      "note": "2026-12-24"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 50 above",
+     "tag": "rn_major_dn",
+     "label": "Round 50 below",
      "price": 7450.0,
      "group": "round",
      "note": ""
@@ -202,20 +216,6 @@
      "note": "full 18:00→17:00 session"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
-     "price": 7425.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 50 below",
-     "price": 7400.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "exp_lo",
      "label": "Expected-range low (close − ATR)",
      "price": 7354.93,
@@ -231,14 +231,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-28T12:46:00+00:00",
-    "last_bar_age_min": 10.3,
+    "last_bar_utc": "2026-12-28T13:01:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 469870.0,
     "prior_day": "2026-12-24",
     "prior_day_rth_range": 42.0,
     "overnight_range": 54.5,
-    "gap_vs_prior_close": -51.75,
+    "gap_vs_prior_close": -45.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 141.57,
     "atr_days": 14,
@@ -994,20 +994,28 @@
     {
      "t": "2026-12-28T12:45:00+00:00",
      "o": 7445.25,
-     "h": 7446.25,
+     "h": 7454.5,
      "l": 7444.25,
-     "c": 7444.75,
-     "v": 121.0
+     "c": 7453.5,
+     "v": 2837.0
+    },
+    {
+     "t": "2026-12-28T13:00:00+00:00",
+     "o": 7453.5,
+     "h": 7453.75,
+     "l": 7451.0,
+     "c": 7451.25,
+     "v": 244.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-28",
-   "as_of_utc": "2026-12-28T12:56:19.494135+00:00",
+   "as_of_utc": "2026-12-28T13:11:32.151029+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 27956.25,
+   "last_price": 28004.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1056,7 +1064,7 @@
      "label": "Overnight high",
      "price": 28283.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 826 bars"
+     "note": "since 18:00 ET, 841 bars"
     },
     {
      "tag": "wh",
@@ -1087,6 +1095,13 @@
      "note": "2026-12-24"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 28100.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "pgl",
      "label": "Prior Globex-session low",
      "price": 28057.75,
@@ -1096,28 +1111,21 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 28052.11,
+     "price": 28051.06,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 28000.0,
-     "group": "round",
-     "note": ""
-    },
-    {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 27950.0,
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 28050.0,
      "group": "round",
      "note": ""
     },
     {
      "tag": "rn_major_dn",
      "label": "Round 100 below",
-     "price": 27900.0,
+     "price": 28000.0,
      "group": "round",
      "note": ""
     },
@@ -1151,14 +1159,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-28T12:46:00+00:00",
-    "last_bar_age_min": 10.3,
+    "last_bar_utc": "2026-12-28T13:01:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 142481.0,
     "prior_day": "2026-12-24",
     "prior_day_rth_range": 204.25,
     "overnight_range": 422.0,
-    "gap_vs_prior_close": -320.75,
+    "gap_vs_prior_close": -272.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 734.61,
     "atr_days": 14,
@@ -1914,10 +1922,18 @@
     {
      "t": "2026-12-28T12:45:00+00:00",
      "o": 27957.75,
-     "h": 27963.75,
+     "h": 28017.0,
      "l": 27954.5,
-     "c": 27956.25,
-     "v": 44.0
+     "c": 28015.0,
+     "v": 1448.0
+    },
+    {
+     "t": "2026-12-28T13:00:00+00:00",
+     "o": 28015.0,
+     "h": 28016.5,
+     "l": 27998.75,
+     "c": 28004.25,
+     "v": 161.0
     }
    ]
   }
@@ -1925,21 +1941,21 @@
  "news": {
   "headlines": [
    {
-    "id": "62794e1bc3",
-    "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. - AOL.com",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMDBxWWZsWDNiQlRFUHh5ZnU0QU5qX0hMUk5NdThPVkY0S2dCN1BnQ2dLMnV3WC1rOTJpajZ5TVNSYzE0QUNQcUtqZWFmTy1MYU5Yb0JjcmVTeGN4RThGS1V1UWFKM25ZdlNFZWxWOHNmajZfZmI4X3hRbXptdVRtLVpLNjVYdw?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-28T09:26:02+00:00",
-    "score": 9.92,
-    "duplicates": 2
-   },
-   {
     "id": "92014e10dc",
     "title": "Trump Confirms Cuba Airstrikes, Declines to Veto Semiconductor Export Control Bill; Nasdaq Futures Plunge 1.4% - BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HQjhWRHFjRjJ1YU9JZ0F1Xy1HTWxMYkVzMVRWZ1BtYUZ0eUtrN1phWVBlNWNIOVIzZVpuQWphcVBtT1ZWUVMxcXZ1QVVGVU94Uk1DT3JrckNtaVVzdS1VVFVwNU56aXluNDhoc1RfSHVJNlhsd0E?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T08:35:00+00:00",
-    "score": 9.27,
+    "score": 9.23,
+    "duplicates": 0
+   },
+   {
+    "id": "62794e1bc3",
+    "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. - AOL.com",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMDBxWWZsWDNiQlRFUHh5ZnU0QU5qX0hMUk5NdThPVkY0S2dCN1BnQ2dLMnV3WC1rOTJpajZ5TVNSYzE0QUNQcUtqZWFmTy1MYU5Yb0JjcmVTeGN4RThGS1V1UWFKM25ZdlNFZWxWOHNmajZfZmI4X3hRbXptdVRtLVpLNjVYdw?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-28T09:26:02+00:00",
+    "score": 8.87,
     "duplicates": 0
    },
    {
@@ -1948,7 +1964,7 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0dVRXptOTk3bmIwbnc3a05ka2xxR25YSjJXYXdFaEU5SE0zcU9PUUh4bzY1MW40RVhfODNtcFNBMl9TMFpaa0IzSXJhc0tDbW1TelNzM1dTT05nSG5pckhRSjYweFhBZVVlTkNGQzBOUzZwS3hBdEkwdk9kb3Rmb3QzaEpoSlh4VFppVDk5ZEMzYzNsVGc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T12:01:07+00:00",
-    "score": 8.85,
+    "score": 8.8,
     "duplicates": 3
    },
    {
@@ -1957,17 +1973,8 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTmZQTkY5SlJFX0Z1d2tYOXdCWkF6N2dXUkhZTVBnckRQTVd5RWV4b2s0NTB6aFFpZzRULTZNZjBzX0R1UFNPbktOVDdvQTczd1JiN2FBSlFfY1FnTFRRTnJrZ0JQNGY4bWRTd1hhdnV4VUROV21ZZXBIT3hoVUxITXc0MzgzX2pyMXdBMHQ1UGJXdHUzV1hwLUR5OTVOUUtVMG9jNmNNOTdMWFpwdGZHZ25wU1VQa1JJY1JYSV9VS3l5VkhwWEtrVDFyVEhWenVVVjhoXzJGVQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T03:28:26+00:00",
-    "score": 8.42,
+    "score": 8.38,
     "duplicates": 0
-   },
-   {
-    "id": "c2aeff76a4",
-    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-28T02:29:02+00:00",
-    "score": 8.26,
-    "duplicates": 5
    },
    {
     "id": "b8b8309d3e",
@@ -1975,7 +1982,7 @@
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd0paWVpBUVZsc3h2ZTYya0JRM2dnaEEyalI3eTc0ajJuM2lDeXBwYkluRFBRc0EwY3c3cDVDTVB3QnplOUlFeHYtemhOM3lrcnBVS3VYSm9KSzZlbWdvMDNFal95QjdXYjAyT2hWZGdvcEtEUU5JbjZFbjQ0c1JickdvNFRHX19XamR3U2wtSHltM3VDZlkyem1QZkpYRzkwcGotUVkxWEN6RmFxcXc0TzBrMkk1N0pFRUJSNzZzdkNnZ3FHMHdQMmswdUwzVlVSblE0Z2UwZUZrY0QtM25EZEl0UmdpUE0?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T08:02:19+00:00",
-    "score": 8.18,
+    "score": 8.14,
     "duplicates": 0
    },
    {
@@ -1984,7 +1991,7 @@
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T10:29:21+00:00",
-    "score": 8.09,
+    "score": 8.05,
     "duplicates": 0
    },
    {
@@ -1993,8 +2000,17 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDFpbVZmYWJyTnlOLUx0d3Zmd1JTTDZLYnc5emRlem1IZHRlaE5zWkVCTEZLQmtMZDlZZFlvUVlpODFKeEVXYS0ydTBHR3JsQTg0UXctMXVCNENYNHhrVW5scGdTZHFRRE1TcWZtRUZvaUd3WXhScTVvc2k1MG1WdmZDbTVQTkpXc3pTQTBSWFJzeFZkN2tsLUJvb2JtVk1SRFJNNXRWVE5nVjI4c1ZPV0FQUk82MzZHWHZUVTNR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T11:58:12+00:00",
-    "score": 7.84,
+    "score": 7.8,
     "duplicates": 1
+   },
+   {
+    "id": "c2aeff76a4",
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-28T02:29:02+00:00",
+    "score": 7.72,
+    "duplicates": 4
    },
    {
     "id": "138d146773",
@@ -2002,17 +2018,8 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoSEZsNl9jU3FDcXpZcENuZEZ1cWpiUDBpMWRwZXpZNEpIMmJMMldtVkQxZjhRbUZmSlV0Y1FPRUtFVjBHUE5CN25nYU8xNk5JQ1R0a2Vxcmszb1Z0bUNTMXB4Si1SdzgwSlhuNmFsTnJBTS13NEE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T11:25:00+00:00",
-    "score": 7.25,
+    "score": 7.2,
     "duplicates": 0
-   },
-   {
-    "id": "22948110f8",
-    "title": "Fed’s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027 - Pasadena Now",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkw5YTFGNk5kQzY1RGJSYUNFWEdKR0lNWFlDWmdXVHQyQURsYlJwbW1WUDI2alBvRVZ0QVkyZVNrVnBSbjhkSnpDSmJTaXZHYlZtWFZKUk1SX2NJSDNpWVM4aDBLYm5WLWVoNllxSmFhYXVIX2U2eUlpMW1KME03QXRicEJXbjhhYTRHOGpWTFBWVzV0bmtNMkRvb05HMV9ETXNZVEZkRmh6dw?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-28T08:00:00+00:00",
-    "score": 7.18,
-    "duplicates": 1
    },
    {
     "id": "4312a6b324",
@@ -2020,7 +2027,7 @@
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T10:39:00+00:00",
-    "score": 7.12,
+    "score": 7.08,
     "duplicates": 0
    },
    {
@@ -2029,17 +2036,26 @@
     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZUxsa2dod29qYmpZemw2UWloZ05jT2ZreXhQSGpjNE8xMnB2c1hnWjU3eUZqZ3RBZmk1cWxvRWlHcmwxS1BCaXhQWkFMY0pQX1ZMVXRHMHhlMjU4Sk1FaXdJOGtBNWRSNVJUWkpJS3ZacGRDUjM1eGY0enFYQmlhOTkycDJZVC1aYmtKN1VaZVRweHdUdTZaTkVUcF9CZkNlR1NhQnctNFRoYWs3RHEzRTF5Ym9uQ2NWNkUwNUhhWFh0MnBoR0MxOVdSOFJvMExBdEctX2pKWW9sUERheGd0YzVrMGlraUF3eFg4dWp5NEhvRUhWd0JUcUNZcnY0X2JfTXc?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T10:15:37+00:00",
-    "score": 7.05,
+    "score": 7.01,
     "duplicates": 1
+   },
+   {
+    "id": "10069083e3",
+    "title": "US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRnlEQTQwRHo4Z1JfOVA5UTgyN1JCZ0VFX0wwN1dLcDBGSkZRR3VoZ1kxVGl2LXVNN2s4eEw1aWN0NC12Q2QtWlB1eC1lSkUxa0ZlZE1RSmRsdG4tWHVpVGlzN2tyakFrZXlrSGh2cm5TdS1oRGVLSl80WE5IX2JRekZ1Q2szdnJoRjdEQThVUi1iWGNTaHVCRDBDaGFWMEotUGowbzZrQl8tVWl4U0NQWFRZXzBIZ0JiUmpqWVdvS1VQR3R6MWU2d2FPUW9GbXFyaXFmV2ZsTVNSc21KOU43SVVnREV4eHZ6S1hLMmtLWVBwTHQzNlhJWGhZQzZDcVJpTmQ1Rzg4YznSAY4CQVVfeXFMT3JnU01ERDRIVjE5VkRBQ1VZd0RMMGlHTzdmdHc1RWl1RF9QNV9sMjBPYWxrU3Y2RklLNGVBY2tGdnVXQjdDdG9TYWR3MHB3MmFWcC1BLW82b3QxbHA5Zl9ZbzUyNmhSclZSZU9xNVh0VWtMZDBpbkczRnVkbGc2TkxmbEExNjdyd3d3TDVTS1BIS1VYOG9pY3p5RzQ4Smx3SzRvaUlNRDRNVDA0dHRRcTJkT3lHejBuc0U2SEF5aUxXMG5oRmNCZnFhbk1IUVFXb3RwdTY2cW83MWNqS3BIQmpEWXhqWS1kRVQ0bGlyTmZwU3hSdDZXMU5DSjc1ZVpPSWpTNDFnWjhzODBvV1VB?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-28T12:39:28+00:00",
+    "score": 6.91,
+    "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. - AOL.com [62794e1bc3]",
     "Trump Confirms Cuba Airstrikes, Declines to Veto Semiconductor Export Control Bill; Nasdaq Futures Plunge 1.4% - BigGo Finance [92014e10dc]",
+    "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. - AOL.com [62794e1bc3]",
     "US stock futures dip as China chip curbs, strikes on Cuba weigh - Yahoo Finance [aa7f4da763]",
     "Santa Claus Rally Faces Another Test: Trump’s China Chip Tensions, Cuba, Iran And Fed Minutes In Focus This Week - Stocktwits [0c958cffce]",
-    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates [c2aeff76a4]"
+    "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO - TradingView [b8b8309d3e]"
    ],
    "backend": "none",
    "model": null,
