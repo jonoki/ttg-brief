@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-28T15:58:58.257537+00:00",
-  "generated_at_local": "Mon 28 Dec 2026 11:58 AST",
+  "generated_at_utc": "2026-12-28T16:14:11.625576+00:00",
+  "generated_at_local": "Mon 28 Dec 2026 12:14 AST",
   "trading_day": "2026-12-28",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -91,7 +91,7 @@
    "time_utc": "2026-12-28T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "2h 01m",
+   "in": "1h 45m",
    "consensus": null,
    "prior": null
   },
@@ -102,10 +102,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-28",
-   "as_of_utc": "2026-12-28T15:58:58.257537+00:00",
+   "as_of_utc": "2026-12-28T16:14:11.625576+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7454.25,
+   "last_price": 7450.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -270,8 +270,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-28T15:48:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-28T16:04:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 469870.0,
     "prior_day": "2026-12-24",
@@ -1129,20 +1129,28 @@
     {
      "t": "2026-12-28T15:45:00+00:00",
      "o": 7455.0,
-     "h": 7457.0,
-     "l": 7452.0,
+     "h": 7460.0,
+     "l": 7451.5,
      "c": 7454.25,
-     "v": 6648.0
+     "v": 27591.0
+    },
+    {
+     "t": "2026-12-28T16:00:00+00:00",
+     "o": 7454.25,
+     "h": 7455.25,
+     "l": 7450.25,
+     "c": 7450.75,
+     "v": 8107.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-28",
-   "as_of_utc": "2026-12-28T15:58:58.257537+00:00",
+   "as_of_utc": "2026-12-28T16:14:11.625576+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28018.75,
+   "last_price": 28014.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1307,8 +1315,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-28T15:48:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-28T16:04:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 142481.0,
     "prior_day": "2026-12-24",
@@ -2166,10 +2174,18 @@
     {
      "t": "2026-12-28T15:45:00+00:00",
      "o": 28017.75,
-     "h": 28026.25,
-     "l": 28003.5,
+     "h": 28045.75,
+     "l": 28002.75,
      "c": 28018.75,
-     "v": 2383.0
+     "v": 9954.0
+    },
+    {
+     "t": "2026-12-28T16:00:00+00:00",
+     "o": 28018.0,
+     "h": 28030.0,
+     "l": 28009.25,
+     "c": 28014.75,
+     "v": 2376.0
     }
    ]
   }
@@ -2182,7 +2198,7 @@
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMDBxWWZsWDNiQlRFUHh5ZnU0QU5qX0hMUk5NdThPVkY0S2dCN1BnQ2dLMnV3WC1rOTJpajZ5TVNSYzE0QUNQcUtqZWFmTy1MYU5Yb0JjcmVTeGN4RThGS1V1UWFKM25ZdlNFZWxWOHNmajZfZmI4X3hRbXptdVRtLVpLNjVYdw?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T09:26:02+00:00",
-    "score": 9.41,
+    "score": 9.37,
     "duplicates": 2
    },
    {
@@ -2191,7 +2207,7 @@
     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-28T14:33:25+00:00",
-    "score": 9.26,
+    "score": 9.22,
     "duplicates": 4
    },
    {
@@ -2200,7 +2216,7 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYW5MQTNpVEJKSDI0WFdQQ3BRcFFfTUYyNkdyNDZwZ2gwRTItdmhCQmpSZFBJWi1QUV9ROUhtaHUxa2s3SFpKc3B1TE94WG9XS2dUVmU5Q3AwUDZ0R3FqZ1ZqZ2xQMDl5VEk2V2pYZFByRDg0SXNlTDBWZkNTaFI4OGdZTy1lUzctalJyTTdDR0R4UlhscFM0SlJub0drbXpNX1FoRHQ0VXBpZG9RY1RBQ1ppWnVsMWhmWld5dDVQRmRSZDBiZmNVVHJpVDA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T12:01:07+00:00",
-    "score": 8.84,
+    "score": 8.8,
     "duplicates": 4
    },
    {
@@ -2209,7 +2225,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HQjhWRHFjRjJ1YU9JZ0F1Xy1HTWxMYkVzMVRWZ1BtYUZ0eUtrN1phWVBlNWNIOVIzZVpuQWphcVBtT1ZWUVMxcXZ1QVVGVU94Uk1DT3JrckNtaVVzdS1VVFVwNU56aXluNDhoc1RfSHVJNlhsd0E?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T08:35:00+00:00",
-    "score": 8.77,
+    "score": 8.72,
     "duplicates": 0
    },
    {
@@ -2218,7 +2234,7 @@
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeEFkcEFHREdpbUZ0QTNaWG1QMnIzbjVvS2QzTk94SDNUVHBGOUxKdVZoaVhWWUxITTVGaWV1ZVV0dXJhRWJIZU91RGxBdVQ2SVhsOVV3VklrVHVLbWJRdU8yYmtiMGlvcmVKM2k2TkNQWmpnc3lVSV9vMDdnbmt6ZGtlM1BkMVBoZkRyUjFEaEhwanBXSU9YVzFnUWc2ekY4ZHJXNXZGRXQ5NndOODZxTURiTF9mX254LWxiT2s0NVNYN055Vm9KbE9fTEVIOVk0RGx4S2l0U3pRZXp2QWpqRTlhakZRRDdSdmFrOS1MbDNVZkVlTFFwemk3dHR3Slh3?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T13:02:15+00:00",
-    "score": 8.01,
+    "score": 7.97,
     "duplicates": 0
    },
    {
@@ -2227,7 +2243,7 @@
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T15:20:00+00:00",
-    "score": 7.89,
+    "score": 7.85,
     "duplicates": 1
    },
    {
@@ -2236,7 +2252,7 @@
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd0paWVpBUVZsc3h2ZTYya0JRM2dnaEEyalI3eTc0ajJuM2lDeXBwYkluRFBRc0EwY3c3cDVDTVB3QnplOUlFeHYtemhOM3lrcnBVS3VYSm9KSzZlbWdvMDNFal95QjdXYjAyT2hWZGdvcEtEUU5JbjZFbjQ0c1JickdvNFRHX19XamR3U2wtSHltM3VDZlkyem1QZkpYRzkwcGotUVkxWEN6RmFxcXc0TzBrMkk1N0pFRUJSNzZzdkNnZ3FHMHdQMmswdUwzVlVSblE0Z2UwZUZrY0QtM25EZEl0UmdpUE0?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T08:02:19+00:00",
-    "score": 7.68,
+    "score": 7.63,
     "duplicates": 0
    },
    {
@@ -2245,7 +2261,7 @@
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T10:29:21+00:00",
-    "score": 7.58,
+    "score": 7.54,
     "duplicates": 0
    },
    {
@@ -2254,7 +2270,7 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDFpbVZmYWJyTnlOLUx0d3Zmd1JTTDZLYnc5emRlem1IZHRlaE5zWkVCTEZLQmtMZDlZZFlvUVlpODFKeEVXYS0ydTBHR3JsQTg0UXctMXVCNENYNHhrVW5scGdTZHFRRE1TcWZtRUZvaUd3WXhScTVvc2k1MG1WdmZDbTVQTkpXc3pTQTBSWFJzeFZkN2tsLUJvb2JtVk1SRFJNNXRWVE5nVjI4c1ZPV0FQUk82MzZHWHZUVTNR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T11:58:12+00:00",
-    "score": 7.33,
+    "score": 7.29,
     "duplicates": 1
    },
    {
@@ -2263,7 +2279,7 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlZYLXhfcmMxTHBOOHVUa0FLV0t5WEFCelNHa3J1Snl5RUVDcENQcEZqZzBnYjFUTUFQQmdfVl9ZVTMyVmhzVVB3UlFVVW5tRkpxWjJuRHNLelNfWWhVdC02Q2lCSEhUTm92S1RGdmVhSTkxNzBNZ1BwRG4ydF9XZjJlcUk3UXpKdVg5aWtrUWNpZzYyeUpfRU5MakxZZ0hzcE1LYU9YTlpSdU5VUFE?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T13:24:22+00:00",
-    "score": 7.07,
+    "score": 7.03,
     "duplicates": 5
    },
    {
@@ -2272,7 +2288,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoSEZsNl9jU3FDcXpZcENuZEZ1cWpiUDBpMWRwZXpZNEpIMmJMMldtVkQxZjhRbUZmSlV0Y1FPRUtFVjBHUE5CN25nYU8xNk5JQ1R0a2Vxcmszb1Z0bUNTMXB4Si1SdzgwSlhuNmFsTnJBTS13NEE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T11:25:00+00:00",
-    "score": 6.74,
+    "score": 6.7,
     "duplicates": 0
    },
    {
@@ -2281,7 +2297,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkw5YTFGNk5kQzY1RGJSYUNFWEdKR0lNWFlDWmdXVHQyQURsYlJwbW1WUDI2alBvRVZ0QVkyZVNrVnBSbjhkSnpDSmJTaXZHYlZtWFZKUk1SX2NJSDNpWVM4aDBLYm5WLWVoNllxSmFhYXVIX2U2eUlpMW1KME03QXRicEJXbjhhYTRHOGpWTFBWVzV0bmtNMkRvb05HMV9ETXNZVEZkRmh6dw?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T08:00:00+00:00",
-    "score": 6.67,
+    "score": 6.63,
     "duplicates": 1
    }
   ],
