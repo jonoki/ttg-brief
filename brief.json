@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-28T13:41:57.143235+00:00",
-  "generated_at_local": "Mon 28 Dec 2026 09:41 AST",
+  "generated_at_utc": "2026-12-28T13:57:10.552306+00:00",
+  "generated_at_local": "Mon 28 Dec 2026 09:57 AST",
   "trading_day": "2026-12-28",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-28T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "4h 18m",
+   "in": "4h 02m",
    "consensus": null,
    "prior": null
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-28",
-   "as_of_utc": "2026-12-28T13:41:57.143235+00:00",
+   "as_of_utc": "2026-12-28T13:57:10.552306+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7453.5,
+   "last_price": 7454.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -129,7 +129,7 @@
      "label": "Overnight high",
      "price": 7498.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 871 bars"
+     "note": "since 18:00 ET, 887 bars"
     },
     {
      "tag": "wh",
@@ -176,7 +176,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7461.44,
+     "price": 7461.19,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -231,14 +231,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-28T13:31:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-28T13:47:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 469870.0,
     "prior_day": "2026-12-24",
     "prior_day_rth_range": 42.0,
     "overnight_range": 54.5,
-    "gap_vs_prior_close": -43.0,
+    "gap_vs_prior_close": -41.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 141.57,
     "atr_days": 14,
@@ -1018,20 +1018,28 @@
     {
      "t": "2026-12-28T13:30:00+00:00",
      "o": 7453.25,
-     "h": 7454.5,
-     "l": 7452.25,
-     "c": 7453.5,
-     "v": 193.0
+     "h": 7458.25,
+     "l": 7451.25,
+     "c": 7458.25,
+     "v": 5000.0
+    },
+    {
+     "t": "2026-12-28T13:45:00+00:00",
+     "o": 7458.0,
+     "h": 7458.5,
+     "l": 7453.0,
+     "c": 7454.75,
+     "v": 709.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-28",
-   "as_of_utc": "2026-12-28T13:41:57.143235+00:00",
+   "as_of_utc": "2026-12-28T13:57:10.552306+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28033.5,
+   "last_price": 28054.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1080,7 +1088,7 @@
      "label": "Overnight high",
      "price": 28283.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 871 bars"
+     "note": "since 18:00 ET, 887 bars"
     },
     {
      "tag": "wh",
@@ -1125,18 +1133,18 @@
      "note": "full 18:00→17:00 session"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
+     "tag": "onvwap",
+     "label": "Overnight VWAP",
+     "price": 28050.12,
+     "group": "overnight",
+     "note": "typical-price VWAP"
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
      "price": 28050.0,
      "group": "round",
      "note": ""
-    },
-    {
-     "tag": "onvwap",
-     "label": "Overnight VWAP",
-     "price": 28049.78,
-     "group": "overnight",
-     "note": "typical-price VWAP"
     },
     {
      "tag": "rn_major_dn",
@@ -1175,14 +1183,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-28T13:31:00+00:00",
-    "last_bar_age_min": 11.0,
+    "last_bar_utc": "2026-12-28T13:47:00+00:00",
+    "last_bar_age_min": 10.2,
     "market_state": "open",
     "profile_volume": 142481.0,
     "prior_day": "2026-12-24",
     "prior_day_rth_range": 204.25,
     "overnight_range": 422.0,
-    "gap_vs_prior_close": -243.5,
+    "gap_vs_prior_close": -222.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 734.61,
     "atr_days": 14,
@@ -1962,10 +1970,18 @@
     {
      "t": "2026-12-28T13:30:00+00:00",
      "o": 28031.25,
-     "h": 28038.25,
+     "h": 28082.0,
      "l": 28024.5,
-     "c": 28033.5,
-     "v": 283.0
+     "c": 28073.0,
+     "v": 3114.0
+    },
+    {
+     "t": "2026-12-28T13:45:00+00:00",
+     "o": 28072.5,
+     "h": 28076.25,
+     "l": 28035.5,
+     "c": 28054.25,
+     "v": 404.0
     }
    ]
   }
@@ -1978,7 +1994,7 @@
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMDBxWWZsWDNiQlRFUHh5ZnU0QU5qX0hMUk5NdThPVkY0S2dCN1BnQ2dLMnV3WC1rOTJpajZ5TVNSYzE0QUNQcUtqZWFmTy1MYU5Yb0JjcmVTeGN4RThGS1V1UWFKM25ZdlNFZWxWOHNmajZfZmI4X3hRbXptdVRtLVpLNjVYdw?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T09:26:02+00:00",
-    "score": 9.79,
+    "score": 9.75,
     "duplicates": 2
    },
    {
@@ -1986,7 +2002,7 @@
     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
     "source": "cnbc_markets",
-    "published_utc": "2026-12-28T13:39:26+00:00",
+    "published_utc": "2026-12-28T13:54:01+00:00",
     "score": 9.49,
     "duplicates": 4
    },
@@ -1996,16 +2012,16 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HQjhWRHFjRjJ1YU9JZ0F1Xy1HTWxMYkVzMVRWZ1BtYUZ0eUtrN1phWVBlNWNIOVIzZVpuQWphcVBtT1ZWUVMxcXZ1QVVGVU94Uk1DT3JrckNtaVVzdS1VVFVwNU56aXluNDhoc1RfSHVJNlhsd0E?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T08:35:00+00:00",
-    "score": 9.15,
+    "score": 9.11,
     "duplicates": 0
    },
    {
-    "id": "aa7f4da763",
-    "title": "US stock futures dip as China chip curbs, strikes on Cuba weigh - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0dVRXptOTk3bmIwbnc3a05ka2xxR25YSjJXYXdFaEU5SE0zcU9PUUh4bzY1MW40RVhfODNtcFNBMl9TMFpaa0IzSXJhc0tDbW1TelNzM1dTT05nSG5pckhRSjYweFhBZVVlTkNGQzBOUzZwS3hBdEkwdk9kb3Rmb3QzaEpoSlh4VFppVDk5ZEMzYzNsVGc?oc=5",
+    "id": "c621dacab5",
+    "title": "US stock futures dip as China chip curbs, strikes on Cuba weigh - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYW5MQTNpVEJKSDI0WFdQQ3BRcFFfTUYyNkdyNDZwZ2gwRTItdmhCQmpSZFBJWi1QUV9ROUhtaHUxa2s3SFpKc3B1TE94WG9XS2dUVmU5Q3AwUDZ0R3FqZ1ZqZ2xQMDl5VEk2V2pYZFByRDg0SXNlTDBWZkNTaFI4OGdZTy1lUzctalJyTTdDR0R4UlhscFM0SlJub0drbXpNX1FoRHQ0VXBpZG9RY1RBQ1ppWnVsMWhmWld5dDVQRmRSZDBiZmNVVHJpVDA?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T12:01:07+00:00",
-    "score": 8.72,
+    "score": 8.68,
     "duplicates": 3
    },
    {
@@ -2014,16 +2030,7 @@
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeEFkcEFHREdpbUZ0QTNaWG1QMnIzbjVvS2QzTk94SDNUVHBGOUxKdVZoaVhWWUxITTVGaWV1ZVV0dXJhRWJIZU91RGxBdVQ2SVhsOVV3VklrVHVLbWJRdU8yYmtiMGlvcmVKM2k2TkNQWmpnc3lVSV9vMDdnbmt6ZGtlM1BkMVBoZkRyUjFEaEhwanBXSU9YVzFnUWc2ekY4ZHJXNXZGRXQ5NndOODZxTURiTF9mX254LWxiT2s0NVNYN055Vm9KbE9fTEVIOVk0RGx4S2l0U3pRZXp2QWpqRTlhakZRRDdSdmFrOS1MbDNVZkVlTFFwemk3dHR3Slh3?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T13:02:15+00:00",
-    "score": 8.39,
-    "duplicates": 0
-   },
-   {
-    "id": "0c958cffce",
-    "title": "Santa Claus Rally Faces Another Test: Trump’s China Chip Tensions, Cuba, Iran And Fed Minutes In Focus This Week - Stocktwits",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTmZQTkY5SlJFX0Z1d2tYOXdCWkF6N2dXUkhZTVBnckRQTVd5RWV4b2s0NTB6aFFpZzRULTZNZjBzX0R1UFNPbktOVDdvQTczd1JiN2FBSlFfY1FnTFRRTnJrZ0JQNGY4bWRTd1hhdnV4VUROV21ZZXBIT3hoVUxITXc0MzgzX2pyMXdBMHQ1UGJXdHUzV1hwLUR5OTVOUUtVMG9jNmNNOTdMWFpwdGZHZ25wU1VQa1JJY1JYSV9VS3l5VkhwWEtrVDFyVEhWenVVVjhoXzJGVQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-28T03:28:26+00:00",
-    "score": 8.3,
+    "score": 8.35,
     "duplicates": 0
    },
    {
@@ -2032,7 +2039,7 @@
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd0paWVpBUVZsc3h2ZTYya0JRM2dnaEEyalI3eTc0ajJuM2lDeXBwYkluRFBRc0EwY3c3cDVDTVB3QnplOUlFeHYtemhOM3lrcnBVS3VYSm9KSzZlbWdvMDNFal95QjdXYjAyT2hWZGdvcEtEUU5JbjZFbjQ0c1JickdvNFRHX19XamR3U2wtSHltM3VDZlkyem1QZkpYRzkwcGotUVkxWEN6RmFxcXc0TzBrMkk1N0pFRUJSNzZzdkNnZ3FHMHdQMmswdUwzVlVSblE0Z2UwZUZrY0QtM25EZEl0UmdpUE0?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T08:02:19+00:00",
-    "score": 8.06,
+    "score": 8.01,
     "duplicates": 0
    },
    {
@@ -2041,7 +2048,7 @@
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T10:29:21+00:00",
-    "score": 7.96,
+    "score": 7.92,
     "duplicates": 0
    },
    {
@@ -2050,7 +2057,7 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDFpbVZmYWJyTnlOLUx0d3Zmd1JTTDZLYnc5emRlem1IZHRlaE5zWkVCTEZLQmtMZDlZZFlvUVlpODFKeEVXYS0ydTBHR3JsQTg0UXctMXVCNENYNHhrVW5scGdTZHFRRE1TcWZtRUZvaUd3WXhScTVvc2k1MG1WdmZDbTVQTkpXc3pTQTBSWFJzeFZkN2tsLUJvb2JtVk1SRFJNNXRWVE5nVjI4c1ZPV0FQUk82MzZHWHZUVTNR?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T11:58:12+00:00",
-    "score": 7.71,
+    "score": 7.67,
     "duplicates": 1
    },
    {
@@ -2059,7 +2066,7 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlZYLXhfcmMxTHBOOHVUa0FLV0t5WEFCelNHa3J1Snl5RUVDcENQcEZqZzBnYjFUTUFQQmdfVl9ZVTMyVmhzVVB3UlFVVW5tRkpxWjJuRHNLelNfWWhVdC02Q2lCSEhUTm92S1RGdmVhSTkxNzBNZ1BwRG4ydF9XZjJlcUk3UXpKdVg5aWtrUWNpZzYyeUpfRU5MakxZZ0hzcE1LYU9YTlpSdU5VUFE?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T13:24:22+00:00",
-    "score": 7.45,
+    "score": 7.41,
     "duplicates": 5
    },
    {
@@ -2068,7 +2075,7 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoSEZsNl9jU3FDcXpZcENuZEZ1cWpiUDBpMWRwZXpZNEpIMmJMMldtVkQxZjhRbUZmSlV0Y1FPRUtFVjBHUE5CN25nYU8xNk5JQ1R0a2Vxcmszb1Z0bUNTMXB4Si1SdzgwSlhuNmFsTnJBTS13NEE?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-28T11:25:00+00:00",
-    "score": 7.12,
+    "score": 7.08,
     "duplicates": 0
    },
    {
@@ -2077,8 +2084,17 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkw5YTFGNk5kQzY1RGJSYUNFWEdKR0lNWFlDWmdXVHQyQURsYlJwbW1WUDI2alBvRVZ0QVkyZVNrVnBSbjhkSnpDSmJTaXZHYlZtWFZKUk1SX2NJSDNpWVM4aDBLYm5WLWVoNllxSmFhYXVIX2U2eUlpMW1KME03QXRicEJXbjhhYTRHOGpWTFBWVzV0bmtNMkRvb05HMV9ETXNZVEZkRmh6dw?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-28T08:00:00+00:00",
-    "score": 7.05,
+    "score": 7.01,
     "duplicates": 1
+   },
+   {
+    "id": "4312a6b324",
+    "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as US Strikes Cuba and Trump Lets China Chip Curbs Become Law - CoinCodex",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-28T10:39:00+00:00",
+    "score": 6.95,
+    "duplicates": 0
    }
   ],
   "summary": {
@@ -2086,7 +2102,7 @@
     "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. - AOL.com [62794e1bc3]",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates [c2aeff76a4]",
     "Trump Confirms Cuba Airstrikes, Declines to Veto Semiconductor Export Control Bill; Nasdaq Futures Plunge 1.4% - BigGo Finance [92014e10dc]",
-    "US stock futures dip as China chip curbs, strikes on Cuba weigh - Yahoo Finance [aa7f4da763]",
+    "US stock futures dip as China chip curbs, strikes on Cuba weigh - TradingView [c621dacab5]",
     "US Strike On Cuba, Chip Export Curbs Cloud Market’s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week - TradingView [a31989739a]"
    ],
    "backend": "none",
