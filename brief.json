@@ -1,26 +1,26 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-25T21:05:01.401205+00:00",
-  "generated_at_local": "Fri 25 Dec 2026 17:05 AST",
-  "trading_day": "2026-12-25",
+  "generated_at_utc": "2026-12-28T11:25:01.757046+00:00",
+  "generated_at_local": "Mon 28 Dec 2026 07:25 AST",
+  "trading_day": "2026-12-28",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "post-close",
+  "run": "overnight",
   "variant": "public"
  },
  "calendar": {
-  "start": "2026-12-25",
+  "start": "2026-12-28",
   "days": 2,
   "events": [
    {
-    "name": "Bank Holiday",
-    "date": "2026-12-25",
-    "time_utc": "2026-12-25T13:00:00+00:00",
-    "kind": "holiday",
-    "impact": "holiday",
+    "name": "2-Year note auction",
+    "date": "2026-12-28",
+    "time_utc": "2026-12-28T18:00:00+00:00",
+    "kind": "auction",
+    "impact": "medium",
     "explain": {
-     "what": "US market holiday or early close.",
-     "why": "Thin liquidity: wider spreads, erratic moves, and futures may trade a shortened session."
+     "what": "Treasury sells new debt; results (yield, bid-to-cover, tail) land ~13:01 ET.",
+     "why": "A weak long-bond auction lifts yields and can knock equities in the early afternoon; strong demand does the reverse."
     },
     "actual": null,
     "note": null,
@@ -31,14 +31,32 @@
     "source_url": null
    },
    {
-    "name": "Christmas Day — US markets closed",
-    "date": "2026-12-25",
-    "time_utc": null,
-    "kind": "holiday",
-    "impact": "holiday",
+    "name": "5-Year note auction",
+    "date": "2026-12-28",
+    "time_utc": "2026-12-28T18:00:00+00:00",
+    "kind": "auction",
+    "impact": "medium",
     "explain": {
-     "what": "US market holiday or early close.",
-     "why": "Thin liquidity: wider spreads, erratic moves, and futures may trade a shortened session."
+     "what": "Treasury sells new debt; results (yield, bid-to-cover, tail) land ~13:01 ET.",
+     "why": "A weak long-bond auction lifts yields and can knock equities in the early afternoon; strong demand does the reverse."
+    },
+    "actual": null,
+    "note": null,
+    "consensus": null,
+    "prior": null,
+    "source": "",
+    "sources_agreeing": [],
+    "source_url": null
+   },
+   {
+    "name": "7-Year note auction",
+    "date": "2026-12-29",
+    "time_utc": "2026-12-29T18:00:00+00:00",
+    "kind": "auction",
+    "impact": "medium",
+    "explain": {
+     "what": "Treasury sells new debt; results (yield, bid-to-cover, tail) land ~13:01 ET.",
+     "why": "A weak long-bond auction lifts yields and can knock equities in the early afternoon; strong demand does the reverse."
     },
     "actual": null,
     "note": null,
@@ -49,18 +67,27 @@
     "source_url": null
    }
   ],
-  "next_event": null,
+  "next_event": {
+   "name": "2-Year note auction",
+   "impact": "medium",
+   "time_utc": "2026-12-28T18:00:00+00:00",
+   "local": "14:00 AST",
+   "et": "13:00 ET",
+   "in": "6h 34m",
+   "consensus": null,
+   "prior": null
+  },
   "sources": [],
   "warnings": []
  },
  "levels": [
   {
    "root": "ES",
-   "trading_day": "2026-12-25",
-   "as_of_utc": "2026-12-25T21:05:01.401205+00:00",
+   "trading_day": "2026-12-28",
+   "as_of_utc": "2026-12-28T11:25:01.757046+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7496.5,
+   "last_price": 7455.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -84,11 +111,11 @@
      "note": "2026-12-24"
     },
     {
-     "tag": "wh",
-     "label": "Week high",
+     "tag": "pwh",
+     "label": "Prior-week high",
      "price": 7499.75,
      "group": "week",
-     "note": "since 2026-12-21"
+     "note": "3 session(s) of data — PARTIAL"
     },
     {
      "tag": "vah",
@@ -96,6 +123,20 @@
      "price": 7498.0,
      "group": "profile",
      "note": "70 % value area"
+    },
+    {
+     "tag": "onh",
+     "label": "Overnight high",
+     "price": 7498.0,
+     "group": "overnight",
+     "note": "since 18:00 ET, 735 bars"
+    },
+    {
+     "tag": "wh",
+     "label": "Week high",
+     "price": 7498.0,
+     "group": "week",
+     "note": "since 2026-12-28"
     },
     {
      "tag": "pdc",
@@ -119,11 +160,18 @@
      "note": "70 % value area"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 25 below",
+     "tag": "rn_minor_up",
+     "label": "Round 25 above",
      "price": 7475.0,
      "group": "round",
      "note": ""
+    },
+    {
+     "tag": "onvwap",
+     "label": "Overnight VWAP",
+     "price": 7463.82,
+     "group": "overnight",
+     "note": "typical-price VWAP"
     },
     {
      "tag": "pdo",
@@ -147,6 +195,20 @@
      "note": ""
     },
     {
+     "tag": "onl",
+     "label": "Overnight low",
+     "price": 7443.5,
+     "group": "overnight",
+     "note": ""
+    },
+    {
+     "tag": "wl",
+     "label": "Week low",
+     "price": 7443.5,
+     "group": "week",
+     "note": ""
+    },
+    {
      "tag": "pgl",
      "label": "Prior Globex-session low",
      "price": 7440.0,
@@ -161,21 +223,22 @@
      "note": ""
     },
     {
-     "tag": "wl",
-     "label": "Week low",
+     "tag": "pwl",
+     "label": "Prior-week low",
      "price": 7344.25,
      "group": "week",
-     "note": ""
+     "note": "3 session(s) of data — PARTIAL"
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-24T17:59:00+00:00",
-    "last_bar_age_min": 1626.0,
+    "last_bar_utc": "2026-12-28T11:15:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 469870.0,
     "prior_day": "2026-12-24",
     "prior_day_rth_range": 42.0,
-    "gap_vs_prior_close": 0.0,
+    "overnight_range": 54.5,
+    "gap_vs_prior_close": -41.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 141.57,
     "atr_days": 14,
@@ -487,16 +550,416 @@
      "l": 7483.75,
      "c": 7496.5,
      "v": 73362.0
+    },
+    {
+     "t": "2026-12-27T23:00:00+00:00",
+     "o": 7490.0,
+     "h": 7498.0,
+     "l": 7474.5,
+     "c": 7475.25,
+     "v": 4738.0
+    },
+    {
+     "t": "2026-12-27T23:15:00+00:00",
+     "o": 7475.25,
+     "h": 7477.0,
+     "l": 7472.5,
+     "c": 7475.0,
+     "v": 1752.0
+    },
+    {
+     "t": "2026-12-27T23:30:00+00:00",
+     "o": 7474.75,
+     "h": 7475.25,
+     "l": 7467.0,
+     "c": 7473.5,
+     "v": 3264.0
+    },
+    {
+     "t": "2026-12-27T23:45:00+00:00",
+     "o": 7473.75,
+     "h": 7474.25,
+     "l": 7469.0,
+     "c": 7469.0,
+     "v": 1306.0
+    },
+    {
+     "t": "2026-12-28T00:00:00+00:00",
+     "o": 7469.25,
+     "h": 7471.75,
+     "l": 7466.0,
+     "c": 7471.5,
+     "v": 1742.0
+    },
+    {
+     "t": "2026-12-28T00:15:00+00:00",
+     "o": 7471.25,
+     "h": 7471.75,
+     "l": 7467.25,
+     "c": 7469.25,
+     "v": 1141.0
+    },
+    {
+     "t": "2026-12-28T00:30:00+00:00",
+     "o": 7469.25,
+     "h": 7475.0,
+     "l": 7468.75,
+     "c": 7471.75,
+     "v": 1700.0
+    },
+    {
+     "t": "2026-12-28T00:45:00+00:00",
+     "o": 7471.5,
+     "h": 7475.75,
+     "l": 7471.5,
+     "c": 7474.25,
+     "v": 1289.0
+    },
+    {
+     "t": "2026-12-28T01:00:00+00:00",
+     "o": 7474.25,
+     "h": 7482.0,
+     "l": 7473.25,
+     "c": 7473.5,
+     "v": 3657.0
+    },
+    {
+     "t": "2026-12-28T01:15:00+00:00",
+     "o": 7473.25,
+     "h": 7475.75,
+     "l": 7463.25,
+     "c": 7465.25,
+     "v": 3671.0
+    },
+    {
+     "t": "2026-12-28T01:30:00+00:00",
+     "o": 7465.25,
+     "h": 7470.25,
+     "l": 7463.5,
+     "c": 7468.5,
+     "v": 2937.0
+    },
+    {
+     "t": "2026-12-28T01:45:00+00:00",
+     "o": 7468.75,
+     "h": 7471.25,
+     "l": 7463.5,
+     "c": 7469.0,
+     "v": 2729.0
+    },
+    {
+     "t": "2026-12-28T02:00:00+00:00",
+     "o": 7469.0,
+     "h": 7472.25,
+     "l": 7467.5,
+     "c": 7468.75,
+     "v": 1582.0
+    },
+    {
+     "t": "2026-12-28T02:15:00+00:00",
+     "o": 7468.75,
+     "h": 7471.75,
+     "l": 7465.0,
+     "c": 7469.0,
+     "v": 1769.0
+    },
+    {
+     "t": "2026-12-28T02:30:00+00:00",
+     "o": 7469.25,
+     "h": 7477.75,
+     "l": 7468.75,
+     "c": 7474.25,
+     "v": 2400.0
+    },
+    {
+     "t": "2026-12-28T02:45:00+00:00",
+     "o": 7474.5,
+     "h": 7474.75,
+     "l": 7469.0,
+     "c": 7470.0,
+     "v": 1406.0
+    },
+    {
+     "t": "2026-12-28T03:00:00+00:00",
+     "o": 7469.75,
+     "h": 7472.5,
+     "l": 7469.0,
+     "c": 7469.5,
+     "v": 1743.0
+    },
+    {
+     "t": "2026-12-28T03:15:00+00:00",
+     "o": 7469.5,
+     "h": 7471.25,
+     "l": 7468.0,
+     "c": 7469.75,
+     "v": 1131.0
+    },
+    {
+     "t": "2026-12-28T03:30:00+00:00",
+     "o": 7469.75,
+     "h": 7475.0,
+     "l": 7468.5,
+     "c": 7473.25,
+     "v": 1517.0
+    },
+    {
+     "t": "2026-12-28T03:45:00+00:00",
+     "o": 7473.25,
+     "h": 7476.75,
+     "l": 7472.25,
+     "c": 7475.0,
+     "v": 1175.0
+    },
+    {
+     "t": "2026-12-28T04:00:00+00:00",
+     "o": 7475.0,
+     "h": 7475.5,
+     "l": 7471.25,
+     "c": 7471.75,
+     "v": 619.0
+    },
+    {
+     "t": "2026-12-28T04:15:00+00:00",
+     "o": 7471.5,
+     "h": 7471.75,
+     "l": 7467.25,
+     "c": 7470.25,
+     "v": 1336.0
+    },
+    {
+     "t": "2026-12-28T04:30:00+00:00",
+     "o": 7470.25,
+     "h": 7471.0,
+     "l": 7467.25,
+     "c": 7468.0,
+     "v": 1083.0
+    },
+    {
+     "t": "2026-12-28T04:45:00+00:00",
+     "o": 7468.0,
+     "h": 7472.25,
+     "l": 7467.5,
+     "c": 7470.5,
+     "v": 914.0
+    },
+    {
+     "t": "2026-12-28T05:00:00+00:00",
+     "o": 7470.5,
+     "h": 7471.5,
+     "l": 7467.0,
+     "c": 7467.75,
+     "v": 1180.0
+    },
+    {
+     "t": "2026-12-28T05:15:00+00:00",
+     "o": 7468.0,
+     "h": 7468.0,
+     "l": 7465.5,
+     "c": 7465.75,
+     "v": 1081.0
+    },
+    {
+     "t": "2026-12-28T05:30:00+00:00",
+     "o": 7465.75,
+     "h": 7467.0,
+     "l": 7459.0,
+     "c": 7465.75,
+     "v": 2218.0
+    },
+    {
+     "t": "2026-12-28T05:45:00+00:00",
+     "o": 7465.75,
+     "h": 7466.75,
+     "l": 7462.25,
+     "c": 7464.5,
+     "v": 718.0
+    },
+    {
+     "t": "2026-12-28T06:00:00+00:00",
+     "o": 7464.5,
+     "h": 7469.75,
+     "l": 7464.25,
+     "c": 7467.5,
+     "v": 1661.0
+    },
+    {
+     "t": "2026-12-28T06:15:00+00:00",
+     "o": 7467.5,
+     "h": 7469.25,
+     "l": 7466.75,
+     "c": 7468.75,
+     "v": 735.0
+    },
+    {
+     "t": "2026-12-28T06:30:00+00:00",
+     "o": 7468.75,
+     "h": 7469.0,
+     "l": 7466.0,
+     "c": 7467.0,
+     "v": 1164.0
+    },
+    {
+     "t": "2026-12-28T06:45:00+00:00",
+     "o": 7467.25,
+     "h": 7471.0,
+     "l": 7466.75,
+     "c": 7467.25,
+     "v": 2283.0
+    },
+    {
+     "t": "2026-12-28T07:00:00+00:00",
+     "o": 7467.25,
+     "h": 7470.5,
+     "l": 7451.5,
+     "c": 7455.5,
+     "v": 4085.0
+    },
+    {
+     "t": "2026-12-28T07:15:00+00:00",
+     "o": 7455.0,
+     "h": 7458.0,
+     "l": 7449.0,
+     "c": 7451.5,
+     "v": 6323.0
+    },
+    {
+     "t": "2026-12-28T07:30:00+00:00",
+     "o": 7451.5,
+     "h": 7456.5,
+     "l": 7448.75,
+     "c": 7449.0,
+     "v": 2723.0
+    },
+    {
+     "t": "2026-12-28T07:45:00+00:00",
+     "o": 7449.0,
+     "h": 7452.25,
+     "l": 7443.5,
+     "c": 7449.25,
+     "v": 5644.0
+    },
+    {
+     "t": "2026-12-28T08:00:00+00:00",
+     "o": 7450.0,
+     "h": 7455.5,
+     "l": 7449.5,
+     "c": 7452.75,
+     "v": 3675.0
+    },
+    {
+     "t": "2026-12-28T08:15:00+00:00",
+     "o": 7452.75,
+     "h": 7455.5,
+     "l": 7452.0,
+     "c": 7454.25,
+     "v": 1986.0
+    },
+    {
+     "t": "2026-12-28T08:30:00+00:00",
+     "o": 7454.25,
+     "h": 7461.5,
+     "l": 7453.25,
+     "c": 7460.0,
+     "v": 2656.0
+    },
+    {
+     "t": "2026-12-28T08:45:00+00:00",
+     "o": 7459.75,
+     "h": 7463.5,
+     "l": 7457.5,
+     "c": 7458.5,
+     "v": 2219.0
+    },
+    {
+     "t": "2026-12-28T09:00:00+00:00",
+     "o": 7458.5,
+     "h": 7459.5,
+     "l": 7452.5,
+     "c": 7456.0,
+     "v": 3082.0
+    },
+    {
+     "t": "2026-12-28T09:15:00+00:00",
+     "o": 7456.0,
+     "h": 7459.0,
+     "l": 7453.75,
+     "c": 7457.5,
+     "v": 1479.0
+    },
+    {
+     "t": "2026-12-28T09:30:00+00:00",
+     "o": 7457.5,
+     "h": 7457.75,
+     "l": 7452.5,
+     "c": 7453.0,
+     "v": 1664.0
+    },
+    {
+     "t": "2026-12-28T09:45:00+00:00",
+     "o": 7453.0,
+     "h": 7457.0,
+     "l": 7453.0,
+     "c": 7456.5,
+     "v": 1272.0
+    },
+    {
+     "t": "2026-12-28T10:00:00+00:00",
+     "o": 7455.75,
+     "h": 7460.5,
+     "l": 7455.75,
+     "c": 7458.25,
+     "v": 1591.0
+    },
+    {
+     "t": "2026-12-28T10:15:00+00:00",
+     "o": 7458.25,
+     "h": 7460.5,
+     "l": 7456.0,
+     "c": 7457.0,
+     "v": 1485.0
+    },
+    {
+     "t": "2026-12-28T10:30:00+00:00",
+     "o": 7456.75,
+     "h": 7457.25,
+     "l": 7453.0,
+     "c": 7455.25,
+     "v": 1427.0
+    },
+    {
+     "t": "2026-12-28T10:45:00+00:00",
+     "o": 7455.5,
+     "h": 7459.0,
+     "l": 7455.25,
+     "c": 7456.25,
+     "v": 1516.0
+    },
+    {
+     "t": "2026-12-28T11:00:00+00:00",
+     "o": 7456.25,
+     "h": 7461.25,
+     "l": 7455.25,
+     "c": 7455.25,
+     "v": 1779.0
+    },
+    {
+     "t": "2026-12-28T11:15:00+00:00",
+     "o": 7455.25,
+     "h": 7455.75,
+     "l": 7455.0,
+     "c": 7455.25,
+     "v": 0.0
     }
    ]
   },
   {
    "root": "NQ",
-   "trading_day": "2026-12-25",
-   "as_of_utc": "2026-12-25T21:05:01.401205+00:00",
+   "trading_day": "2026-12-28",
+   "as_of_utc": "2026-12-28T11:25:01.757046+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28277.0,
+   "last_price": 28001.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -513,11 +976,11 @@
      "note": "2026-12-24"
     },
     {
-     "tag": "wh",
-     "label": "Week high",
+     "tag": "pwh",
+     "label": "Prior-week high",
      "price": 28389.5,
      "group": "week",
-     "note": "since 2026-12-21"
+     "note": "3 session(s) of data — PARTIAL"
     },
     {
      "tag": "vah",
@@ -534,18 +997,25 @@
      "note": "2026-12-24 RTH, bin 1.0"
     },
     {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 28300.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "val",
      "label": "Prior-day VAL",
      "price": 28292.0,
      "group": "profile",
      "note": "70 % value area"
+    },
+    {
+     "tag": "onh",
+     "label": "Overnight high",
+     "price": 28283.0,
+     "group": "overnight",
+     "note": "since 18:00 ET, 735 bars"
+    },
+    {
+     "tag": "wh",
+     "label": "Week high",
+     "price": 28283.0,
+     "group": "week",
+     "note": "since 2026-12-28"
     },
     {
      "tag": "pdc",
@@ -555,25 +1025,11 @@
      "note": "2026-12-24"
     },
     {
-     "tag": "rn_minor_dn",
-     "label": "Round 50 below",
-     "price": 28250.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "pdo",
      "label": "Prior-day RTH open",
      "price": 28207.5,
      "group": "prior_day",
      "note": "2026-12-24"
-    },
-    {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 28200.0,
-     "group": "round",
-     "note": ""
     },
     {
      "tag": "pdl",
@@ -583,6 +1039,13 @@
      "note": "2026-12-24"
     },
     {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 28100.0,
+     "group": "round",
+     "note": ""
+    },
+    {
      "tag": "pgl",
      "label": "Prior Globex-session low",
      "price": 28057.75,
@@ -590,11 +1053,46 @@
      "note": "full 18:00→17:00 session"
     },
     {
+     "tag": "onvwap",
+     "label": "Overnight VWAP",
+     "price": 28057.32,
+     "group": "overnight",
+     "note": "typical-price VWAP"
+    },
+    {
+     "tag": "rn_minor_up",
+     "label": "Round 50 above",
+     "price": 28050.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 28000.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "onl",
+     "label": "Overnight low",
+     "price": 27861.0,
+     "group": "overnight",
+     "note": ""
+    },
+    {
      "tag": "wl",
      "label": "Week low",
-     "price": 27577.75,
+     "price": 27861.0,
      "group": "week",
      "note": ""
+    },
+    {
+     "tag": "pwl",
+     "label": "Prior-week low",
+     "price": 27577.75,
+     "group": "week",
+     "note": "3 session(s) of data — PARTIAL"
     },
     {
      "tag": "exp_lo",
@@ -605,13 +1103,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-24T17:59:00+00:00",
-    "last_bar_age_min": 1626.0,
+    "last_bar_utc": "2026-12-28T11:15:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 142481.0,
     "prior_day": "2026-12-24",
     "prior_day_rth_range": 204.25,
-    "gap_vs_prior_close": 0.0,
+    "overnight_range": 422.0,
+    "gap_vs_prior_close": -276.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 734.61,
     "atr_days": 14,
@@ -923,6 +1422,406 @@
      "l": 28216.5,
      "c": 28277.0,
      "v": 16174.0
+    },
+    {
+     "t": "2026-12-27T23:00:00+00:00",
+     "o": 28240.75,
+     "h": 28283.0,
+     "l": 28143.25,
+     "c": 28146.75,
+     "v": 3315.0
+    },
+    {
+     "t": "2026-12-27T23:15:00+00:00",
+     "o": 28144.25,
+     "h": 28185.75,
+     "l": 28118.0,
+     "c": 28169.0,
+     "v": 2345.0
+    },
+    {
+     "t": "2026-12-27T23:30:00+00:00",
+     "o": 28168.0,
+     "h": 28170.5,
+     "l": 28053.5,
+     "c": 28136.0,
+     "v": 4316.0
+    },
+    {
+     "t": "2026-12-27T23:45:00+00:00",
+     "o": 28131.5,
+     "h": 28148.5,
+     "l": 28105.75,
+     "c": 28109.5,
+     "v": 1551.0
+    },
+    {
+     "t": "2026-12-28T00:00:00+00:00",
+     "o": 28106.75,
+     "h": 28138.5,
+     "l": 28092.0,
+     "c": 28122.0,
+     "v": 2216.0
+    },
+    {
+     "t": "2026-12-28T00:15:00+00:00",
+     "o": 28122.0,
+     "h": 28129.0,
+     "l": 28107.75,
+     "c": 28119.5,
+     "v": 967.0
+    },
+    {
+     "t": "2026-12-28T00:30:00+00:00",
+     "o": 28120.25,
+     "h": 28143.25,
+     "l": 28108.25,
+     "c": 28118.5,
+     "v": 1486.0
+    },
+    {
+     "t": "2026-12-28T00:45:00+00:00",
+     "o": 28119.25,
+     "h": 28138.25,
+     "l": 28108.5,
+     "c": 28131.5,
+     "v": 1422.0
+    },
+    {
+     "t": "2026-12-28T01:00:00+00:00",
+     "o": 28132.5,
+     "h": 28207.25,
+     "l": 28118.75,
+     "c": 28123.75,
+     "v": 4182.0
+    },
+    {
+     "t": "2026-12-28T01:15:00+00:00",
+     "o": 28123.0,
+     "h": 28138.0,
+     "l": 28023.5,
+     "c": 28040.25,
+     "v": 3402.0
+    },
+    {
+     "t": "2026-12-28T01:30:00+00:00",
+     "o": 28040.0,
+     "h": 28060.0,
+     "l": 28007.0,
+     "c": 28037.75,
+     "v": 3309.0
+    },
+    {
+     "t": "2026-12-28T01:45:00+00:00",
+     "o": 28039.25,
+     "h": 28065.0,
+     "l": 27996.5,
+     "c": 28061.0,
+     "v": 2725.0
+    },
+    {
+     "t": "2026-12-28T02:00:00+00:00",
+     "o": 28063.25,
+     "h": 28087.5,
+     "l": 28045.0,
+     "c": 28071.0,
+     "v": 2042.0
+    },
+    {
+     "t": "2026-12-28T02:15:00+00:00",
+     "o": 28071.5,
+     "h": 28104.25,
+     "l": 28042.5,
+     "c": 28091.75,
+     "v": 1687.0
+    },
+    {
+     "t": "2026-12-28T02:30:00+00:00",
+     "o": 28089.0,
+     "h": 28145.5,
+     "l": 28089.0,
+     "c": 28124.0,
+     "v": 2041.0
+    },
+    {
+     "t": "2026-12-28T02:45:00+00:00",
+     "o": 28125.5,
+     "h": 28134.0,
+     "l": 28066.75,
+     "c": 28072.75,
+     "v": 1589.0
+    },
+    {
+     "t": "2026-12-28T03:00:00+00:00",
+     "o": 28072.5,
+     "h": 28111.75,
+     "l": 28071.75,
+     "c": 28085.75,
+     "v": 1576.0
+    },
+    {
+     "t": "2026-12-28T03:15:00+00:00",
+     "o": 28085.25,
+     "h": 28109.75,
+     "l": 28073.5,
+     "c": 28099.0,
+     "v": 1276.0
+    },
+    {
+     "t": "2026-12-28T03:30:00+00:00",
+     "o": 28097.75,
+     "h": 28129.0,
+     "l": 28083.25,
+     "c": 28117.5,
+     "v": 1175.0
+    },
+    {
+     "t": "2026-12-28T03:45:00+00:00",
+     "o": 28117.5,
+     "h": 28143.5,
+     "l": 28107.25,
+     "c": 28130.5,
+     "v": 1938.0
+    },
+    {
+     "t": "2026-12-28T04:00:00+00:00",
+     "o": 28131.75,
+     "h": 28136.25,
+     "l": 28103.5,
+     "c": 28108.25,
+     "v": 849.0
+    },
+    {
+     "t": "2026-12-28T04:15:00+00:00",
+     "o": 28108.0,
+     "h": 28113.0,
+     "l": 28063.0,
+     "c": 28083.25,
+     "v": 1204.0
+    },
+    {
+     "t": "2026-12-28T04:30:00+00:00",
+     "o": 28084.0,
+     "h": 28092.0,
+     "l": 28053.0,
+     "c": 28065.75,
+     "v": 994.0
+    },
+    {
+     "t": "2026-12-28T04:45:00+00:00",
+     "o": 28067.25,
+     "h": 28100.0,
+     "l": 28059.75,
+     "c": 28087.5,
+     "v": 1056.0
+    },
+    {
+     "t": "2026-12-28T05:00:00+00:00",
+     "o": 28089.25,
+     "h": 28096.25,
+     "l": 28060.0,
+     "c": 28067.25,
+     "v": 1336.0
+    },
+    {
+     "t": "2026-12-28T05:15:00+00:00",
+     "o": 28067.25,
+     "h": 28067.75,
+     "l": 28044.5,
+     "c": 28050.25,
+     "v": 925.0
+    },
+    {
+     "t": "2026-12-28T05:30:00+00:00",
+     "o": 28049.5,
+     "h": 28060.75,
+     "l": 28021.75,
+     "c": 28053.75,
+     "v": 1409.0
+    },
+    {
+     "t": "2026-12-28T05:45:00+00:00",
+     "o": 28053.25,
+     "h": 28062.0,
+     "l": 28032.75,
+     "c": 28045.0,
+     "v": 844.0
+    },
+    {
+     "t": "2026-12-28T06:00:00+00:00",
+     "o": 28049.0,
+     "h": 28082.5,
+     "l": 28046.5,
+     "c": 28074.75,
+     "v": 1016.0
+    },
+    {
+     "t": "2026-12-28T06:15:00+00:00",
+     "o": 28075.75,
+     "h": 28080.75,
+     "l": 28065.25,
+     "c": 28068.5,
+     "v": 565.0
+    },
+    {
+     "t": "2026-12-28T06:30:00+00:00",
+     "o": 28068.0,
+     "h": 28069.25,
+     "l": 28046.0,
+     "c": 28050.75,
+     "v": 644.0
+    },
+    {
+     "t": "2026-12-28T06:45:00+00:00",
+     "o": 28051.5,
+     "h": 28077.25,
+     "l": 28051.5,
+     "c": 28058.0,
+     "v": 666.0
+    },
+    {
+     "t": "2026-12-28T07:00:00+00:00",
+     "o": 28058.5,
+     "h": 28077.0,
+     "l": 27972.0,
+     "c": 27987.5,
+     "v": 2173.0
+    },
+    {
+     "t": "2026-12-28T07:15:00+00:00",
+     "o": 27987.0,
+     "h": 27998.75,
+     "l": 27911.5,
+     "c": 27924.25,
+     "v": 3733.0
+    },
+    {
+     "t": "2026-12-28T07:30:00+00:00",
+     "o": 27925.5,
+     "h": 27966.75,
+     "l": 27911.5,
+     "c": 27911.5,
+     "v": 2076.0
+    },
+    {
+     "t": "2026-12-28T07:45:00+00:00",
+     "o": 27915.25,
+     "h": 27928.0,
+     "l": 27861.0,
+     "c": 27907.5,
+     "v": 2635.0
+    },
+    {
+     "t": "2026-12-28T08:00:00+00:00",
+     "o": 27909.5,
+     "h": 27964.25,
+     "l": 27906.0,
+     "c": 27949.75,
+     "v": 2568.0
+    },
+    {
+     "t": "2026-12-28T08:15:00+00:00",
+     "o": 27949.75,
+     "h": 27972.0,
+     "l": 27945.0,
+     "c": 27960.75,
+     "v": 1147.0
+    },
+    {
+     "t": "2026-12-28T08:30:00+00:00",
+     "o": 27962.75,
+     "h": 28027.25,
+     "l": 27953.5,
+     "c": 28012.75,
+     "v": 1729.0
+    },
+    {
+     "t": "2026-12-28T08:45:00+00:00",
+     "o": 28011.0,
+     "h": 28026.75,
+     "l": 27989.75,
+     "c": 27996.25,
+     "v": 1326.0
+    },
+    {
+     "t": "2026-12-28T09:00:00+00:00",
+     "o": 27998.5,
+     "h": 28004.5,
+     "l": 27952.0,
+     "c": 27974.25,
+     "v": 1870.0
+    },
+    {
+     "t": "2026-12-28T09:15:00+00:00",
+     "o": 27974.5,
+     "h": 28002.5,
+     "l": 27961.0,
+     "c": 27991.0,
+     "v": 902.0
+    },
+    {
+     "t": "2026-12-28T09:30:00+00:00",
+     "o": 27992.75,
+     "h": 27993.25,
+     "l": 27960.0,
+     "c": 27964.5,
+     "v": 715.0
+    },
+    {
+     "t": "2026-12-28T09:45:00+00:00",
+     "o": 27963.25,
+     "h": 27992.75,
+     "l": 27961.5,
+     "c": 27984.5,
+     "v": 664.0
+    },
+    {
+     "t": "2026-12-28T10:00:00+00:00",
+     "o": 27984.25,
+     "h": 28015.0,
+     "l": 27984.25,
+     "c": 28002.0,
+     "v": 859.0
+    },
+    {
+     "t": "2026-12-28T10:15:00+00:00",
+     "o": 28002.0,
+     "h": 28021.5,
+     "l": 27980.0,
+     "c": 27987.0,
+     "v": 885.0
+    },
+    {
+     "t": "2026-12-28T10:30:00+00:00",
+     "o": 27985.0,
+     "h": 27990.25,
+     "l": 27963.75,
+     "c": 27979.75,
+     "v": 804.0
+    },
+    {
+     "t": "2026-12-28T10:45:00+00:00",
+     "o": 27979.75,
+     "h": 28013.0,
+     "l": 27975.5,
+     "c": 27999.0,
+     "v": 835.0
+    },
+    {
+     "t": "2026-12-28T11:00:00+00:00",
+     "o": 27997.5,
+     "h": 28038.75,
+     "l": 27996.5,
+     "c": 28003.25,
+     "v": 952.0
+    },
+    {
+     "t": "2026-12-28T11:15:00+00:00",
+     "o": 28003.0,
+     "h": 28004.5,
+     "l": 27996.5,
+     "c": 28001.0,
+     "v": 0.0
     }
    ]
   }
@@ -930,121 +1829,121 @@
  "news": {
   "headlines": [
    {
-    "id": "17f3037886",
-    "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation - Washington Times",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTVSLV9WYXU4UHRqYTh2c1lwTFpJeFZLWUMtemR1QlN0UVp1RmpGRmJyanFkZHFjT1lHY2tMUnFSeUwxVE56em5BUXYxNUNnUFNkSXRRQ2RycWpnLVh4SnFzeGtSNVhfb2ppbGg2dVcyNFZEd0lDQndQd3FmdWhVMmt2YWxxSE8ycHF5QW9qWnhpRVRnVXMxNHhxcHV4VlBNNFlEVHRZOEgxZzIwcURxaklBa3g3UTlZ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-25T18:21:26+00:00",
-    "score": 7.55,
+    "id": "c1afdf17a9",
+    "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEdRTG5UNGs0ckJqSVRDTDlWZ3kwN2RhZVRUckRJUGh2djlEQUh1N0pJd3dmMEI0aUpKT0ctalVEbThnQzdEdDdaRm9vd0luV2g1a2pWNjlfY2tZTFF3UmNHVExjYXNDTUdlYWxGUElRZmRQMVV4X2hJX3BwTjU3UU1POHpWNi1RVl9ZeE5zRWJOTDdmN0ktbndqbHFpQU5CQmc?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-28T09:26:02+00:00",
+    "score": 9.67,
     "duplicates": 1
    },
    {
-    "id": "39d8ca0db4",
-    "title": "Fed Gets Another Warning As Inflation Reaches A 3-Year High - TalkMarkets - Howl.link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xUVN5SEl3LWstc3k1aWxsbmRNMUMtbTVabW9EeWFDUGV6d1B3MXNoVVB0a1gtam5ZNTkw?oc=5",
+    "id": "92014e10dc",
+    "title": "Trump Confirms Cuba Airstrikes, Declines to Veto Semiconductor Export Control Bill; Nasdaq Futures Plunge 1.4% - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HQjhWRHFjRjJ1YU9JZ0F1Xy1HTWxMYkVzMVRWZ1BtYUZ0eUtrN1phWVBlNWNIOVIzZVpuQWphcVBtT1ZWUVMxcXZ1QVVGVU94Uk1DT3JrckNtaVVzdS1VVFVwNU56aXluNDhoc1RfSHVJNlhsd0E?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-28T08:35:00+00:00",
+    "score": 9.53,
+    "duplicates": 0
+   },
+   {
+    "id": "0c958cffce",
+    "title": "Santa Claus Rally Faces Another Test: Trump’s China Chip Tensions, Cuba, Iran And Fed Minutes In Focus This Week - Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTmZQTkY5SlJFX0Z1d2tYOXdCWkF6N2dXUkhZTVBnckRQTVd5RWV4b2s0NTB6aFFpZzRULTZNZjBzX0R1UFNPbktOVDdvQTczd1JiN2FBSlFfY1FnTFRRTnJrZ0JQNGY4bWRTd1hhdnV4VUROV21ZZXBIT3hoVUxITXc0MzgzX2pyMXdBMHQ1UGJXdHUzV1hwLUR5OTVOUUtVMG9jNmNNOTdMWFpwdGZHZ25wU1VQa1JJY1JYSV9VS3l5VkhwWEtrVDFyVEhWenVVVjhoXzJGVQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-28T03:28:26+00:00",
+    "score": 8.68,
+    "duplicates": 0
+   },
+   {
+    "id": "b8b8309d3e",
+    "title": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd0paWVpBUVZsc3h2ZTYya0JRM2dnaEEyalI3eTc0ajJuM2lDeXBwYkluRFBRc0EwY3c3cDVDTVB3QnplOUlFeHYtemhOM3lrcnBVS3VYSm9KSzZlbWdvMDNFal95QjdXYjAyT2hWZGdvcEtEUU5JbjZFbjQ0c1JickdvNFRHX19XamR3U2wtSHltM3VDZlkyem1QZkpYRzkwcGotUVkxWEN6RmFxcXc0TzBrMkk1N0pFRUJSNzZzdkNnZ3FHMHdQMmswdUwzVlVSblE0Z2UwZUZrY0QtM25EZEl0UmdpUE0?oc=5",
     "source": "gnews_fed",
-    "published_utc": "2026-12-25T12:53:00+00:00",
-    "score": 6.63,
+    "published_utc": "2026-12-28T08:02:19+00:00",
+    "score": 8.44,
+    "duplicates": 0
+   },
+   {
+    "id": "8cd59164c7",
+    "title": "US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally? - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-28T10:29:21+00:00",
+    "score": 8.35,
+    "duplicates": 0
+   },
+   {
+    "id": "abee89be3b",
+    "title": "U.S. stock futures fall as Trump lets China AI chip bill become law - Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFo4T2UwYjF4RDgzTVNiZlNsTzR6Wm1QTUJqNnhHTFJubWFTUFhmYjE1TkpHOXppcGE3VzJvWG5VLTA2ZVNRNVBXdk9URHoteVRQcUIwMnpUMkI1OERGb0dfVzlDR3laSTFvbS04UzNQVnhPUHo4Q0RpOUFHbGppdDlVNnJnaHN1dzFlUG5Cci1jUF9EMVRYcTZ4Ql9WT3BiTjJwYmxwQnhFUGNCT1JTcy1laVJzMkVIcEhnQVF3?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-28T07:27:26+00:00",
+    "score": 7.84,
+    "duplicates": 2
+   },
+   {
+    "id": "c2aeff76a4",
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-28T02:29:02+00:00",
+    "score": 7.51,
+    "duplicates": 3
+   },
+   {
+    "id": "22948110f8",
+    "title": "Fed’s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027 - Pasadena Now",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkw5YTFGNk5kQzY1RGJSYUNFWEdKR0lNWFlDWmdXVHQyQURsYlJwbW1WUDI2alBvRVZ0QVkyZVNrVnBSbjhkSnpDSmJTaXZHYlZtWFZKUk1SX2NJSDNpWVM4aDBLYm5WLWVoNllxSmFhYXVIX2U2eUlpMW1KME03QXRicEJXbjhhYTRHOGpWTFBWVzV0bmtNMkRvb05HMV9ETXNZVEZkRmh6dw?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-28T08:00:00+00:00",
+    "score": 7.43,
     "duplicates": 1
    },
    {
-    "id": "76a87a5d76",
-    "title": "Meta Platforms (NASDAQ: META) Looks Undervalued At 24.9x Earnings While Tesla (NASDAQ: TSLA) Trades At A Staggering 431x, Signaling A Stark Divide Heading Into 2027 - Foreign Policy Journal",
-    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPV1ZDRmZtdGNnT2xTWnE0ZHJOVFJTeXQzUGR5c1RLMlZvMGs1V3FtV0JlcEpiVTRScDNxOS1SUllxLTVBc3RqSzJWUWprOUJ3MUw3WlR0OEdndVp6YlFaRER5a29UTE1NcTRXRXVvazZrak1LR1dRTkVZN01sTk5GNW84YjlCRUFacW5pMEhIemEyTUMzd1VkM25ydGxTcENoeEhZM0c5V1lFazU3UmtBQXJBSW1mVVQ1SU9udVMwalNhVm1hb3o0cjBfbmt1ZTFGZ1c5R2dyT3B5ay1lVXJIcWZ6LWFPZnZsX29LeVJTbElja1JISWp0eEJwc1dxbVI2UnpJZFpCRVdzMGczWlVFaFEyWURjVUQyYW1iT09CNzJpa29IdXJsT2FUczU1Ulk?oc=5",
-    "source": "gnews_megacap",
-    "published_utc": "2026-12-25T18:03:00+00:00",
-    "score": 6.49,
+    "id": "4312a6b324",
+    "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as US Strikes Cuba and Trump Lets China Chip Curbs Become Law - CoinCodex",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-28T10:39:00+00:00",
+    "score": 7.37,
     "duplicates": 0
    },
    {
-    "id": "331f7fbab7",
-    "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
+    "id": "f488c36cd8",
+    "title": "Trump calls Federal Reserve US’ ‘biggest and most dangerous enemy’ - Yeni Safak English",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakE0eTgxNmprMjlVZDFtN2g0X1NKWjRUWFRnbjYtMWxBaWRhdDRXQmpTT3NFM2lRVDhLN1d3VjdGV1A1UUsybzU0eGJ3SWRyUldyWEJ5MXpuNk40VllDdy1rOGIydU5PX1ExbDY1TUFsWWZTS19ralBZNXd6OU51dXdRWGxEVllJaVk4WkNacVVTeWZwOVIzaElHLWxKZTJpQ3pLbHNadw?oc=5",
     "source": "gnews_fed",
-    "published_utc": "2026-12-25T12:01:58+00:00",
-    "score": 6.49,
-    "duplicates": 1
+    "published_utc": "2026-12-28T07:27:33+00:00",
+    "score": 7.34,
+    "duplicates": 6
    },
    {
-    "id": "932bc7bb5e",
-    "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T09:26:02+00:00",
-    "score": 6.06,
-    "duplicates": 1
-   },
-   {
-    "id": "7f4f91b009",
-    "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question - The Dark Side Of The Boom",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T06:01:43+00:00",
-    "score": 5.5,
+    "id": "4119d3d6a2",
+    "title": "US stock futures fall as China chip curbs and Cuba strikes unsettle investors - Free Press Kashmir",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNejFGVHA1bHA0LV9kZGxYZGc4cE9JRkh2dF9zZmdrZFZya2RIUV9ndHFnNzNSRjlZSWxZUzJVVkY3cVc1MXE5eUZDeVhabFFvY3lqYWlDb3c2bEYtTzU2S1J3RDlBSkhDVUllWUtuWlctS2xUVXh1aGFkY3F2UnRSQTBOc3FaYXN5RHRmTjhtTzJkeGJMaDMzeW95SjJEcGNyQzBDZ01KTHR5VW1Qd3lkZVRNYVM0clpweXpB0gHAAUFVX3lxTE91eldJazJJcXlSaEM3ZnBQRDhSOVpsN2R2b2JfMmFVYlg2YjhtNllHVjAxRDJORkg4bVZ0c2RRM3RLWjBQRVFhYm9HcS1LMjRMTUk2QWxwZ2l5N0EwNWgteVMwOFNsUGU1UEV1WEFVM3p4OU84RmkwSHQyT3VjY3VjMEU0cG95eGI4anhqNDVTOFdxN1psRFdZblRFdGkzYXc5NTdoVnZwQ3lBcWRGalJOXzZaUGo5STZJSVZrb2dSNA?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-28T10:05:04+00:00",
+    "score": 7.28,
     "duplicates": 0
    },
    {
-    "id": "16236c0f95",
-    "title": "Coinbase Expects Federal Reserve Interest Rates and Quantum Computing Security to Impact Bitcoin Price in 2027 - Crowdfund Insider",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMHF2Z2lPaVE3X29lVWc2SVAyMWl5aERCMHhINmlpa0VxdWxsTUpPdW9ZcThXQnlXakZpT2hpb3JSdGtRUkU2ZmhSckFTcUowNDJDeGlLd3V2a05COGVYUWVfdDctbFI2U3NOQ3ZsWjhXOUxKQmR1WkZteWpNMEM1dXFrdlZQaENNRFh2LW96Y01zYXI3R3FMSC1Ccy1RaHp5UnVfOVlxXzRmMzJmQ29GRFcyY0c0T2ozQ2wzNUh2T09NcDJpWEhlN0x3UzQ0WGVCMmhmcUpyd1FUcXJTdXBvNG1HNXNsSXhNT05TRXBRTFE?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-25T20:42:45+00:00",
-    "score": 4.94,
-    "duplicates": 0
-   },
-   {
-    "id": "982c4f939b",
-    "title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? - Coinpaper",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWl9CaWRuVDl6S3VnSm1fbnJONXBscGh0akJkOGl3czB4MnBJTXR1LTNiSjhPQlVyXzZ5dzhXYWV0Ql84U2FTV2VYa3pSR3QwUVU3cGZOcUZCY2s0OUhRalE4S0ZDZXRSZG9lTjNNQkJuTTBnUTA0MEg2ZWVWbWxuZi1WQkFod01kSXJleVpTLWJFcVhFY3c?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-25T20:33:42+00:00",
-    "score": 4.91,
-    "duplicates": 0
-   },
-   {
-    "id": "a27a533dbd",
-    "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDZGWjJPYmdIMmxhOHBITGpCa0VobzVmWXU2T19zSzVlNGF1RGs0dVRmbkhJMGZIdGlXdmpLalZmTTdtenRDdWxiTnlZWVFTVlR3Q0N6MUpFWG9ZX3ZsdjBMdHBLNmRuSWdqTmJEOGREbVU4Uk41RjFqMXN4OWw3RzlUT3Y3OW16MlBsaVY5SHRwYTVITXdOMWI2eFpVVnc?oc=5",
-    "source": "gnews_megacap",
-    "published_utc": "2026-12-25T20:28:02+00:00",
-    "score": 4.9,
-    "duplicates": 0
-   },
-   {
-    "id": "d9503d3c71",
-    "title": "Trump imposes 100% tariff on anthracite coal imports, hitting Peru and China hardest - CEO Economy",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3luMzhCalY3WjhSQmtGYTF2ZUt1SnVKbW1rVDMxdS1OQ2ZORnJCUERkLTJNV09nT2ozb3h0dnJnQnN6dTlQM2c3cl9taVhDbGViX3BFR256OGtQR0lFRGJQTHd3eExfczFub0hjb18tZmgyUWp0VnZ3QVZsbmFIV1lLT01WNDh3bkxEUk9SdmFKcEVMa2tOUGlIenN0XzlSRHpr?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T13:24:57+00:00",
-    "score": 4.72,
-    "duplicates": 0
-   },
-   {
-    "id": "83ba8c0398",
-    "title": "US China Trade Truce Extended; Beijing Tariff Waivers Face December 31 Cutoff - Tech Times",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORUNKeURUT0NaWGdZRzlFNGU5U2dwSTlGa1dnWHl4RnZDdmJYNUVUd2FGaEE1S2NLZERVdnN6VTY1UlJnRS1rMDd1RnQ4QnBzWjIta20xTkY1dFIwbEJwLTh2Uy1KeGNod0J4eHBYTzkwcTJDaHB1MTJMR3Fwa2VSWXNNMVQwSktwemVUU2RlaG5meGRiaDhWX3NGSWIzXzZHckx6bDVpa1ZmUy1LbXZnYkpWRkJmS3ZKeC1rYzViWkU2Wm9zVW1GUm9mcw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T10:45:52+00:00",
-    "score": 4.28,
-    "duplicates": 0
-   },
-   {
-    "id": "383a10746b",
-    "title": "Iran’s Proposed 60 Percent Salary Hike Threatened by Soaring Inflation as Labor Unrest Spreads - Algemeiner.com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTUdFZWxiYWZWVUxZU0lsbDRGR3RHOXUwbm9sUmVxMmxFT3l6bnBzQnpLRHZtMUdjVUoyX3c5eU9JMGpDSm1KUmRTcGR2RXdyZ3M1YzdBeFVVeEVRM0xKRTRGQnNvSFNZMi00YldlVVFhWUk5MHFSLVdqMnhZUm1YbHR4OHRDcm1vaERrcnZHdHBjNnlTN3ljNDRqNkoxUjN2YWJaT0t5ckxYT19VdE1Vb1FqWTBzOUtmZ3A3WXAzR1BfVXRl?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-25T10:35:00+00:00",
-    "score": 4.25,
+    "id": "bab99ee084",
+    "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZzFMSWpURXUyMnlHUG1tOHhSQnhpWG9LRU1feHVqMVpLcURkTjZ3UmpSWng3ZURFOGVrWEd5N1RUaXRRTVlYZmhfcXoxa1d3bkJDTDBDbk1TSEhTMGx5bWFzYkcwR3F4M2xsRnZmYzNqZmJVTlN1bm5kcm04LUZleXRMWWlsQUlJMHV2UzNnbktYR285ZFVER0M3UTFNaXNCVXZUMkNMV096ZmpPaWw3R1pTN1locFZPb0JSQjBVcDg2azJlRnBmSEVUalJqZGhQMWxVeG5TOFR4ZkxRWVpueDBQN3JMTXZVd2h3akZRMHVfSkJ2UE4wcXJvLXN5OGotUkRrS0c1UDJfVWRMcGxUdFpRa1RROVN3UWJ6REpxYWF4dXliWERVc3ZESXZDNk9Ibndfc016X284VlZJeGMw?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-28T03:26:00+00:00",
+    "score": 7.17,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation - Washington Times [17f3037886]",
-    "Fed Gets Another Warning As Inflation Reaches A 3-Year High - TalkMarkets - Howl.link [39d8ca0db4]",
-    "Meta Platforms (NASDAQ: META) Looks Undervalued At 24.9x Earnings While Tesla (NASDAQ: TSLA) Trades At A Staggering 431x, Signaling A Stark Divide Heading Into 2027 - Foreign Policy Journal [76a87a5d76]",
-    "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom [331f7fbab7]",
-    "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance [932bc7bb5e]"
+    "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. - Yahoo Finance [c1afdf17a9]",
+    "Trump Confirms Cuba Airstrikes, Declines to Veto Semiconductor Export Control Bill; Nasdaq Futures Plunge 1.4% - BigGo Finance [92014e10dc]",
+    "Santa Claus Rally Faces Another Test: Trump’s China Chip Tensions, Cuba, Iran And Fed Minutes In Focus This Week - Stocktwits [0c958cffce]",
+    "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO - TradingView [b8b8309d3e]",
+    "US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally? - Livemint [8cd59164c7]"
    ],
    "backend": "none",
    "model": null,
@@ -1060,7 +1959,16 @@
  "earnings": {
   "reported": [],
   "today": [],
-  "tomorrow_pre": [],
+  "tomorrow_pre": [
+   {
+    "symbol": "BHP",
+    "name": "BHP Group Limited",
+    "timing": "unknown",
+    "date": "2026-12-29",
+    "reported_at": null,
+    "reported": false
+   }
+  ],
   "warnings": []
  }
 }
