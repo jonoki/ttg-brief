@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-29T17:00:05.676708+00:00",
-  "generated_at_local": "Tue 29 Dec 2026 13:00 AST",
+  "generated_at_utc": "2026-12-29T21:05:01.015486+00:00",
+  "generated_at_local": "Tue 29 Dec 2026 17:05 AST",
   "trading_day": "2026-12-29",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "intraday",
+  "run": "post-close",
   "variant": "public"
  },
  "calendar": {
@@ -68,12 +68,12 @@
    }
   ],
   "next_event": {
-   "name": "7-Year note auction",
-   "impact": "medium",
-   "time_utc": "2026-12-29T18:00:00+00:00",
-   "local": "14:00 AST",
-   "et": "13:00 ET",
-   "in": "59 min",
+   "name": "FOMC Meeting Minutes",
+   "impact": "high",
+   "time_utc": "2026-12-30T19:00:00+00:00",
+   "local": "15:00 AST",
+   "et": "14:00 ET",
+   "in": "21h 54m",
    "consensus": null,
    "prior": null
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-29",
-   "as_of_utc": "2026-12-29T17:00:05.676708+00:00",
+   "as_of_utc": "2026-12-29T21:05:01.015486+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7460.0,
+   "last_price": 7452.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -150,7 +150,7 @@
      "label": "Today's RTH high",
      "price": 7479.5,
      "group": "today",
-     "note": "so far"
+     "note": "session complete"
     },
     {
      "tag": "vah",
@@ -202,11 +202,11 @@
      "note": "2026-12-28"
     },
     {
-     "tag": "tdl",
-     "label": "Today's RTH low",
-     "price": 7455.0,
+     "tag": "tdc",
+     "label": "Today's RTH close (16:00 bar)",
+     "price": 7452.5,
      "group": "today",
-     "note": ""
+     "note": "becomes next session's prior-day close"
     },
     {
      "tag": "rn_major_dn",
@@ -230,18 +230,25 @@
      "note": "2026-12-28"
     },
     {
-     "tag": "wl",
-     "label": "Week low",
-     "price": 7441.0,
+     "tag": "pwl",
+     "label": "Prior-week low",
+     "price": 7440.0,
      "group": "week",
+     "note": "2 session(s) of data — PARTIAL"
+    },
+    {
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 7438.0,
+     "group": "today",
      "note": ""
     },
     {
-     "tag": "pwl",
-     "label": "Prior-week low",
-     "price": 7397.0,
+     "tag": "wl",
+     "label": "Week low",
+     "price": 7438.0,
      "group": "week",
-     "note": "2 session(s) of data — PARTIAL"
+     "note": ""
     },
     {
      "tag": "exp_lo",
@@ -252,8 +259,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-29T16:50:00+00:00",
-    "last_bar_age_min": 10.1,
+    "last_bar_utc": "2026-12-29T20:55:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 704175.0,
     "prior_day": "2026-12-28",
@@ -1576,19 +1583,147 @@
      "t": "2026-12-29T16:45:00+00:00",
      "o": 7459.5,
      "h": 7462.5,
-     "l": 7459.25,
-     "c": 7460.0,
-     "v": 6917.0
+     "l": 7457.25,
+     "c": 7457.75,
+     "v": 16583.0
+    },
+    {
+     "t": "2026-12-29T17:00:00+00:00",
+     "o": 7458.0,
+     "h": 7458.0,
+     "l": 7449.5,
+     "c": 7453.0,
+     "v": 28235.0
+    },
+    {
+     "t": "2026-12-29T17:15:00+00:00",
+     "o": 7453.25,
+     "h": 7456.5,
+     "l": 7449.5,
+     "c": 7449.75,
+     "v": 16311.0
+    },
+    {
+     "t": "2026-12-29T17:30:00+00:00",
+     "o": 7450.0,
+     "h": 7452.0,
+     "l": 7448.75,
+     "c": 7450.75,
+     "v": 13233.0
+    },
+    {
+     "t": "2026-12-29T17:45:00+00:00",
+     "o": 7450.75,
+     "h": 7454.75,
+     "l": 7449.25,
+     "c": 7452.25,
+     "v": 13545.0
+    },
+    {
+     "t": "2026-12-29T18:00:00+00:00",
+     "o": 7452.0,
+     "h": 7454.75,
+     "l": 7447.5,
+     "c": 7450.0,
+     "v": 18222.0
+    },
+    {
+     "t": "2026-12-29T18:15:00+00:00",
+     "o": 7450.25,
+     "h": 7451.0,
+     "l": 7446.25,
+     "c": 7447.0,
+     "v": 15383.0
+    },
+    {
+     "t": "2026-12-29T18:30:00+00:00",
+     "o": 7447.0,
+     "h": 7447.5,
+     "l": 7438.0,
+     "c": 7439.0,
+     "v": 32445.0
+    },
+    {
+     "t": "2026-12-29T18:45:00+00:00",
+     "o": 7439.25,
+     "h": 7446.5,
+     "l": 7438.75,
+     "c": 7444.75,
+     "v": 18048.0
+    },
+    {
+     "t": "2026-12-29T19:00:00+00:00",
+     "o": 7445.0,
+     "h": 7450.25,
+     "l": 7443.5,
+     "c": 7444.75,
+     "v": 22785.0
+    },
+    {
+     "t": "2026-12-29T19:15:00+00:00",
+     "o": 7444.5,
+     "h": 7447.75,
+     "l": 7441.25,
+     "c": 7441.75,
+     "v": 15222.0
+    },
+    {
+     "t": "2026-12-29T19:30:00+00:00",
+     "o": 7442.0,
+     "h": 7450.5,
+     "l": 7441.5,
+     "c": 7450.25,
+     "v": 17046.0
+    },
+    {
+     "t": "2026-12-29T19:45:00+00:00",
+     "o": 7450.25,
+     "h": 7452.25,
+     "l": 7449.25,
+     "c": 7449.25,
+     "v": 17107.0
+    },
+    {
+     "t": "2026-12-29T20:00:00+00:00",
+     "o": 7449.5,
+     "h": 7454.25,
+     "l": 7447.75,
+     "c": 7452.25,
+     "v": 17976.0
+    },
+    {
+     "t": "2026-12-29T20:15:00+00:00",
+     "o": 7452.25,
+     "h": 7456.25,
+     "l": 7452.25,
+     "c": 7455.25,
+     "v": 18878.0
+    },
+    {
+     "t": "2026-12-29T20:30:00+00:00",
+     "o": 7455.25,
+     "h": 7459.0,
+     "l": 7453.25,
+     "c": 7454.25,
+     "v": 24722.0
+    },
+    {
+     "t": "2026-12-29T20:45:00+00:00",
+     "o": 7454.25,
+     "h": 7457.75,
+     "l": 7451.5,
+     "c": 7452.5,
+     "v": 24593.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-29",
-   "as_of_utc": "2026-12-29T17:00:05.676708+00:00",
+   "as_of_utc": "2026-12-29T21:05:01.015486+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28141.5,
+   "last_price": 27999.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1637,14 +1772,7 @@
      "label": "Today's RTH high",
      "price": 28212.0,
      "group": "today",
-     "note": "so far"
-    },
-    {
-     "tag": "rn_major_up",
-     "label": "Round 100 above",
-     "price": 28200.0,
-     "group": "round",
-     "note": ""
+     "note": "session complete"
     },
     {
      "tag": "pdc",
@@ -1661,13 +1789,6 @@
      "note": "typical-price VWAP"
     },
     {
-     "tag": "rn_minor_up",
-     "label": "Round 50 above",
-     "price": 28150.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "vah",
      "label": "Prior-day VAH",
      "price": 28148.0,
@@ -1675,25 +1796,11 @@
      "note": "70 % value area"
     },
     {
-     "tag": "rn_major_dn",
-     "label": "Round 100 below",
-     "price": 28100.0,
-     "group": "round",
-     "note": ""
-    },
-    {
      "tag": "rtho",
      "label": "Today's RTH open",
      "price": 28092.0,
      "group": "today",
      "note": "09:30 bar open"
-    },
-    {
-     "tag": "tdl",
-     "label": "Today's RTH low",
-     "price": 28087.75,
-     "group": "today",
-     "note": ""
     },
     {
      "tag": "pdo",
@@ -1710,11 +1817,32 @@
      "note": ""
     },
     {
+     "tag": "pwl",
+     "label": "Prior-week low",
+     "price": 28057.75,
+     "group": "week",
+     "note": "2 session(s) of data — PARTIAL"
+    },
+    {
      "tag": "poc",
      "label": "Prior-day POC",
      "price": 28015.5,
      "group": "profile",
      "note": "2026-12-28 RTH, bin 1.0"
+    },
+    {
+     "tag": "rn_major_up",
+     "label": "Round 100 above",
+     "price": 28000.0,
+     "group": "round",
+     "note": ""
+    },
+    {
+     "tag": "tdc",
+     "label": "Today's RTH close (16:00 bar)",
+     "price": 27999.25,
+     "group": "today",
+     "note": "becomes next session's prior-day close"
     },
     {
      "tag": "val",
@@ -1724,11 +1852,18 @@
      "note": "70 % value area"
     },
     {
-     "tag": "pwl",
-     "label": "Prior-week low",
-     "price": 27923.75,
-     "group": "week",
-     "note": "2 session(s) of data — PARTIAL"
+     "tag": "tdl",
+     "label": "Today's RTH low",
+     "price": 27962.75,
+     "group": "today",
+     "note": ""
+    },
+    {
+     "tag": "rn_minor_dn",
+     "label": "Round 50 below",
+     "price": 27950.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pdl",
@@ -1736,6 +1871,13 @@
      "price": 27918.25,
      "group": "prior_day",
      "note": "2026-12-28"
+    },
+    {
+     "tag": "rn_major_dn",
+     "label": "Round 100 below",
+     "price": 27900.0,
+     "group": "round",
+     "note": ""
     },
     {
      "tag": "pgl",
@@ -1760,8 +1902,8 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-29T16:50:00+00:00",
-    "last_bar_age_min": 10.1,
+    "last_bar_utc": "2026-12-29T20:55:00+00:00",
+    "last_bar_age_min": 10.0,
     "market_state": "open",
     "profile_volume": 249308.0,
     "prior_day": "2026-12-28",
@@ -3084,9 +3226,137 @@
      "t": "2026-12-29T16:45:00+00:00",
      "o": 28145.0,
      "h": 28157.25,
-     "l": 28138.75,
-     "c": 28141.5,
-     "v": 2735.0
+     "l": 28121.5,
+     "c": 28128.25,
+     "v": 7284.0
+    },
+    {
+     "t": "2026-12-29T17:00:00+00:00",
+     "o": 28128.5,
+     "h": 28128.5,
+     "l": 28063.5,
+     "c": 28088.25,
+     "v": 15282.0
+    },
+    {
+     "t": "2026-12-29T17:15:00+00:00",
+     "o": 28089.0,
+     "h": 28114.0,
+     "l": 28067.5,
+     "c": 28070.0,
+     "v": 8593.0
+    },
+    {
+     "t": "2026-12-29T17:30:00+00:00",
+     "o": 28070.25,
+     "h": 28081.0,
+     "l": 28065.25,
+     "c": 28077.25,
+     "v": 6299.0
+    },
+    {
+     "t": "2026-12-29T17:45:00+00:00",
+     "o": 28077.0,
+     "h": 28099.75,
+     "l": 28071.25,
+     "c": 28079.0,
+     "v": 5802.0
+    },
+    {
+     "t": "2026-12-29T18:00:00+00:00",
+     "o": 28078.5,
+     "h": 28086.0,
+     "l": 28047.75,
+     "c": 28058.25,
+     "v": 9292.0
+    },
+    {
+     "t": "2026-12-29T18:15:00+00:00",
+     "o": 28058.0,
+     "h": 28064.75,
+     "l": 28035.0,
+     "c": 28038.5,
+     "v": 6509.0
+    },
+    {
+     "t": "2026-12-29T18:30:00+00:00",
+     "o": 28039.0,
+     "h": 28041.0,
+     "l": 27989.25,
+     "c": 28001.0,
+     "v": 11401.0
+    },
+    {
+     "t": "2026-12-29T18:45:00+00:00",
+     "o": 28001.25,
+     "h": 28032.5,
+     "l": 28000.25,
+     "c": 28026.5,
+     "v": 6219.0
+    },
+    {
+     "t": "2026-12-29T19:00:00+00:00",
+     "o": 28027.25,
+     "h": 28042.75,
+     "l": 27986.5,
+     "c": 27992.75,
+     "v": 8474.0
+    },
+    {
+     "t": "2026-12-29T19:15:00+00:00",
+     "o": 27993.0,
+     "h": 28011.5,
+     "l": 27962.75,
+     "c": 27968.25,
+     "v": 7057.0
+    },
+    {
+     "t": "2026-12-29T19:30:00+00:00",
+     "o": 27967.75,
+     "h": 28005.75,
+     "l": 27964.5,
+     "c": 28002.0,
+     "v": 7061.0
+    },
+    {
+     "t": "2026-12-29T19:45:00+00:00",
+     "o": 28002.25,
+     "h": 28010.25,
+     "l": 27981.75,
+     "c": 27984.25,
+     "v": 6479.0
+    },
+    {
+     "t": "2026-12-29T20:00:00+00:00",
+     "o": 27984.0,
+     "h": 28013.5,
+     "l": 27977.0,
+     "c": 27996.25,
+     "v": 6699.0
+    },
+    {
+     "t": "2026-12-29T20:15:00+00:00",
+     "o": 27998.75,
+     "h": 28027.0,
+     "l": 27996.5,
+     "c": 28016.75,
+     "v": 6925.0
+    },
+    {
+     "t": "2026-12-29T20:30:00+00:00",
+     "o": 28016.5,
+     "h": 28037.25,
+     "l": 28011.5,
+     "c": 28015.0,
+     "v": 7989.0
+    },
+    {
+     "t": "2026-12-29T20:45:00+00:00",
+     "o": 28015.0,
+     "h": 28026.5,
+     "l": 27987.5,
+     "c": 27999.25,
+     "v": 9214.0
     }
    ]
   }
@@ -3094,22 +3364,31 @@
  "news": {
   "headlines": [
    {
+    "id": "e845fd59a6",
+    "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-29T19:29:14+00:00",
+    "score": 7.73,
+    "duplicates": 1
+   },
+   {
     "id": "14aec70377",
     "title": "Federal Reserve 2027 Outlook: Sticky Inflation Keeps US Interest Rates in Focus - kalkine.ca",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTVI4MGNncUZkSG01MVdKN0FxNjUwSWNmUEVHMGxSb21YREhzWDNQME5TUWhaQXhSVEhDWDltQ1FLSktiMG9URWotM1pxVWZQUnRKdUowZjFXR2pRTld6Ty1HQUkwSVV0ajhfbUdqZjNiZDB5YklEb21veWY2Z3pRX1M3RkVPeTB2dGNhcFdPRDM5bHJ3NzVtNUtYY2VMbHdpU0JyYmVXdk9XN09URzJPZjJReDhpa1U?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-29T14:44:00+00:00",
-    "score": 8.12,
+    "score": 7.44,
     "duplicates": 0
    },
    {
-    "id": "2b82a6c636",
-    "title": "Wall Street muted as AI trade jitters, rising yields sap risk appetite - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-29T15:40:44+00:00",
-    "score": 7.78,
-    "duplicates": 0
+    "id": "81cc624591",
+    "title": "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTF81UE5wbGNLSkhYZDl0Z0xERlpCdkZBcTdBV042NFB3TFFITkFQVEVpc09KU25HdTVGWDY1N0xLUWtuNXVpZDF3bWtwRFI4SVlFQjFwLXR0S09jLXpweFZZeC1YWFozVWlRblpPTWhJQ3BQQzFTTmtGT1lfVERqRGdDLTRlNE9IZHJ6QWg5SmVicGktUG9hS3I2ei1vU1hyTWNiZlZTc1VqQVU?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-29T18:29:00+00:00",
+    "score": 7.07,
+    "duplicates": 1
    },
    {
     "id": "66890bb61a",
@@ -3117,7 +3396,7 @@
     "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-29T12:03:33+00:00",
-    "score": 7.68,
+    "score": 7.0,
     "duplicates": 0
    },
    {
@@ -3126,17 +3405,17 @@
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjhlNFo3VkFDZFR1Y2RPazB3VXJYSllsbF9BSHpDbGFHZVI0YWhUS2RzM285V19GWXNWQkZZdXBXWE9NVGUyanozdmlGVTY0S1IxNzZMWGNCajY4NnppT0Y5eEhvMEQzVW9LRlVBZXVTLVEyZ19NT3VQZlB2VThNZUNteHI?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-29T11:31:00+00:00",
-    "score": 7.59,
+    "score": 6.91,
     "duplicates": 1
    },
    {
-    "id": "adbb30a00a",
-    "title": "Dow Opens Flat as Treasury Yields Rise - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-29T15:15:41+00:00",
-    "score": 7.21,
-    "duplicates": 1
+    "id": "444019f065",
+    "title": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR2l2RVByNHFaV2VPdWxHTE41a0JKcktPaVlYRmZ5R0VnVndqaGJfcWxVdlNfY3BPcHFLV3ZHdE9UUE9Dd2FGRDZOMFJVZWE4MUNFNVRBVHJRenpJQWNMRE9SeWtOU1Jka3BhQWJZWEEyd2NwanJkTXFjU1dNN3kxa2FNdV9NRHJKVV9OalhuVkl3MUcwZklKekE1NjE3N2lzc0ZaZFBmc2hjbmxILW9INS1jTHV6dw?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-29T17:18:22+00:00",
+    "score": 6.87,
+    "duplicates": 0
    },
    {
     "id": "6bf7e8e443",
@@ -3144,7 +3423,7 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObmJNNWJzS3lrdmtPbWVxeF9JTmVsb3dld0wxS1hNZWdOTEdZT2c3OHlNZGN2bXFwTEdNcmNiNDEzcXNwak1rNUY0M184LVhKbzNpMmVjaFpFQkdfMkZxVTlneUJFc2lFTUh1bmRXVktlUVR2YjU1Q1ZxUHhKOEM2TEhDenZVVjczSHcwMTNlMG9KbGctek5xQllCM2s?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-29T14:33:43+00:00",
-    "score": 7.09,
+    "score": 6.41,
     "duplicates": 0
    },
    {
@@ -3153,16 +3432,25 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMlJXVXVPS2Y0TmtpM2p2MTVvWFFqLWNGODFVT0l3MDFHRG0wT1EzOEs5SklQZ0JXWU5SZGUtLVV6bnViMlExQWpEdExvR0lkTVNlQkhSUE1kbFBGaTloUW5wSzVmbFZVOFF1OHVrZnhvNDJZWDNZSE11VmVWSFVkM0FSY2NUX3ZfNHgwb09NMUNPZFdRYmZZYnNZaEhJVXVWU280TGpzQ2lMUQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-29T11:34:03+00:00",
-    "score": 7.09,
+    "score": 6.41,
     "duplicates": 0
    },
    {
-    "id": "756747921f",
-    "title": "Treasury yields rise ahead of 7-year note auction, Fed minutes - Quartz",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EQjlrdDFrRlZnVFBiUDlNaGxha1BiQmY1ZENxR0o5a01KaDd1bUJyTlRtbTNQTks0cXNESGNncVN2SWh0bENyajNMRk44OXpLdjBMWVYzMzBkRldReTJqVTZ1Vll0ZXM0eTQtcUk5V0xrSnIyMjVaSg?oc=5",
+    "id": "dd8bb003e8",
+    "title": "Treasury Yields Tick Higher Ahead of $44 Billion 7-year Auction and Fed Minutes - Briefs Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRVE2Vzdjby1OVV9BSThtREEtOVZOb1pFN2ZtZTVYUW1jV3M4VS1MQ2ZOU1NvbU5WZHlHMUNYVlBrZzdPcFZqeHEtTnFxWTRQSHdkYkJ2YzkwOXN1YlBYVHdhUFlKU1BTd1QwMzFEWjNXcFZraWRiTWlDak8teWRMNlJRLXkyb3cwT1JwR3hOcEliZw?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-29T13:46:46+00:00",
-    "score": 6.96,
+    "published_utc": "2026-12-29T16:30:00+00:00",
+    "score": 6.24,
+    "duplicates": 0
+   },
+   {
+    "id": "b49ebbb6c0",
+    "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree - Forex Factory",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2E1bTNtQkJOWlFaaElVLWpybnRFdEF0eTc3SmlLbkpKMUtiSkgtbEFmOUhNeDFGWUg1UUxOTVotb1FWcE56RlNXSjNxV3FpS2FRMXBzVVFmbkJWc1dkZWVSeC1CeFRXVThod196dURGVXFCVG5Gby04QjFUYzJsX2VPWlppeU5GT0Q0cjlKaVRTd9IBlwFBVV95cUxQcXdnR2xtRkhFV1J0bmpwbEtENFBSR1JYNUdQemJuYVB1X3pyc0JtV1BvMmx6UTdubjYxMFc5T1FBMWQ4ZFFJUUpOUzJKRm9yOGhmSWdXOTd2VDlLU1ZTSktYYXNrd0pJZThOUk1uV1hvOHRmNWFubVZNWndNN1U5VEZtZDlwRWVKMFAwb0Njci1jR1h4U19F?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-29T16:31:00+00:00",
+    "score": 6.24,
     "duplicates": 1
    },
    {
@@ -3171,44 +3459,26 @@
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQk9jUDNOcExYNHBVR2hvd3N5Y3kxOEhsdm0yMFFfOGNpNDJiTjVFbzItR2lhcUZ0cHpCTWhiSndyX3pmYnRULVFkSF9JRVFIWVVxUUJLcnFUQlNnR01yZUcxUjkzWG5rXzdJSlNYV0RZTUxnMHRLMHBqUmtBMG1rV05JYlcwTXJoVG55YUZEbkphaGlxTlZ5OTJObFVMSWhu?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-29T15:53:15+00:00",
-    "score": 6.81,
+    "score": 6.13,
     "duplicates": 0
    },
    {
-    "id": "9d9839fbe7",
-    "title": "Wall Street churns, US bonds fall as Fed minutes awaited - AFR",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
+    "id": "8f37bebffb",
+    "title": "Gold price steady as traders eye Fed minutes; firm dollar, yields cap gains - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbTEwU0h5T0tEc2RvM0R6SGdRcE1JYTF6LW8yTm5iejM5ZFNpUWJISmtHZlI0VGZjWDVIR2JlWE91cVBWcy1PTFdVRmJNRUFMSDNIdmhINkRQTFpsVzVUWFdKbklwOHFpdEQwUHc0X2J2T191MURJOFJEbkVJeU9janRVT296amFhSFZ6YUpRUWNQeWg1SFk0Tmh5dGF0VmVwUnBF?oc=5",
     "source": "gnews_fed",
-    "published_utc": "2026-12-29T15:13:00+00:00",
-    "score": 6.7,
-    "duplicates": 0
-   },
-   {
-    "id": "a3865ad42a",
-    "title": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-29T12:02:37+00:00",
-    "score": 6.67,
-    "duplicates": 0
-   },
-   {
-    "id": "58223ce4d7",
-    "title": "Microsoft Stock Slips to $463 as AI Spending Worries Linger: Why Wall Street Still Loves MSFT for 2027 - International Business Times Australia",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGZmSV9RYmx3aGxGM1BkRTdkS1dOLS1VOGgzbmxDSmF5dTVpVExUVkRRTDUxY3NGU3FhVVRJVGwzLVFGdk12TTdfMWUwU253Qkw4TVd5M2gtRTBEM01OUEZfYTNDM2NxdDczanVBaG5JN2hIY3Vub3NnbC1qcE0yUjRR?oc=5",
-    "source": "gnews_megacap",
-    "published_utc": "2026-12-29T14:50:29+00:00",
-    "score": 6.64,
+    "published_utc": "2026-12-29T15:34:49+00:00",
+    "score": 6.08,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
+    "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News [e845fd59a6]",
     "Federal Reserve 2027 Outlook: Sticky Inflation Keeps US Interest Rates in Focus - kalkine.ca [14aec70377]",
-    "Wall Street muted as AI trade jitters, rising yields sap risk appetite - Reuters [2b82a6c636]",
+    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds [81cc624591]",
     "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets [66890bb61a]",
-    "US stock futures slip as AI trade and Cuba jitters persist; yields jump - Merced Sun-Star [9515d0d134]",
-    "Dow Opens Flat as Treasury Yields Rise - WSJ [adbb30a00a]"
+    "US stock futures slip as AI trade and Cuba jitters persist; yields jump - Merced Sun-Star [9515d0d134]"
    ],
    "backend": "none",
    "model": null,
