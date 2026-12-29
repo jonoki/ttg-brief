@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-29T11:55:30.432811+00:00",
-  "generated_at_local": "Tue 29 Dec 2026 07:55 AST",
+  "generated_at_utc": "2026-12-29T12:10:43.697313+00:00",
+  "generated_at_local": "Tue 29 Dec 2026 08:10 AST",
   "trading_day": "2026-12-29",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -73,7 +73,7 @@
    "time_utc": "2026-12-29T18:00:00+00:00",
    "local": "14:00 AST",
    "et": "13:00 ET",
-   "in": "6h 04m",
+   "in": "5h 49m",
    "consensus": null,
    "prior": null
   },
@@ -84,10 +84,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-29",
-   "as_of_utc": "2026-12-29T11:55:30.432811+00:00",
+   "as_of_utc": "2026-12-29T12:10:43.697313+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7469.25,
+   "last_price": 7468.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -129,7 +129,7 @@
      "label": "Overnight high",
      "price": 7488.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 756 bars"
+     "note": "since 18:00 ET, 771 bars"
     },
     {
      "tag": "pdh",
@@ -148,7 +148,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7477.08,
+     "price": 7476.85,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -231,14 +231,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-29T11:45:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-29T12:00:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 704175.0,
     "prior_day": "2026-12-28",
     "prior_day_rth_range": 44.5,
     "overnight_range": 21.0,
-    "gap_vs_prior_close": -12.25,
+    "gap_vs_prior_close": -13.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 136.96,
     "atr_days": 14,
@@ -1395,8 +1395,16 @@
      "t": "2026-12-29T11:45:00+00:00",
      "o": 7470.5,
      "h": 7470.5,
-     "l": 7468.75,
+     "l": 7467.25,
      "c": 7469.25,
+     "v": 2228.0
+    },
+    {
+     "t": "2026-12-29T12:00:00+00:00",
+     "o": 7469.5,
+     "h": 7469.75,
+     "l": 7468.0,
+     "c": 7468.25,
      "v": 0.0
     }
    ]
@@ -1404,10 +1412,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-29",
-   "as_of_utc": "2026-12-29T11:55:30.432811+00:00",
+   "as_of_utc": "2026-12-29T12:10:43.697313+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28094.25,
+   "last_price": 28077.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1442,7 +1450,7 @@
      "label": "Overnight high",
      "price": 28262.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 756 bars"
+     "note": "since 18:00 ET, 771 bars"
     },
     {
      "tag": "pdh",
@@ -1452,18 +1460,18 @@
      "note": "2026-12-28"
     },
     {
-     "tag": "onvwap",
-     "label": "Overnight VWAP",
-     "price": 28187.1,
-     "group": "overnight",
-     "note": "typical-price VWAP"
-    },
-    {
      "tag": "pdc",
      "label": "Prior-day close (16:00 bar)",
      "price": 28186.5,
      "group": "prior_day",
      "note": "2026-12-28"
+    },
+    {
+     "tag": "onvwap",
+     "label": "Overnight VWAP",
+     "price": 28185.4,
+     "group": "overnight",
+     "note": "typical-price VWAP"
     },
     {
      "tag": "vah",
@@ -1489,7 +1497,7 @@
     {
      "tag": "onl",
      "label": "Overnight low",
-     "price": 28080.0,
+     "price": 28073.0,
      "group": "overnight",
      "note": ""
     },
@@ -1558,14 +1566,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-29T11:45:00+00:00",
-    "last_bar_age_min": 10.5,
+    "last_bar_utc": "2026-12-29T12:00:00+00:00",
+    "last_bar_age_min": 10.7,
     "market_state": "open",
     "profile_volume": 249308.0,
     "prior_day": "2026-12-28",
     "prior_day_rth_range": 298.5,
-    "overnight_range": 182.25,
-    "gap_vs_prior_close": -92.25,
+    "overnight_range": 189.25,
+    "gap_vs_prior_close": -109.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 711.43,
     "atr_days": 14,
@@ -2720,10 +2728,18 @@
     },
     {
      "t": "2026-12-29T11:45:00+00:00",
-     "o": 28098.75,
+     "o": 28098.5,
      "h": 28098.75,
-     "l": 28089.25,
-     "c": 28094.25,
+     "l": 28076.75,
+     "c": 28082.25,
+     "v": 1164.0
+    },
+    {
+     "t": "2026-12-29T12:00:00+00:00",
+     "o": 28082.0,
+     "h": 28085.75,
+     "l": 28073.0,
+     "c": 28077.5,
      "v": 0.0
     }
    ]
@@ -2732,22 +2748,31 @@
  "news": {
   "headlines": [
    {
+    "id": "c7172ee10a",
+    "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVRWX0pTRnhuSloweGdEbkRnZlZZMEhDc0lTcFhsRXp1cm1fSVBCUjZxMWRJR3hrLUFWYXo1aWNuNGlBdU5qU184akZaX1l1R1JNVmVMckZjYVg2MHdzNGxNRndyZXFXWlpZeWR2Z3EzbndObmh5VzhUY1pSdl9nbXdjQW5sLXl5MzVTUkRtbXlEZFI0VWdiTm1NbEt5aExiSkFXRF9xRU96M011S0xrUDZMME5rWlhCZHFSQVRQSlBlNlZRbmx6MVVPa0pQUWVNcERNTVkyOA?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-29T11:23:22+00:00",
+    "score": 8.87,
+    "duplicates": 2
+   },
+   {
     "id": "46c2f3143d",
     "title": "Treasury yields rise as investors await Fed Minutes",
     "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-29T09:23:15+00:00",
-    "score": 8.58,
+    "score": 8.53,
     "duplicates": 2
    },
    {
-    "id": "2b82a6c636",
-    "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-29T11:31:31+00:00",
-    "score": 8.43,
-    "duplicates": 1
+    "id": "66890bb61a",
+    "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+    "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-29T12:03:33+00:00",
+    "score": 8.48,
+    "duplicates": 0
    },
    {
     "id": "59fa82a701",
@@ -2755,16 +2780,7 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMlJXVXVPS2Y0TmtpM2p2MTVvWFFqLWNGODFVT0l3MDFHRG0wT1EzOEs5SklQZ0JXWU5SZGUtLVV6bnViMlExQWpEdExvR0lkTVNlQkhSUE1kbFBGaTloUW5wSzVmbFZVOFF1OHVrZnhvNDJZWDNZSE11VmVWSFVkM0FSY2NUX3ZfNHgwb09NMUNPZFdRYmZZYnNZaEhJVXVWU280TGpzQ2lMUQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-29T11:34:03+00:00",
-    "score": 7.94,
-    "duplicates": 0
-   },
-   {
-    "id": "66890bb61a",
-    "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-    "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-29T06:20:47+00:00",
-    "score": 7.57,
+    "score": 7.9,
     "duplicates": 0
    },
    {
@@ -2777,6 +2793,15 @@
     "duplicates": 0
    },
    {
+    "id": "a3865ad42a",
+    "title": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice - PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-29T12:02:37+00:00",
+    "score": 7.48,
+    "duplicates": 0
+   },
+   {
     "id": "47dd4dba8b",
     "title": "SA analyst: U.S.-China tensions raise fresh inflation and Fed concerns - Seeking Alpha",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjF0N3ZqVldhV2ZFMVpMMV9sQU9RRElOY2hsVHk0WktGelFTWk1HTG9KUkNzZnVTaXE0OEYxNGVOMmM1cEZxZHd1WG5hbkJULVo4X29ROTVVMF94cEVzYlE3YU1VQl9oU0JsUG90UkxiYmhybm5DSng0cndOck9FWk5mWWxXUTdpREtUUlQxS1VqWm1VSHRmQWNVZDB5U05RMDlRLTduUmk?oc=5",
@@ -2786,12 +2811,21 @@
     "duplicates": 0
    },
    {
+    "id": "cdb397f726",
+    "title": "2026 in politics: Maduro's capture, a tariff showdown, war with Iran, and more - FOX 17 West Michigan News",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR0xMUWE4NGw3M1Q0WTlwNFlWdlJ6RjZ6Q1h6N2ZmR2ZlRE15NHByd2ZRUWhkaDJqR1Jrc3g1UVVEQmFVM1VnaDk1YzJHa0xfbjdEaWpHOGkxalAwUmVLTW5IY3dkLUdmWldZWlFKd2xOVVptQ3pzOU9MU1o2XzRaQWE5NUp2YV9jMHlYYmhvb2R4c2t6dWdHTk1ldnR1R2Z3WVFJTmNPbnNCdlFKMXMyamJQLVh6MU5nYWNjalFnTTBwVWx1ODVyOXR4SQ?oc=5",
+    "source": "gnews_macro",
+    "published_utc": "2026-12-29T12:02:03+00:00",
+    "score": 6.98,
+    "duplicates": 2
+   },
+   {
     "id": "537395b0f9",
     "title": "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLWJNZ0FPMXFzMXQ3YjhCX3FjcEhNRlk5V0w5OVllcWZyNktmRXVXcHpNTk1QZzlXbDFzR3Rqdm5QcUVTNy0tZU1RZFNCMFAxdUcyUTVvcTIyRUFYTU4tNjllQWlqZUQyelNFVTFGVW5sQVV1UE1KcTNkRGFlMGVOOVo0WTNjM1hjR0VZcmFpaEJRM0JKTHRMWkxGUmc4ZTdvMlFreHBtSHVlT3o5R3k1QWtfeTRubnV1aFBQcjNrU3dXNzMwMmlUSVE1YXRtZVIyd01UUllSOFZ6eFF6TV9VTV9mVVoydVdSVVBPMlB0R3NwWmpiWUlFdUZB?oc=5",
     "source": "gnews_megacap",
     "published_utc": "2026-12-29T10:26:48+00:00",
-    "score": 6.75,
+    "score": 6.71,
     "duplicates": 0
    },
    {
@@ -2800,7 +2834,7 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-29T07:02:00+00:00",
-    "score": 6.68,
+    "score": 6.64,
     "duplicates": 0
    },
    {
@@ -2809,7 +2843,7 @@
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUnVTVHdqdWlfaURpYmVjaVlvMG9sQ2ZtY05CcTJ4Q3l1ZzlyMkI0cUtWUHEzV29DclFqNmJ4VkNEZW9DOC0xcm41VzM0M0RQNndURUlidVVJTDRKbkxYdDMxVVVVMmVWME1vYXJULVVXUGgxVkNjaWh5Z29kZ0J6cHVmMGtxZ0Q1RTBCRTVaTVBkdW9DU3duN0VaMG03aGJhNDRjdFJWc1pxWDVrUy11S18wMUZYUXlqQlpaOUlXOWM4aDc2S3hLNzhaOU9BWElVYVV3dVpDQ21SUVJjYS1NVi1uYndEWXg3TFVoanFnSE8?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-29T00:24:29+00:00",
-    "score": 6.58,
+    "score": 6.54,
     "duplicates": 0
    },
    {
@@ -2818,34 +2852,16 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-29T11:00:00+00:00",
-    "score": 6.35,
-    "duplicates": 0
-   },
-   {
-    "id": "eae2666046",
-    "title": "What’s Bigger Threat to U.S. Than Russia or China? Federal Reserve, Says Trump in Post - Credit Union Daily",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1RGSnNxN09NTmdwMEE4Rjdpbm10SmJTaVp1cmt3Z29oWC1UOFIxXzFNUWlBYUIzbWY0X3BNR25JMzVqVXZCS3djUDA4dC1kUDkxOXRSR1lGRjRQRERFZURBSmZyNW5xMFFlRmltSHpKVjRnN2FIdWk5UWxCWnpLS25sVVVVeVo2cndsdlcyRWtsb3c2VHotWkRoYnlULVI2bWl5T2hPVUhPUQ?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-29T10:07:01+00:00",
-    "score": 6.2,
-    "duplicates": 0
-   },
-   {
-    "id": "65cadf76c5",
-    "title": "Stock Market Today: Nasdaq Futures Edge Up While Dow, S&P 500 Hold Steady as Santa Rally Hopes Linger - CoinCodex",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0dsRjBQWG9pbUpMR3Q0bDRha3VXR253RnhsNEFCa0hkRmJPYzNUM0NqQzNGV3BBckFZMThPMnNpSkJpWUdVRHhxN28zWFVzdEV1cnJXOHRvTkgtR3NzdXZ4SlJMblhKeTZHT2pYOEZjMkJXNUpINUoxYk91ODhzeXZHbWJfVGVJR1ZlUnp6NWZpcGhhYnREZ3JEZjdGYWFWdXpFcER1a1VqOXR5cjFIdWhMdms5YUl2djkxemFIX21sYV9scnRvajljZHpNaGo0?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-29T09:56:00+00:00",
-    "score": 6.17,
+    "score": 6.3,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
+    "US stock futures slip as AI trade and Cuba jitters persist; yields jump - TradingView [c7172ee10a]",
     "Treasury yields rise as investors await Fed Minutes [46c2f3143d]",
-    "US stock futures slip as AI trade and Cuba jitters persist; yields jump - Reuters [2b82a6c636]",
-    "Nasdaq Futures Slip as Rising Bond Yields Weigh on Chip Stocks - Barchart.com [59fa82a701]",
     "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets [66890bb61a]",
+    "Nasdaq Futures Slip as Rising Bond Yields Weigh on Chip Stocks - Barchart.com [59fa82a701]",
     "Alphabet faces U.S. inflation risk as traders watch Federal Reserve signals on future interest rates - Traders Union [dad9ec9ddd]"
    ],
    "backend": "none",
