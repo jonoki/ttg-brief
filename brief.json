@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-30T16:59:51.265479+00:00",
-  "generated_at_local": "Wed 30 Dec 2026 12:59 AST",
+  "generated_at_utc": "2026-12-30T21:05:00.877406+00:00",
+  "generated_at_local": "Wed 30 Dec 2026 17:05 AST",
   "trading_day": "2026-12-30",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "intraday",
+  "run": "post-close",
   "variant": "public"
  },
  "calendar": {
@@ -49,16 +49,7 @@
     "source_url": null
    }
   ],
-  "next_event": {
-   "name": "FOMC Meeting Minutes",
-   "impact": "high",
-   "time_utc": "2026-12-30T19:00:00+00:00",
-   "local": "15:00 AST",
-   "et": "14:00 ET",
-   "in": "2h 00m",
-   "consensus": null,
-   "prior": null
-  },
+  "next_event": null,
   "sources": [],
   "warnings": []
  },
@@ -66,7 +57,7 @@
   {
    "root": "ES",
    "trading_day": "2026-12-30",
-   "as_of_utc": "2026-12-30T16:59:51.265479+00:00",
+   "as_of_utc": "2026-12-30T21:05:00.877406+00:00",
    "source": "yahoo",
    "delayed": true,
    "last_price": null,
@@ -80,7 +71,7 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-30",
-   "as_of_utc": "2026-12-30T16:59:51.265479+00:00",
+   "as_of_utc": "2026-12-30T21:05:00.877406+00:00",
    "source": "yahoo",
    "delayed": true,
    "last_price": null,
@@ -100,43 +91,43 @@
     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcHk4elRDaDlyMmlOOG5lOU5QSWRyWEZDWXNXOVNOanpYd0V2VEZLaUJ1eU41ZkZTdEg0Q0ZRUXhEMGgwNk5wbG9kZ2VNS21HNktvWVI0Ny1EbzZlemlXM0E4M240TDJBSzI1b2lrczVLaE1hLXMtS3dKZjI3SXgwVGFSeUkzUFNKdWRFTkxFanoxS0hLdHoxZE82NjlPRHNiZjZWMFBqU3hTNVdBVXhSdlZLLU1Tc1lyZm45dWU1MXo3UGlheVplUU04X3F0QnMyLThCUGpFWnk4Szg5YXhodllySXVsLVlKUzV2dnZDV2MzYmoybWpORDJmOGdfZUZZbDBSc0hvekhSTFNyblR4M01ZZUQwX2xQVzlQOE5uX2k3VlV5SUJBckJhQUpwQ2l6ZFNYaQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T15:49:29+00:00",
-    "score": 10.3,
+    "score": 9.62,
     "duplicates": 1
    },
    {
-    "id": "2408adc795",
-    "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - marketscreener.com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUhfQWtvd1lPemV5MUtDa3dvalg5T1J1NXlHN0lNbFFia1ZRTFc5bG9iXzdpYkU5amVseEtTRlQtWjM0NEs5ek9XZDZQU0twWTM5UDBnbWt0RTV0cnVWeXEtVXFmWmhaclpfR3IwOWYwRzljZUdBc05VejdHQzZVVzNUUzRVVmd3VHlTOU8zbGZVNzNUd1VicnR5VXJqN2NoX05lTUdOeGZDcFVvZjZOdFJuYk9YaUNQbFp1bFNBZnZUMlRn?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-30T12:47:14+00:00",
-    "score": 9.3,
+    "id": "65733f275f",
+    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+    "source": "cnbc_markets",
+    "published_utc": "2026-12-30T21:01:56+00:00",
+    "score": 8.99,
     "duplicates": 2
    },
    {
     "id": "d483331596",
-    "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
     "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
     "source": "marketwatch_top",
-    "published_utc": "2026-12-30T16:41:00+00:00",
-    "score": 8.95,
+    "published_utc": "2026-12-30T19:42:00+00:00",
+    "score": 8.77,
     "duplicates": 2
    },
    {
-    "id": "75bc5a256e",
-    "title": "Stock Futures Cautiously Higher Ahead of Fed Meeting Minutes - Schaeffer's Investment Research",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2VCR1FNbTZVX3A1elM5UzE1NzJVX2FxTEwxMlBkbWlFUzZZTjVESXRQRk1FTy1WYVZ2blZjSjBrVjl4QnQ1WXpUTE1vS2JiQzNnZmpibjFVbEx4RkNoSGNIUDNVLWhTWkg2am5RUlE2UE56OXhrRFlDZlBPRERfc0lPRVFWejBSNU1rZmJRSXZLSTdEVm9WWEVYQzZveWp4T0tCRG5fUGxHVFlnQ294c0FMUk1jbFFmVnliTGpn?oc=5",
+    "id": "fca2e34f08",
+    "title": "U.S. Stock Preview | Nasdaq futures rise nearly 0.5% as markets await the Fed minutes; Google's Gemini code was stolen, sending several cybersecurity stocks higher in pre-market trading; memory and optical communications stocks rebound in pre-market ac - 富途牛牛",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVFuN1lzdkxwU2s0RHBhWjFhUU9kbGNRa2o3ZXBhNG1wZ2lTSzBUWjRFWXkwTHg0M0hTOWVXTEV0djUtWTB4cnFhQk9TdGtlYTJKQ2EtLW5WazFHRVFpZDBmMjNyeEVRZGV3UGRzb2VrWC04V0VyTGlMMjJRWFNtMFc3VkpRYm5pWEYyTk5ZVEIwSjZPQmlGTA?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-30T14:09:21+00:00",
-    "score": 8.53,
-    "duplicates": 2
+    "published_utc": "2026-12-30T12:51:53+00:00",
+    "score": 8.63,
+    "duplicates": 0
    },
    {
-    "id": "65733f275f",
-    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-    "source": "cnbc_markets",
-    "published_utc": "2026-12-30T13:48:35+00:00",
-    "score": 8.47,
+    "id": "b854acde6a",
+    "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - The Lufkin Daily News",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOc3VlaGpFUHE5UTFDeENYbm5pQVNycndFVU9TZFgtOHJhWml4a1JWLUNTTUJCbHlGWjN4ZmpzdmVpdWJtN1ZKeXZSODZIbWJaaWtwRXVsUG1wemVKODl0blJFMm5DS2REMFpmbm1wZ2U4dkk4eWUwNkg1NUhrNmpkRmY5Z2JEWXBKQUJkbm5UVzgzUV8xZGNFN2RyWUl2ZW1FeWU0Y01RMXFCSGxLck5pajBFZl9lQ1RBYzF3ME5UNlpBeUY1OVk1LTY3UTNzNmNUR3N3S1czUEFRYmllM18xQm9IN0FhVDBXSThESDRzUE5ZS19HUjA3N3Zudk5uZEhLQk43Umo4b0VkdHlPUXF3VVBKbG8wWDFUY294eWNB?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-30T20:11:55+00:00",
+    "score": 8.35,
     "duplicates": 2
    },
    {
@@ -145,71 +136,71 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWmlhZ1RkMlFELWNqQTZYU2lUUmdIX2NXR3FwdXV2QzJWT0ZlNGdMVHpicHQ1R3JXMEx3eDA5RkNBRUFQSUdVRWpfTmV5VHQ4N0tyVG5JQjd2ZFJramNZcnhiMjNaTVdOODJ5SlZqWmtGT3FrZVU4al9KbFA4T2g4LWxlRF9DbDlXd05ZMC14MVAxYXl6UFpUMm1oazBMOG96X08wZHIzem1JTl8zZUlfemNwUnJLNFJkNkk4TzRMLTd5dVR0cEp3enh2UEdxVVk5cGR4Qm1rMNIB3AFBVV95cUxNQUVvbGlxT0VQRTIyeDhueURPWUhDUkVLU1k0R3NqQngydVZSOGxtUnNyem1YNG9MaGN4NE15QlhJMnBFNWxHeTR2VzhxZGllMDhsXzhhMVlNTmVPZXRpR1FVUm45bHZYNGMtVXJ1eUNXd0Eydzd1cU9hS014RjhtZEcya2NDcVc5NURxZ0NDTWYzWW1TTVFXd1lFSHp4N1FfVDItR2lQOEs1ekRXNHlyX2lyd2JoamFaMWpCZk52NU9RVFkxeXJEdWV6aEVVTjVpZDhVTC1zUjRvWUYt?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T13:13:59+00:00",
-    "score": 8.37,
-    "duplicates": 0
+    "score": 8.19,
+    "duplicates": 1
    },
    {
-    "id": "18eff1cdd6",
-    "title": "Stock Futures Steady as Investors Look to Fed Minutes - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
+    "id": "2408adc795",
+    "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUhfQWtvd1lPemV5MUtDa3dvalg5T1J1NXlHN0lNbFFia1ZRTFc5bG9iXzdpYkU5amVseEtTRlQtWjM0NEs5ek9XZDZQU0twWTM5UDBnbWt0RTV0cnVWeXEtVXFmWmhaclpfR3IwOWYwRzljZUdBc05VejdHQzZVVzNUUzRVVmd3VHlTOU8zbGZVNzNUd1VicnR5VXJqN2NoX05lTUdOeGZDcFVvZjZOdFJuYk9YaUNQbFp1bFNBZnZUMlRn?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-30T12:17:00+00:00",
-    "score": 8.21,
+    "published_utc": "2026-12-30T12:47:14+00:00",
+    "score": 8.12,
+    "duplicates": 1
+   },
+   {
+    "id": "a9eb333fe3",
+    "title": "Federal Reserve minutes offer insight into inflation concerns - Fox Business",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcGdQTEpaQ2NvWGZ6Y0J0d2RpTm1PZUZiM2VSd1VRTnVMMkRDNExyWG1sdG5iQUdNdzNjdkJLQ29HNmdKZEc5R1lINHJwQ1BlLUxYck5TR3FCSnc?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-30T20:56:36+00:00",
+    "score": 7.98,
+    "duplicates": 1
+   },
+   {
+    "id": "75bc5a256e",
+    "title": "Stock Futures Cautiously Higher Ahead of Fed Meeting Minutes - Schaeffer's Investment Research",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2VCR1FNbTZVX3A1elM5UzE1NzJVX2FxTEwxMlBkbWlFUzZZTjVESXRQRk1FTy1WYVZ2blZjSjBrVjl4QnQ1WXpUTE1vS2JiQzNnZmpibjFVbEx4RkNoSGNIUDNVLWhTWkg2am5RUlE2UE56OXhrRFlDZlBPRERfc0lPRVFWejBSNU1rZmJRSXZLSTdEVm9WWEVYQzZveWp4T0tCRG5fUGxHVFlnQ294c0FMUk1jbFFmVnliTGpn?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-30T14:09:21+00:00",
+    "score": 7.85,
     "duplicates": 2
    },
    {
-    "id": "13306afc35",
-    "title": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+    "id": "6ff0e1bf31",
+    "title": "Fed signals more US interest rate rises to keep inflation in check - The Times",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2sxZmU5RmxSV2ltZGZjUzUzck0wWkJESzdVd0ItY3FrVHVHcXZzNzhZblhvUENBa1hBSVhpazkyYTBpVVo3X29UdkhmaFoycWRXZXFKd2drTkxqVF81ck9BSzBGcnh1dUNHMGo3R2NvSk1pNENxYk90RHVyOFRxWmdIck84bUFuUXlKQ081Y1FabHllU1ExRHpkUE83d0dOcEdvcHdiTmRUdDZ3ZGRqeVRlQ3A?oc=5",
     "source": "gnews_fed",
-    "published_utc": "2026-12-30T11:03:44+00:00",
-    "score": 8.01,
-    "duplicates": 3
-   },
-   {
-    "id": "8e02936fe1",
-    "title": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFlNaWRzdGpxNG9SZXFjOWlkcmE5THdFZUhLX3FJN1cyZUY0ZmotOVhLNENOTVNLOVkzV3dKamgzLW45YXJjREEydE1kcnBaeXVsbVNKbHd4djJwLXJwLU93bnMtVHBUSEZ4XzdTdl9YbVcyS0pCaGRfdkk0SGpoZEZxdEtvbERXRVRhVDhyc21WdXc?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-30T13:48:01+00:00",
-    "score": 7.97,
+    "published_utc": "2026-12-30T20:00:00+00:00",
+    "score": 7.82,
     "duplicates": 1
    },
    {
-    "id": "798b44aa44",
-    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-30T16:37:27+00:00",
-    "score": 7.94,
-    "duplicates": 0
-   },
-   {
-    "id": "273eae1b1d",
-    "title": "Investors brace for Fed minutes that could give insight on inflation battle - Yahoo",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUNBSXp5YkdIU25BMEFlTi1maWN6YUNGQWpRYTFEUUpvUlVqVVM0c0o4aEZndTFnM3J3LUlNZXNnd3U2Y2RFSWtYMjA3RUx5dlNuU2E0emVvVk1PZFA5TUtHWW80Njl4X3V6eWdHSDFJS1lPdGVSSU9RVjVkVFF6ZjRaakt0Y215M2c?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-30T16:32:05+00:00",
-    "score": 7.92,
+    "id": "ddae17d741",
+    "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-30T19:54:00+00:00",
+    "score": 7.8,
     "duplicates": 1
    },
    {
-    "id": "201f0e24f4",
-    "title": "Fed Minutes Preview: U.S. Stock Futures Rise, Yen Jumps to 162, S&P 500 Sees Death Cross - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81NDl4blFFSElxNmctN21oQlRHY1p2OXVFNmJYdjlYbjJJY2FWc3FkUEVOMWd4d01jVGpnM1lDXzQ5OVFyY2FqdnJ3QjVycURvU2FIdjJBU3MzQ3R5VHBTTU1MTEdkMy1idldvNmw2NzZvZ3E3WUE?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-30T14:55:00+00:00",
-    "score": 7.65,
-    "duplicates": 0
+    "id": "f1341eb1ef",
+    "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-30T19:49:34+00:00",
+    "score": 7.79,
+    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
     "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus - Stocktwits [2e69ac092d]",
-    "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - marketscreener.com [2408adc795]",
-    "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one. [d483331596]",
-    "Stock Futures Cautiously Higher Ahead of Fed Meeting Minutes - Schaeffer's Investment Research [75bc5a256e]",
-    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike [65733f275f]"
+    "Short-term Treasury yields inch lower as investors assess Fed minutes [65733f275f]",
+    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’ [d483331596]",
+    "U.S. Stock Preview | Nasdaq futures rise nearly 0.5% as markets await the Fed minutes; Google's Gemini code was stolen, sending several cybersecurity stocks higher in pre-market trading; memory and optical communications stocks rebound in pre-market ac - 富途牛牛 [fca2e34f08]",
+    "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - The Lufkin Daily News [b854acde6a]"
    ],
    "backend": "none",
    "model": null,
