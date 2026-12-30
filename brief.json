@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-30T12:56:20.080421+00:00",
-  "generated_at_local": "Wed 30 Dec 2026 08:56 AST",
+  "generated_at_utc": "2026-12-30T13:11:32.966062+00:00",
+  "generated_at_local": "Wed 30 Dec 2026 09:11 AST",
   "trading_day": "2026-12-30",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-30T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "6h 03m",
+   "in": "5h 48m",
    "consensus": null,
    "prior": null
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-30",
-   "as_of_utc": "2026-12-30T12:56:20.080421+00:00",
+   "as_of_utc": "2026-12-30T13:11:32.966062+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7469.25,
+   "last_price": 7467.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -123,9 +123,9 @@
     {
      "tag": "onh",
      "label": "Overnight high",
-     "price": 7471.0,
+     "price": 7472.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 817 bars"
+     "note": "since 18:00 ET, 832 bars"
     },
     {
      "tag": "pdo",
@@ -144,7 +144,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7458.93,
+     "price": 7459.35,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -213,14 +213,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-30T12:46:00+00:00",
-    "last_bar_age_min": 10.3,
+    "last_bar_utc": "2026-12-30T13:01:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 656147.0,
     "prior_day": "2026-12-29",
     "prior_day_rth_range": 41.5,
-    "overnight_range": 24.5,
-    "gap_vs_prior_close": 14.0,
+    "overnight_range": 25.5,
+    "gap_vs_prior_close": 12.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 135.88,
     "atr_days": 14,
@@ -1408,20 +1408,28 @@
     {
      "t": "2026-12-30T12:45:00+00:00",
      "o": 7468.0,
-     "h": 7470.0,
+     "h": 7472.0,
      "l": 7468.0,
-     "c": 7469.25,
-     "v": 171.0
+     "c": 7469.75,
+     "v": 2897.0
+    },
+    {
+     "t": "2026-12-30T13:00:00+00:00",
+     "o": 7469.5,
+     "h": 7469.75,
+     "l": 7467.0,
+     "c": 7467.75,
+     "v": 541.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-30",
-   "as_of_utc": "2026-12-30T12:56:20.080421+00:00",
+   "as_of_utc": "2026-12-30T13:11:32.966062+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28190.75,
+   "last_price": 28170.75,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1470,7 +1478,7 @@
      "label": "Overnight high",
      "price": 28196.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 817 bars"
+     "note": "since 18:00 ET, 832 bars"
     },
     {
      "tag": "pwl",
@@ -1510,7 +1518,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 28082.5,
+     "price": 28085.03,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1565,14 +1573,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-30T12:46:00+00:00",
-    "last_bar_age_min": 10.3,
+    "last_bar_utc": "2026-12-30T13:01:00+00:00",
+    "last_bar_age_min": 10.5,
     "market_state": "open",
     "profile_volume": 275269.0,
     "prior_day": "2026-12-29",
     "prior_day_rth_range": 249.25,
     "overnight_range": 222.5,
-    "gap_vs_prior_close": 170.5,
+    "gap_vs_prior_close": 150.5,
     "gap_basis": "last price (pre-market)",
     "atr14": 703.56,
     "atr_days": 14,
@@ -2761,9 +2769,17 @@
      "t": "2026-12-30T12:45:00+00:00",
      "o": 28180.75,
      "h": 28196.0,
-     "l": 28180.25,
-     "c": 28190.75,
-     "v": 122.0
+     "l": 28177.0,
+     "c": 28179.0,
+     "v": 1558.0
+    },
+    {
+     "t": "2026-12-30T13:00:00+00:00",
+     "o": 28178.25,
+     "h": 28181.75,
+     "l": 28166.5,
+     "c": 28170.75,
+     "v": 231.0
     }
    ]
   }
@@ -2771,13 +2787,13 @@
  "news": {
   "headlines": [
    {
-    "id": "e246f9c235",
-    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr?oc=5",
+    "id": "18eff1cdd6",
+    "title": "Stock Futures Steady as Investors Look to Fed Minutes - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-30T12:23:02+00:00",
-    "score": 9.41,
-    "duplicates": 0
+    "published_utc": "2026-12-30T12:17:00+00:00",
+    "score": 9.85,
+    "duplicates": 4
    },
    {
     "id": "9fe4b15538",
@@ -2785,17 +2801,26 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T12:47:35+00:00",
-    "score": 8.98,
+    "score": 9.43,
+    "duplicates": 1
+   },
+   {
+    "id": "798b44aa44",
+    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2026-12-30T12:34:18+00:00",
+    "score": 9.4,
     "duplicates": 0
    },
    {
-    "id": "18eff1cdd6",
-    "title": "Stock Futures Steady as Investors Look to Fed Minutes - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-30T12:17:00+00:00",
-    "score": 8.89,
-    "duplicates": 2
+    "id": "5bcda4d065",
+    "title": "Trump Is Furious at Fed but This Economist Says Hikes Must Go On - NVIDIA (NASDAQ:NVDA) - Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRWc1QU92UWwtUFhTdHdNaFlPSlRZck5paVc2VXB6TjZXMmNfbVFhV3BmYjRYTklla05PeWtwVHZyTnZiN1g0WURFWklNcG1tSlBBZ1BhVkZXQ2FhUGRkWGotLU1mdnBrNHowNlZPaVRoS0lRUDY2YW5laFZwZEFlMmcydF95YndMeDdRMXo4RnhsSVVhSkR5UUxKQ0VjN0hKcnBMckM5QXNCU08tTTdVc3JQamJMLUhxVURLQ2l1RTNPUkhMSWhhcFQ1d09qQQ?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-30T11:35:04+00:00",
+    "score": 8.73,
+    "duplicates": 0
    },
    {
     "id": "65733f275f",
@@ -2803,7 +2828,7 @@
     "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-30T10:15:02+00:00",
-    "score": 8.55,
+    "score": 8.51,
     "duplicates": 2
    },
    {
@@ -2812,25 +2837,7 @@
     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcHk4elRDaDlyMmlOOG5lOU5QSWRyWEZDWXNXOVNOanpYd0V2VEZLaUJ1eU41ZkZTdEg0Q0ZRUXhEMGgwNk5wbG9kZ2VNS21HNktvWVI0Ny1EbzZlemlXM0E4M240TDJBSzI1b2lrczVLaE1hLXMtS3dKZjI3SXgwVGFSeUkzUFNKdWRFTkxFanoxS0hLdHoxZE82NjlPRHNiZjZWMFBqU3hTNVdBVXhSdlZLLU1Tc1lyZm45dWU1MXo3UGlheVplUU04X3F0QnMyLThCUGpFWnk4Szg5YXhodllySXVsLVlKUzV2dnZDV2MzYmoybWpORDJmOGdfZUZZbDBSc0hvekhSTFNyblR4M01ZZUQwX2xQVzlQOE5uX2k3VlV5SUJBckJhQUpwQ2l6ZFNYaQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T03:49:29+00:00",
-    "score": 8.48,
-    "duplicates": 0
-   },
-   {
-    "id": "13306afc35",
-    "title": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-30T11:03:44+00:00",
-    "score": 8.19,
-    "duplicates": 2
-   },
-   {
-    "id": "cf9b2e59bf",
-    "title": "Stock Futures Rise Ahead of Fed Meeting Minutes - marketscreener.com",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1RscDFab0JSZnpkTU83UWZYbTZzYm5zenBFbERoMVFhTlF3OFdfOEpwY0wybWhEVEVrc01XOS0yT19aa2txdVRFRV9Rb1VLcG9CUkVQNmVVZDZGZXhPOVRhNU5MbmpHbW5BQmdvdjZUSnhtdkFiVEp0eWFJZVF5dkpaaGUwaUVIY2JzTGg0N29MYlY0UUpOWDZyRXhseFozc0E?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-30T12:35:13+00:00",
-    "score": 7.94,
+    "score": 8.44,
     "duplicates": 0
    },
    {
@@ -2839,17 +2846,8 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:46:34+00:00",
-    "score": 7.81,
-    "duplicates": 0
-   },
-   {
-    "id": "be2d58548a",
-    "title": "S&P 500 Futures Muted With FOMC Minutes in Focus - Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUwwM2xtSmdReFQ0VEpaM2pHUWxEeVNsdWhBOHoyOTJUNzBUMjk4TkV4bkZVODdoZmVQZU10c3U4aThGOEJXNEc0TExlclpZcGNGbm50RDV3M2tjRGwyQzRueHA0anEyeVcyYzJHd3BHQkd6YTFsZG5hNm56d1RWMkR6YTRtNVFSMGlaUjJOZ09rMW5vbkZN?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-30T11:31:05+00:00",
-    "score": 7.76,
-    "duplicates": 0
+    "score": 8.26,
+    "duplicates": 1
    },
    {
     "id": "1b3c7f35a5",
@@ -2857,35 +2855,53 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:18:25+00:00",
-    "score": 7.73,
+    "score": 8.19,
+    "duplicates": 1
+   },
+   {
+    "id": "13306afc35",
+    "title": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-30T11:03:44+00:00",
+    "score": 8.14,
+    "duplicates": 2
+   },
+   {
+    "id": "aa14815b1f",
+    "title": "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzZxNnJ0YkdOdm96MDY2OHRNUGp6ZzI1OFpicFZqSWpMZTU3QUlmQUl4ejhldVFUYXdMWDBCVGFBcUdtRGtjdFVzeWV4LUpnNnlLalMtdHlfeUVYa05VVUFOZTVqQWFfb0F6dmk4Rjl1NWJ6eW0zV1dFTTREV3JCZy1jb2tNYzVXTTNBdTktdzlaN0k?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-30T10:50:24+00:00",
+    "score": 8.11,
     "duplicates": 0
    },
    {
-    "id": "855d5914fc",
-    "title": "Stock Market Today: Dow, S&P 500 and Nasdaq Futures Rise Ahead of Fed's December Meeting Minutes - CoinCodex",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQckF4R3FFV0cweHdpZ202bXZpUG1Wby02UXotRllKR3Z5aUVqWlRqdVZVQ21DWGwxNTdneWFWM1hfeTRjdDlKclpqRFFmbUtjUXJuZ3FSWEVMMEhZNzhQWUVNT3FnaElnSXNJTUJqeWZaS3AwU3ljX1RFaUpucURGWEdIMl9qcDhGTGtkemdQbG1VRHZfNm1TWVF5RVhLQlJqUUg4ZTJFY1Y3YTgzaGFRbDg3al9NU2hqUExneGM0QnhpbWE0UzdDMw?oc=5",
+    "id": "cf9b2e59bf",
+    "title": "Stock Futures Rise Ahead of Fed Meeting Minutes - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1RscDFab0JSZnpkTU83UWZYbTZzYm5zenBFbERoMVFhTlF3OFdfOEpwY0wybWhEVEVrc01XOS0yT19aa2txdVRFRV9Rb1VLcG9CUkVQNmVVZDZGZXhPOVRhNU5MbmpHbW5BQmdvdjZUSnhtdkFiVEp0eWFJZVF5dkpaaGUwaUVIY2JzTGg0N29MYlY0UUpOWDZyRXhseFozc0E?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-30T11:14:00+00:00",
-    "score": 7.72,
+    "published_utc": "2026-12-30T12:35:13+00:00",
+    "score": 7.9,
     "duplicates": 0
    },
    {
-    "id": "79e5dd7fbe",
-    "title": "S&P 500 futures edge higher as traders await Fed minutes after two days of losses - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnVZLVF3YTNyejFzUEh2aWgzeGs0RXBUN0lfdTBlZWl1Z0VIc2lBVkUxRjlDVk1fRXVvcXQ5aUtfeG53SVFpdFJfNkhUeVJxT2hwRmg2azFqX0dWa0p0MXctZ3pEZGlGdzR0Y0RQak9BekZPREIybGtZelBWUTZHWDU0MzhobV9vQnJNbjdZejlXZ1ZORm1udFVDdXlUYlpCcGtnSGx6emdWbTg?oc=5",
+    "id": "9cce970cc4",
+    "title": "Stock futures mixed as investors await Fed minutes (SPX) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbHZMVVBUOWl3eDZsMnRpbEZ3dUY4TTRQdVRaS3VyTFp5TTNqTzZTRDNZanFoS05vTE9zVElMWUEwRU9kWmZuSzFSRmNnM1M5YlB4LXNSajFNUFp2U0tsd1R6ZVZKLWtsMEZ3Y19uVF9FRUliSFcyZVp5SFNSRXJfYksxemVJMHJf?oc=5",
     "source": "gnews_futures",
-    "published_utc": "2026-12-30T11:02:48+00:00",
-    "score": 7.68,
-    "duplicates": 0
+    "published_utc": "2026-12-30T09:08:07+00:00",
+    "score": 7.82,
+    "duplicates": 1
    }
   ],
   "summary": {
    "lines": [
-    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC [e246f9c235]",
-    "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - Reuters [9fe4b15538]",
     "Stock Futures Steady as Investors Look to Fed Minutes - WSJ [18eff1cdd6]",
-    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike [65733f275f]",
-    "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus - Stocktwits [2e69ac092d]"
+    "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - Reuters [9fe4b15538]",
+    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC [798b44aa44]",
+    "Trump Is Furious at Fed but This Economist Says Hikes Must Go On - NVIDIA (NASDAQ:NVDA) - Benzinga [5bcda4d065]",
+    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike [65733f275f]"
    ],
    "backend": "none",
    "model": null,
