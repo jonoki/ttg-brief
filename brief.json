@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-30T12:10:41.298829+00:00",
-  "generated_at_local": "Wed 30 Dec 2026 08:10 AST",
+  "generated_at_utc": "2026-12-30T12:25:54.341246+00:00",
+  "generated_at_local": "Wed 30 Dec 2026 08:25 AST",
   "trading_day": "2026-12-30",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-30T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "6h 49m",
+   "in": "6h 34m",
    "consensus": null,
    "prior": null
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-30",
-   "as_of_utc": "2026-12-30T12:10:41.298829+00:00",
+   "as_of_utc": "2026-12-30T12:25:54.341246+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7461.0,
+   "last_price": 7464.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -125,7 +125,7 @@
      "label": "Overnight high",
      "price": 7471.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 771 bars"
+     "note": "since 18:00 ET, 786 bars"
     },
     {
      "tag": "pdo",
@@ -144,7 +144,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7458.35,
+     "price": 7458.53,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -213,14 +213,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-30T12:00:00+00:00",
-    "last_bar_age_min": 10.7,
+    "last_bar_utc": "2026-12-30T12:15:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 656147.0,
     "prior_day": "2026-12-29",
     "prior_day_rth_range": 41.5,
     "overnight_range": 24.5,
-    "gap_vs_prior_close": 5.75,
+    "gap_vs_prior_close": 8.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 135.88,
     "atr_days": 14,
@@ -1384,9 +1384,17 @@
     {
      "t": "2026-12-30T12:00:00+00:00",
      "o": 7462.75,
-     "h": 7463.25,
+     "h": 7467.25,
      "l": 7460.0,
-     "c": 7461.0,
+     "c": 7464.0,
+     "v": 2460.0
+    },
+    {
+     "t": "2026-12-30T12:15:00+00:00",
+     "o": 7464.0,
+     "h": 7464.25,
+     "l": 7463.25,
+     "c": 7464.0,
      "v": 0.0
     }
    ]
@@ -1394,10 +1402,10 @@
   {
    "root": "NQ",
    "trading_day": "2026-12-30",
-   "as_of_utc": "2026-12-30T12:10:41.298829+00:00",
+   "as_of_utc": "2026-12-30T12:25:54.341246+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28135.75,
+   "last_price": 28148.5,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1451,9 +1459,9 @@
     {
      "tag": "onh",
      "label": "Overnight high",
-     "price": 28169.5,
+     "price": 28172.25,
      "group": "overnight",
-     "note": "since 18:00 ET, 771 bars"
+     "note": "since 18:00 ET, 786 bars"
     },
     {
      "tag": "rn_minor_up",
@@ -1486,7 +1494,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 28076.95,
+     "price": 28079.13,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1541,14 +1549,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-30T12:00:00+00:00",
-    "last_bar_age_min": 10.7,
+    "last_bar_utc": "2026-12-30T12:15:00+00:00",
+    "last_bar_age_min": 10.9,
     "market_state": "open",
     "profile_volume": 275269.0,
     "prior_day": "2026-12-29",
     "prior_day_rth_range": 249.25,
-    "overnight_range": 196.0,
-    "gap_vs_prior_close": 115.5,
+    "overnight_range": 198.75,
+    "gap_vs_prior_close": 128.25,
     "gap_basis": "last price (pre-market)",
     "atr14": 703.56,
     "atr_days": 14,
@@ -2711,10 +2719,18 @@
     },
     {
      "t": "2026-12-30T12:00:00+00:00",
-     "o": 28147.75,
-     "h": 28149.25,
+     "o": 28146.0,
+     "h": 28172.25,
      "l": 28129.25,
-     "c": 28135.75,
+     "c": 28149.0,
+     "v": 1887.0
+    },
+    {
+     "t": "2026-12-30T12:15:00+00:00",
+     "o": 28148.75,
+     "h": 28149.0,
+     "l": 28145.5,
+     "c": 28148.5,
      "v": 0.0
     }
    ]
@@ -2728,7 +2744,7 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:07:42+00:00",
-    "score": 9.33,
+    "score": 9.28,
     "duplicates": 0
    },
    {
@@ -2737,7 +2753,7 @@
     "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-30T10:15:02+00:00",
-    "score": 8.68,
+    "score": 8.64,
     "duplicates": 2
    },
    {
@@ -2746,17 +2762,8 @@
     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcHk4elRDaDlyMmlOOG5lOU5QSWRyWEZDWXNXOVNOanpYd0V2VEZLaUJ1eU41ZkZTdEg0Q0ZRUXhEMGgwNk5wbG9kZ2VNS21HNktvWVI0Ny1EbzZlemlXM0E4M240TDJBSzI1b2lrczVLaE1hLXMtS3dKZjI3SXgwVGFSeUkzUFNKdWRFTkxFanoxS0hLdHoxZE82NjlPRHNiZjZWMFBqU3hTNVdBVXhSdlZLLU1Tc1lyZm45dWU1MXo3UGlheVplUU04X3F0QnMyLThCUGpFWnk4Szg5YXhodllySXVsLVlKUzV2dnZDV2MzYmoybWpORDJmOGdfZUZZbDBSc0hvekhSTFNyblR4M01ZZUQwX2xQVzlQOE5uX2k3VlV5SUJBckJhQUpwQ2l6ZFNYaQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T03:49:29+00:00",
-    "score": 8.61,
+    "score": 8.57,
     "duplicates": 0
-   },
-   {
-    "id": "883538a396",
-    "title": "Federal Reserve minutes to detail debate over inflation, longer-term economic changes - The Business Times",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUW5zbm5JbU02T0JHMjhZd1E1VFMyVHlXaWhYTzFJeWp3WFQ3dFZqQ2NRNnVPQ1BoOU9EaUpWd19QM09Ya3Q3cEtuVUZTbXZfMEtpU0dRZldhbVhJeWdlSHZYNVJBRFJYU3NXQTcxR0tKb1VkV2JNMTJrZG1SckVMeksybzNKc0tkQS10bVBDWlZrbWpZakhKeWxLRlplRDV1eldxaUo5SjRxbGczaWstS1ZDOVp5S2k4eXBra3dZaGppdFVTNlRvRzc4c2dBUEE2NmFrQkx5bnpwTVc0NGFjTEFn?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-30T11:46:00+00:00",
-    "score": 8.43,
-    "duplicates": 2
    },
    {
     "id": "18eff1cdd6",
@@ -2764,7 +2771,7 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T09:36:00+00:00",
-    "score": 8.07,
+    "score": 8.03,
     "duplicates": 1
    },
    {
@@ -2773,7 +2780,7 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:46:34+00:00",
-    "score": 7.93,
+    "score": 7.89,
     "duplicates": 0
    },
    {
@@ -2782,7 +2789,7 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUwwM2xtSmdReFQ0VEpaM2pHUWxEeVNsdWhBOHoyOTJUNzBUMjk4TkV4bkZVODdoZmVQZU10c3U4aThGOEJXNEc0TExlclpZcGNGbm50RDV3M2tjRGwyQzRueHA0anEyeVcyYzJHd3BHQkd6YTFsZG5hNm56d1RWMkR6YTRtNVFSMGlaUjJOZ09rMW5vbkZN?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:31:05+00:00",
-    "score": 7.89,
+    "score": 7.85,
     "duplicates": 0
    },
    {
@@ -2791,7 +2798,7 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:18:25+00:00",
-    "score": 7.85,
+    "score": 7.81,
     "duplicates": 0
    },
    {
@@ -2800,7 +2807,7 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQckF4R3FFV0cweHdpZ202bXZpUG1Wby02UXotRllKR3Z5aUVqWlRqdVZVQ21DWGwxNTdneWFWM1hfeTRjdDlKclpqRFFmbUtjUXJuZ3FSWEVMMEhZNzhQWUVNT3FnaElnSXNJTUJqeWZaS3AwU3ljX1RFaUpucURGWEdIMl9qcDhGTGtkemdQbG1VRHZfNm1TWVF5RVhLQlJqUUg4ZTJFY1Y3YTgzaGFRbDg3al9NU2hqUExneGM0QnhpbWE0UzdDMw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:14:00+00:00",
-    "score": 7.84,
+    "score": 7.8,
     "duplicates": 0
    },
    {
@@ -2809,8 +2816,17 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnVZLVF3YTNyejFzUEh2aWgzeGs0RXBUN0lfdTBlZWl1Z0VIc2lBVkUxRjlDVk1fRXVvcXQ5aUtfeG53SVFpdFJfNkhUeVJxT2hwRmg2azFqX0dWa0p0MXctZ3pEZGlGdzR0Y0RQak9BekZPREIybGtZelBWUTZHWDU0MzhobV9vQnJNbjdZejlXZ1ZORm1udFVDdXlUYlpCcGtnSGx6emdWbTg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:02:48+00:00",
-    "score": 7.81,
+    "score": 7.77,
     "duplicates": 0
+   },
+   {
+    "id": "13306afc35",
+    "title": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-30T11:03:44+00:00",
+    "score": 7.77,
+    "duplicates": 1
    },
    {
     "id": "a726e69577",
@@ -2827,7 +2843,7 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbHZMVVBUOWl3eDZsMnRpbEZ3dUY4TTRQdVRaS3VyTFp5TTNqTzZTRDNZanFoS05vTE9zVElMWUEwRU9kWmZuSzFSRmNnM1M5YlB4LXNSajFNUFp2U0tsd1R6ZVZKLWtsMEZ3Y19uVF9FRUliSFcyZVp5SFNSRXJfYksxemVJMHJf?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T09:08:07+00:00",
-    "score": 7.49,
+    "score": 7.45,
     "duplicates": 0
    }
   ],
@@ -2836,8 +2852,8 @@
     "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC [798b44aa44]",
     "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike [65733f275f]",
     "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus - Stocktwits [2e69ac092d]",
-    "Federal Reserve minutes to detail debate over inflation, longer-term economic changes - The Business Times [883538a396]",
-    "Stock Futures Steady as Investors Look to Fed Minutes - WSJ [18eff1cdd6]"
+    "Stock Futures Steady as Investors Look to Fed Minutes - WSJ [18eff1cdd6]",
+    "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com - Investing.com [6b24abd355]"
    ],
    "backend": "none",
    "model": null,
