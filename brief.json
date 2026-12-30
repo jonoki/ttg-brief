@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-30T13:26:45.759137+00:00",
-  "generated_at_local": "Wed 30 Dec 2026 09:26 AST",
+  "generated_at_utc": "2026-12-30T13:41:58.718997+00:00",
+  "generated_at_local": "Wed 30 Dec 2026 09:41 AST",
   "trading_day": "2026-12-30",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "overnight",
+  "run": "post-data",
   "variant": "public"
  },
  "calendar": {
@@ -55,7 +55,7 @@
    "time_utc": "2026-12-30T19:00:00+00:00",
    "local": "15:00 AST",
    "et": "14:00 ET",
-   "in": "5h 33m",
+   "in": "5h 18m",
    "consensus": null,
    "prior": null
   },
@@ -66,10 +66,10 @@
   {
    "root": "ES",
    "trading_day": "2026-12-30",
-   "as_of_utc": "2026-12-30T13:26:45.759137+00:00",
+   "as_of_utc": "2026-12-30T13:41:58.718997+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 7468.0,
+   "last_price": 7465.0,
    "levels": [
     {
      "tag": "exp_hi",
@@ -125,7 +125,7 @@
      "label": "Overnight high",
      "price": 7472.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 847 bars"
+     "note": "since 18:00 ET, 862 bars"
     },
     {
      "tag": "pdo",
@@ -144,7 +144,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 7459.62,
+     "price": 7459.82,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -213,14 +213,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-30T13:16:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-30T13:31:00+00:00",
+    "last_bar_age_min": 11.0,
     "market_state": "open",
     "profile_volume": 656147.0,
     "prior_day": "2026-12-29",
     "prior_day_rth_range": 41.5,
     "overnight_range": 25.5,
-    "gap_vs_prior_close": 12.75,
+    "gap_vs_prior_close": 9.75,
     "gap_basis": "last price (pre-market)",
     "atr14": 135.88,
     "atr_days": 14,
@@ -1424,20 +1424,28 @@
     {
      "t": "2026-12-30T13:15:00+00:00",
      "o": 7468.25,
-     "h": 7468.5,
-     "l": 7467.75,
-     "c": 7468.0,
-     "v": 133.0
+     "h": 7469.0,
+     "l": 7462.5,
+     "c": 7463.75,
+     "v": 2843.0
+    },
+    {
+     "t": "2026-12-30T13:30:00+00:00",
+     "o": 7463.5,
+     "h": 7465.0,
+     "l": 7463.25,
+     "c": 7465.0,
+     "v": 323.0
     }
    ]
   },
   {
    "root": "NQ",
    "trading_day": "2026-12-30",
-   "as_of_utc": "2026-12-30T13:26:45.759137+00:00",
+   "as_of_utc": "2026-12-30T13:41:58.718997+00:00",
    "source": "yahoo",
    "delayed": true,
-   "last_price": 28181.75,
+   "last_price": 28165.25,
    "levels": [
     {
      "tag": "exp_hi",
@@ -1486,7 +1494,7 @@
      "label": "Overnight high",
      "price": 28196.0,
      "group": "overnight",
-     "note": "since 18:00 ET, 847 bars"
+     "note": "since 18:00 ET, 862 bars"
     },
     {
      "tag": "pwl",
@@ -1526,7 +1534,7 @@
     {
      "tag": "onvwap",
      "label": "Overnight VWAP",
-     "price": 28086.76,
+     "price": 28088.26,
      "group": "overnight",
      "note": "typical-price VWAP"
     },
@@ -1581,14 +1589,14 @@
     }
    ],
    "stats": {
-    "last_bar_utc": "2026-12-30T13:16:00+00:00",
-    "last_bar_age_min": 10.8,
+    "last_bar_utc": "2026-12-30T13:31:00+00:00",
+    "last_bar_age_min": 11.0,
     "market_state": "open",
     "profile_volume": 275269.0,
     "prior_day": "2026-12-29",
     "prior_day_rth_range": 249.25,
     "overnight_range": 222.5,
-    "gap_vs_prior_close": 161.5,
+    "gap_vs_prior_close": 145.0,
     "gap_basis": "last price (pre-market)",
     "atr14": 703.56,
     "atr_days": 14,
@@ -2793,9 +2801,17 @@
      "t": "2026-12-30T13:15:00+00:00",
      "o": 28183.0,
      "h": 28187.25,
-     "l": 28179.5,
-     "c": 28181.75,
-     "v": 83.0
+     "l": 28151.75,
+     "c": 28161.25,
+     "v": 1311.0
+    },
+    {
+     "t": "2026-12-30T13:30:00+00:00",
+     "o": 28161.5,
+     "h": 28166.75,
+     "l": 28158.5,
+     "c": 28165.25,
+     "v": 103.0
     }
    ]
   }
@@ -2804,11 +2820,11 @@
   "headlines": [
    {
     "id": "798b44aa44",
-    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC",
+    "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T13:11:57+00:00",
-    "score": 9.46,
+    "score": 9.42,
     "duplicates": 0
    },
    {
@@ -2817,7 +2833,7 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T12:47:35+00:00",
-    "score": 9.39,
+    "score": 9.35,
     "duplicates": 1
    },
    {
@@ -2826,7 +2842,7 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWmlhZ1RkMlFELWNqQTZYU2lUUmdIX2NXR3FwdXV2QzJWT0ZlNGdMVHpicHQ1R3JXMEx3eDA5RkNBRUFQSUdVRWpfTmV5VHQ4N0tyVG5JQjd2ZFJramNZcnhiMjNaTVdOODJ5SlZqWmtGT3FrZVU4al9KbFA4T2g4LWxlRF9DbDlXd05ZMC14MVAxYXl6UFpUMm1oazBMOG96X08wZHIzem1JTl8zZUlfemNwUnJLNFJkNkk4TzRMLTd5dVR0cEp3enh2UEdxVVk5cGR4Qm1rMNIB3AFBVV95cUxNQUVvbGlxT0VQRTIyeDhueURPWUhDUkVLU1k0R3NqQngydVZSOGxtUnNyem1YNG9MaGN4NE15QlhJMnBFNWxHeTR2VzhxZGllMDhsXzhhMVlNTmVPZXRpR1FVUm45bHZYNGMtVXJ1eUNXd0Eydzd1cU9hS014RjhtZEcya2NDcVc5NURxZ0NDTWYzWW1TTVFXd1lFSHp4N1FfVDItR2lQOEs1ekRXNHlyX2lyd2JoamFaMWpCZk52NU9RVFkxeXJEdWV6aEVVTjVpZDhVTC1zUjRvWUYt?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T13:13:59+00:00",
-    "score": 8.96,
+    "score": 8.92,
     "duplicates": 0
    },
    {
@@ -2835,7 +2851,7 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T12:17:00+00:00",
-    "score": 8.81,
+    "score": 8.76,
     "duplicates": 2
    },
    {
@@ -2844,7 +2860,7 @@
     "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
     "source": "cnbc_markets",
     "published_utc": "2026-12-30T10:15:02+00:00",
-    "score": 8.47,
+    "score": 8.43,
     "duplicates": 2
    },
    {
@@ -2853,7 +2869,7 @@
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWlsVkxxNDBBbkdzUHIteFZ1YmJ5MzBsc1Rvb3owaXgwb20xc051RXdDXzlrTS1fZkk4ZXRaRGo1cjJqcXNRdHRWWnRCcGRGQ3dmV2FPVEd1R2loRVcwY2xOZnQ3b2VNMHI2VkF0aWVPNE9fYmlUU1ZmVk81U1g2eWp4eWw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T13:12:40+00:00",
-    "score": 8.46,
+    "score": 8.42,
     "duplicates": 1
    },
    {
@@ -2862,7 +2878,7 @@
     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcHk4elRDaDlyMmlOOG5lOU5QSWRyWEZDWXNXOVNOanpYd0V2VEZLaUJ1eU41ZkZTdEg0Q0ZRUXhEMGgwNk5wbG9kZ2VNS21HNktvWVI0Ny1EbzZlemlXM0E4M240TDJBSzI1b2lrczVLaE1hLXMtS3dKZjI3SXgwVGFSeUkzUFNKdWRFTkxFanoxS0hLdHoxZE82NjlPRHNiZjZWMFBqU3hTNVdBVXhSdlZLLU1Tc1lyZm45dWU1MXo3UGlheVplUU04X3F0QnMyLThCUGpFWnk4Szg5YXhodllySXVsLVlKUzV2dnZDV2MzYmoybWpORDJmOGdfZUZZbDBSc0hvekhSTFNyblR4M01ZZUQwX2xQVzlQOE5uX2k3VlV5SUJBckJhQUpwQ2l6ZFNYaQ?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T03:49:29+00:00",
-    "score": 8.4,
+    "score": 8.35,
     "duplicates": 0
    },
    {
@@ -2871,7 +2887,7 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
     "source": "gnews_fed",
     "published_utc": "2026-12-30T11:03:44+00:00",
-    "score": 8.1,
+    "score": 8.06,
     "duplicates": 2
    },
    {
@@ -2880,7 +2896,7 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1RscDFab0JSZnpkTU83UWZYbTZzYm5zenBFbERoMVFhTlF3OFdfOEpwY0wybWhEVEVrc01XOS0yT19aa2txdVRFRV9Rb1VLcG9CUkVQNmVVZDZGZXhPOVRhNU5MbmpHbW5BQmdvdjZUSnhtdkFiVEp0eWFJZVF5dkpaaGUwaUVIY2JzTGg0N29MYlY0UUpOWDZyRXhseFozc0E?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T12:35:13+00:00",
-    "score": 7.86,
+    "score": 7.81,
     "duplicates": 0
    },
    {
@@ -2889,7 +2905,7 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:46:34+00:00",
-    "score": 7.72,
+    "score": 7.68,
     "duplicates": 0
    },
    {
@@ -2898,7 +2914,7 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUwwM2xtSmdReFQ0VEpaM2pHUWxEeVNsdWhBOHoyOTJUNzBUMjk4TkV4bkZVODdoZmVQZU10c3U4aThGOEJXNEc0TExlclpZcGNGbm50RDV3M2tjRGwyQzRueHA0anEyeVcyYzJHd3BHQkd6YTFsZG5hNm56d1RWMkR6YTRtNVFSMGlaUjJOZ09rMW5vbkZN?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:31:05+00:00",
-    "score": 7.68,
+    "score": 7.64,
     "duplicates": 0
    },
    {
@@ -2907,13 +2923,13 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQckF4R3FFV0cweHdpZ202bXZpUG1Wby02UXotRllKR3Z5aUVqWlRqdVZVQ21DWGwxNTdneWFWM1hfeTRjdDlKclpqRFFmbUtjUXJuZ3FSWEVMMEhZNzhQWUVNT3FnaElnSXNJTUJqeWZaS3AwU3ljX1RFaUpucURGWEdIMl9qcDhGTGtkemdQbG1VRHZfNm1TWVF5RVhLQlJqUUg4ZTJFY1Y3YTgzaGFRbDg3al9NU2hqUExneGM0QnhpbWE0UzdDMw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-30T11:14:00+00:00",
-    "score": 7.63,
+    "score": 7.59,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC [798b44aa44]",
+    "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC [798b44aa44]",
     "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - Reuters [9fe4b15538]",
     "US Stock Market Today: S&P 500 Futures Edge Up On Fed Minutes Rate Outlook - Simply Wall St [0ef802e8a5]",
     "Stock Futures Steady as Investors Look to Fed Minutes - WSJ [18eff1cdd6]",
