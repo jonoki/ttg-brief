@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at_utc": "2026-12-31T21:05:00.890052+00:00",
-  "generated_at_local": "Thu 31 Dec 2026 17:05 AST",
-  "trading_day": "2026-12-31",
+  "generated_at_utc": "2027-01-01T11:25:01.869359+00:00",
+  "generated_at_local": "Fri 01 Jan 2027 07:25 AST",
+  "trading_day": "2027-01-01",
   "display_tz": "America/Halifax",
   "version": "0.1.0",
-  "run": "post-close",
+  "run": "overnight",
   "variant": "public"
  },
  "calendar": {
-  "start": "2026-12-31",
+  "start": "2027-01-01",
   "days": 2,
   "events": [
    {
@@ -38,8 +38,8 @@
  "levels": [
   {
    "root": "ES",
-   "trading_day": "2026-12-31",
-   "as_of_utc": "2026-12-31T21:05:00.890052+00:00",
+   "trading_day": "2027-01-01",
+   "as_of_utc": "2027-01-01T11:25:01.869359+00:00",
    "source": "yahoo",
    "delayed": true,
    "last_price": null,
@@ -52,8 +52,8 @@
   },
   {
    "root": "NQ",
-   "trading_day": "2026-12-31",
-   "as_of_utc": "2026-12-31T21:05:00.890052+00:00",
+   "trading_day": "2027-01-01",
+   "as_of_utc": "2027-01-01T11:25:01.869359+00:00",
    "source": "yahoo",
    "delayed": true,
    "last_price": null,
@@ -68,22 +68,76 @@
  "news": {
   "headlines": [
    {
-    "id": "283ac2f8a7",
-    "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+    "id": "2e69ac092d",
+    "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus - Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcHk4elRDaDlyMmlOOG5lOU5QSWRyWEZDWXNXOVNOanpYd0V2VEZLaUJ1eU41ZkZTdEg0Q0ZRUXhEMGgwNk5wbG9kZ2VNS21HNktvWVI0Ny1EbzZlemlXM0E4M240TDJBSzI1b2lrczVLaE1hLXMtS3dKZjI3SXgwVGFSeUkzUFNKdWRFTkxFanoxS0hLdHoxZE82NjlPRHNiZjZWMFBqU3hTNVdBVXhSdlZLLU1Tc1lyZm45dWU1MXo3UGlheVplUU04X3F0QnMyLThCUGpFWnk4Szg5YXhodllySXVsLVlKUzV2dnZDV2MzYmoybWpORDJmOGdfZUZZbDBSc0hvekhSTFNyblR4M01ZZUQwX2xQVzlQOE5uX2k3VlV5SUJBckJhQUpwQ2l6ZFNYaQ?oc=5",
+    "source": "gnews_futures",
+    "published_utc": "2027-01-01T03:44:28+00:00",
+    "score": 8.72,
+    "duplicates": 0
+   },
+   {
+    "id": "f60372059d",
+    "title": "Oil, Copper and Treasury Yields Surge at Start of New Year as Trump-Driven Inflation Fears Spread - bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44NDB5OW5BcnFIbFd5a3JJNGE2VjItTGxXaDBIMGlIeUF0TFdDLXNvMndOcDR5a0dINmx5aXpJVGRsdkhCb18xdlFVeGJGUEdVNDI0VA?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-31T19:20:48+00:00",
-    "score": 8.21,
-    "duplicates": 2
+    "published_utc": "2027-01-01T09:08:14+00:00",
+    "score": 8.62,
+    "duplicates": 0
    },
    {
     "id": "2900114b55",
     "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
     "source": "gnews_fed",
-    "published_utc": "2026-12-31T13:00:00+00:00",
-    "score": 8.15,
+    "published_utc": "2026-12-31T21:22:00+00:00",
+    "score": 8.0,
+    "duplicates": 1
+   },
+   {
+    "id": "5527f4172a",
+    "title": "Wall Street Economists Predict Federal Reserve Interest Rate Cuts In 2027 Despite Officials Expecting Hikes - MenaFN",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT2xYMWVic2VMTmtNMlJkaUU1cmU4NDRGcWFSSlpoVXc0bkZJTndpZ0ZVT2xFQUxPa1E3ZmVPQmljME1zemFZLXI2V3hnZkp2bENrVXgtVG1uc2Zid3BsSlJBVnBfdnNqdzdYaEpjSWRCR0NJaXZGYkF1U2s0ckJyOVNLSjFILXhtUnpCWG9Fcjk3SmtZeXJRUjBjaWhQSk1ydjZ3YW8wU0lIalJ5QTdTSUdwWkFOeDBjSWZOR2R5MmVRRmlFQmdiRFJtNS1PVUpqTGRz?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2027-01-01T09:15:16+00:00",
+    "score": 6.64,
     "duplicates": 0
+   },
+   {
+    "id": "b21fc3c764",
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "source": "cnbc_markets",
+    "published_utc": "2027-01-01T08:05:30+00:00",
+    "score": 6.45,
+    "duplicates": 0
+   },
+   {
+    "id": "432b9e2e44",
+    "title": "Crude oil and copper prices surge in tandem as expectations of Federal Reserve rate hikes intensify rapidly! The market is now pricing in three rate hikes in the first half of the year. - Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMFZHSjNFZ1lNUlI0UDRQMkFKZTB2RkwxbzQ5eVNSSUVJV0tSb0NDdzNLRnlvQjRDWWxfQlVfTlRWQkR5dFVQa0lGQjlMd3NLa3ZDUTZ1djRxRTdJR0NXT2M3M0dkUUt2Nkt0OE5aNkVDaGQ1QlRWVVBsb1IwSEJRZWxybE5weGF3djFfU0toMWh0RW9zaDJKREZJM3I1MExwcjg1dE9R?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2027-01-01T04:20:55+00:00",
+    "score": 6.32,
+    "duplicates": 0
+   },
+   {
+    "id": "0970648c53",
+    "title": "Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWNzUnhqQlBpQnQzRlNDakttdzBWQVZMY3lWTGdMWjhoMGl6cmNGZVZSN21uSTFJVmxFczhCVlhka0VvajFwVXZ1VVo1cGJuS1kwS0VzTXlpR3VUNkI5WVdEQkxDXzVIVkhQejVXR2lsQ1E2X295LXo5TnMzREtxUW5WUkN2TWtVN1pVbEYyeVh2M0VabVJDc2lRN2NPZkducVE?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2026-12-31T23:02:11+00:00",
+    "score": 6.0,
+    "duplicates": 0
+   },
+   {
+    "id": "ac31ca4b62",
+    "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+    "source": "gnews_fed",
+    "published_utc": "2026-12-31T19:20:48+00:00",
+    "score": 6.0,
+    "duplicates": 1
    },
    {
     "id": "de3adad0c4",
@@ -91,17 +145,17 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
     "source": "gnews_futures",
     "published_utc": "2026-12-31T20:09:00+00:00",
-    "score": 7.84,
+    "score": 6.0,
     "duplicates": 1
    },
    {
-    "id": "16bce709bd",
-    "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-31T13:39:00+00:00",
-    "score": 7.76,
-    "duplicates": 2
+    "id": "1ff847249c",
+    "title": "Despite Nvidia Shares' Sharp Drop... Wall Street 'Optimistic' on New Year's Outlook - 아시아경제",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SWHB6cEUxWnJfRWlJMHN0TFo2MnRmRVVfVkhMVzN4cGhwOWFjTkZoYUYzdEVZQ3hKSXNZZmNTMGVXUWpudHpmS2Nkd1ZwUTk2alBPSExhUVlNRE1KU3RaaWtGaU8?oc=5",
+    "source": "gnews_megacap",
+    "published_utc": "2027-01-01T02:33:17+00:00",
+    "score": 5.52,
+    "duplicates": 0
    },
    {
     "id": "425e60b991",
@@ -109,80 +163,26 @@
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGJEbDY1dWdXWE1VNnFZUGZaSGJxTUdBYjI4dnFJcUFOQ2VBamFEN1gwZWhsRU1BVGN2anZvWlpHazV6VEFPUzhldktENENZRGJudXNPRlpLTVU3cWxieWtzVmtKWlFwWlktNDB0dW9IQ2E3WGtxdHNXR0U3S1ZvR3U0bVpyZmJuc1dRekNIVHcwQ2NkT1hTZ1hwQURvMzZTVGdPeHpZdURnZ2VXSzFsZ2hZUkxrWlJ4RmJfMUhSUTFpT0MzSlE?oc=5",
     "source": "gnews_macro",
     "published_utc": "2026-12-31T20:46:29+00:00",
-    "score": 7.45,
+    "score": 5.5,
     "duplicates": 0
    },
    {
-    "id": "4e26dc90d0",
-    "title": "Fed officials signal support for future interest rate hikes to curb inflation - cbs19.tv",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWlJoM3pHcElEamJVUVh0RGtnQjNSTWRsdVJPT2dwMmxYTTlPdTZOUTVZNHlOUmtOa1NvSlV4LVVnWGdpcms3c3J2UExqR2pGUjl5cVdTOGsxUUFfSTF1ME1SRGE0d0tmUUg1ckZQT18zYWc0NTNfZF9zdGZoVWRBS2dwTU4tWWdUaEpoS1o4ei1pMFVXbDJzdDFSNi0yUzAwUGpTVGR0bnlDTGh1R1ZKYzFJU3pZVDJLeGpHRlMtcEUzRDM2WUIycXBNaEZNekR1c1l0WDNwSUVJMmFOdGNPUlRneUMtMlBzQUk0Ug?oc=5",
+    "id": "6158287fed",
+    "title": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum - investingLive",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV1poNFZsNjlCb1BUUjJYVHVsRzZxTFdCUDZDSkpmYno3anVJWXZxaS1rVmhMU3N5d2pVMDhWbFF5d0Vna3JOQ2hWM1RWMXdOU0JLLTd2b2V0eGM4MmdHYXQ3MXQzSVUzYmZ0Tkt6bWtfQVNJUnBMblpjdmJSM251d1JYbzE1VnhmMGlOVE1mN0xkWGVMWmpqTEdJNExQSzlIelplajBxbmhzdG1WQWxWcGpJb3UxWjN0LWgwUE94SFItbzQ?oc=5",
     "source": "gnews_macro",
-    "published_utc": "2026-12-31T18:55:34+00:00",
-    "score": 7.14,
-    "duplicates": 0
-   },
-   {
-    "id": "b977bd867a",
-    "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-31T18:19:38+00:00",
-    "score": 7.04,
-    "duplicates": 0
-   },
-   {
-    "id": "d6fe558b60",
-    "title": "Data center buildout fuels Fed’s inflation worries, minutes show - WPDE",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaGwwbldudXJEbFp0akJIeEVvX3BiUGF4VVd3QnFCeWl4RFZnclV6Z2RreGhHNy1OVXJ1eUdwd2dWMGgxZng3cExNSjhGRXFBalVQc0RUc3ZlXzdzaURNRmFLaXdoNk9vdG5ObzRkcENhckw1eGg5RnZ3RHJCVFpyNGIzLTdmMDZseFJJNldlNkJiUm9IbF9OSlZpaDNFUFNKbjcyU3pFNEN4YjU5S3UxV0dSUnVnZ3U1a3dFclQwWXN2OVU?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-31T05:31:57+00:00",
-    "score": 7.0,
-    "duplicates": 3
-   },
-   {
-    "id": "f71c4d5a3f",
-    "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjE3bXJ5R1hudE5sRll3cGMxNjBMOXRKZnJjWXM4anIwVzV4QWhua1oyRGZfVkQ1eGszcTVjUW1kcGFEZUloRU8teTRudWRkaHJMaFZEc2ZOejh3NVE0ai1YN1pnenJ3QldvZGVIOHIxX0JsS1c0ZDVXWWg1S1FyYnhTNXlFT0tGa2M2cjdKSDFyUnFpcGZ1cFF0WFJaSnpGUlFXZmpxWUhlZ1lJUTRWb3JIUmU2NEtpdVhSTHFB?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-31T17:10:57+00:00",
-    "score": 6.85,
-    "duplicates": 0
-   },
-   {
-    "id": "17908e212d",
-    "title": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027 - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORV9UM0xvOXdJZUFmdjBZbTB3ZnJEcl8wcmRpV2xWNVpkT1dRdUxBb0s1bC1hNi1CMFpSS000NWlTcW1TbWg3N1RwRjAwU2FMV3pxZURkN0htc0N4NXVodVhCQ0s2RGhiRnY4ZnNuLTNsU0JxUzZpblloVDNPRXpzZzBCemFNRi1jLVo0anlfTWVZMGt3YklsRzVMWmI1TjhDaFpLb3F0Vk0ybHpvb2djZEJyNnlhcmxfOWc?oc=5",
-    "source": "gnews_macro",
-    "published_utc": "2026-12-31T18:17:22+00:00",
-    "score": 6.53,
-    "duplicates": 0
-   },
-   {
-    "id": "cd114e1bc3",
-    "title": "S&P 500 futures slip again as Trump’s 15% copper tariff sends metal prices soaring - Cryptonews.net",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBNnRVRWIteWhaVTVXcGRFU0F5ZFBrM182WUEwY2NkM2dXMEplZnQ5eHVScGE2UXNLZ0QzVUF6N1lXYUx2S1dSMXo5ZldGSENyQjNuOFRfT3E?oc=5",
-    "source": "gnews_futures",
-    "published_utc": "2026-12-31T15:08:50+00:00",
-    "score": 6.51,
-    "duplicates": 0
-   },
-   {
-    "id": "df8ec5a867",
-    "title": "Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks - FOX 10 Phoenix",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90R0I5emktaEhYN2ZoUklQVXRxY2tvd1FHMncxd29xM1hPa1paTElWbmhRMVhyYW9yWjBoUkk4cmU5WjU1M0pJY1ZhUWlldVAzOV90cGdmTVNEb29fOE9Eam5vaDdJZ9IBa0FVX3lxTE9IaktObTd1UWtLZzNyWUVmRldJNkZNOU5GRzZRdkp1TWhfVE1oa19md3FMU2R5LU9POUNzSTVrOGtVeUpYMDZCbW5yM3VtMkVFV2hyYW1GUkJOak1GQ3NDMG9NenNFSHItU25J?oc=5",
-    "source": "gnews_fed",
-    "published_utc": "2026-12-31T03:44:27+00:00",
-    "score": 6.5,
+    "published_utc": "2026-12-31T22:02:17+00:00",
+    "score": 5.5,
     "duplicates": 0
    }
   ],
   "summary": {
    "lines": [
-    "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters [283ac2f8a7]",
+    "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus - Stocktwits [2e69ac092d]",
+    "Oil, Copper and Treasury Yields Surge at Start of New Year as Trump-Driven Inflation Fears Spread - bloomingbit [f60372059d]",
     "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily [2900114b55]",
-    "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ [de3adad0c4]",
-    "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi - Benzinga [16bce709bd]",
-    "We still have an inflation problem and therefore a Fed problem in '27, says Ed Yardeni - CNBC [425e60b991]"
+    "Wall Street Economists Predict Federal Reserve Interest Rate Cuts In 2027 Despite Officials Expecting Hikes - MenaFN [5527f4172a]",
+    "Will the Iran war end in 2027? Why experts see a prolonged standoff [b21fc3c764]"
    ],
    "backend": "none",
    "model": null,
